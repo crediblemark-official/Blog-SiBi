@@ -37,11 +37,11 @@ const categories = Array.from(categoryMap.entries()).map(([slug, data]) => ({
   idUrl="/kategori/"
   enUrl="/en/kategori/"
 >
-  <div class="w-full max-w-7xl mx-auto px-0 sm:px-6 lg:px-8 py-4 sm:py-12 lg:py-14">
+  <div class="w-full max-w-[1080px] mx-auto px-0 sm:px-6 lg:px-8 py-4 sm:py-12 lg:py-14">
     
     <!-- Header -->
     <header class="w-full max-w-3xl mx-auto px-4 sm:px-6 mb-10 sm:mb-16 text-center flex flex-col items-center">
-      <nav class="flex items-center gap-2 text-xs text-slate-500 mb-4 font-medium">
+      <nav class="hidden sm:flex items-center gap-2 text-xs text-slate-500 mb-4 font-medium" aria-label="Breadcrumb">
         <a href="/" class="hover:text-amber-600 transition-colors">Beranda</a>
         <span class="text-slate-300">/</span>
         <span class="text-slate-900 font-semibold">Kategori</span>
@@ -64,13 +64,13 @@ const categories = Array.from(categoryMap.entries()).map(([slug, data]) => ({
     <!-- Categories Grid -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0 sm:gap-6 divide-y sm:divide-y-0 divide-slate-200/80 mb-14 sm:mb-20">
       {categories.map((c) => (
-        <div class="bg-white rounded-none sm:rounded-2xl border-x-0 sm:border border-y sm:border-y border-slate-200/80 p-5 sm:p-6 flex flex-col justify-between hover:border-amber-500/50 hover:shadow-md transition-all duration-200">
+        <div class="bg-white rounded-none sm:rounded-lg border-x-0 sm:border border-y sm:border-y border-slate-200/80 p-5 sm:p-6 flex flex-col justify-between hover:border-amber-500/50 transition-colors duration-150">
           <div>
             <div class="flex items-center justify-between gap-3 mb-3">
               <span class="inline-block text-amber-800 bg-amber-50 px-2.5 py-0.5 rounded-full border border-amber-200/60 font-semibold font-mono text-xs">
                 {c.count} Artikel
               </span>
-              <span class="text-xs text-slate-400 font-mono">/kategori/{c.slug}/</span>
+              <span class="text-xs text-neutral-500 font-mono">/kategori/{c.slug}/</span>
             </div>
 
             <h2 class="text-lg sm:text-xl font-bold text-slate-950 mb-2 hover:text-amber-600 transition-colors">
@@ -85,7 +85,7 @@ const categories = Array.from(categoryMap.entries()).map(([slug, data]) => ({
 
             <!-- Recent titles in this category -->
             <div class="space-y-1.5 pt-3 border-t border-slate-100">
-              <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-mono block">Artikel Terkait:</span>
+              <span class="text-[10px] font-bold uppercase tracking-wider text-neutral-500 font-mono block">Artikel Terkait:</span>
               {c.recentPosts.map((p) => (
                 <a 
                   href={`/posts/${p.id.replace(/\.mdx?$/, '')}/`}

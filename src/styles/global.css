@@ -141,3 +141,35 @@ body {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+/* Global Keyboard Focus Ring (WCAG 2.1 AA) */
+:focus-visible {
+  outline: 2px solid #d97706;
+  outline-offset: 2px;
+}
+
+/* Edge-Fade Horizontal Scroll Mask */
+.scroll-fade-mask {
+  -webkit-mask-image: linear-gradient(to right, black calc(100% - 28px), transparent 100%);
+  mask-image: linear-gradient(to right, black calc(100% - 28px), transparent 100%);
+}
+@media (min-width: 640px) {
+  .scroll-fade-mask {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+}
+
+/* Mobile Bottom Sheet Drawer for Dialogs / Mermaid Lightbox */
+@media (max-width: 639px) {
+  .mermaid-lightbox {
+    margin-top: auto !important;
+    margin-bottom: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    width: 100vw !important;
+    max-width: 100vw !important;
+    max-height: 90vh !important;
+    border-radius: 16px 16px 0 0 !important;
+  }
+}

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import AppIcon from '../components/AppIcon.astro';
 import { getCollection } from 'astro:content';
 import { slugify } from '../utils/slug';
 import { getAllSeries } from '../utils/series';
@@ -41,7 +42,7 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
   enUrl="/en/"
 >
   <!-- Main Page Container (Full edge on mobile px-0, padded on desktop) -->
-  <div class="w-full max-w-7xl mx-auto px-0 sm:px-6 lg:px-8 py-4 sm:py-12 lg:py-14">
+  <div class="w-full max-w-[1080px] mx-auto px-0 sm:px-6 lg:px-8 py-4 sm:py-12 lg:py-14">
     
     <!-- 1. Header / Intro Hero Section (Centered) -->
     <header class="w-full max-w-3xl mx-auto px-4 sm:px-6 mb-10 sm:mb-16 text-center flex flex-col items-center">
@@ -62,12 +63,12 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
       <section class="mb-10 sm:mb-20">
         <div class="px-4 sm:px-0 flex items-center gap-2 mb-3 sm:mb-4">
           <span class="w-2 h-2 rounded-full bg-amber-500"></span>
-          <h2 class="text-xs font-black uppercase tracking-wider text-slate-400 font-mono">
+          <h2 class="text-xs font-black uppercase tracking-wider text-neutral-500 font-mono">
             Pilihan Redaksi
           </h2>
         </div>
 
-        <article class="group bg-white rounded-none sm:rounded-3xl border-x-0 sm:border border-y sm:border-y border-slate-200/90 overflow-hidden hover:border-amber-500/50 hover:shadow-lg transition-all duration-300">
+        <article class="group bg-white rounded-none sm:rounded-lg border-x-0 sm:border border-y sm:border-y border-slate-200/90 overflow-hidden hover:border-amber-500/50 transition-colors duration-150">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-0 items-center">
             
             <!-- Cover Image: Full Edge on Mobile -->
@@ -123,7 +124,7 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
                   </div>
                   <div>
                     <a href="/tentang/#penulis" class="font-bold text-slate-900 hover:text-amber-700 text-xs block leading-tight transition-colors">{featuredPost.data.author}</a>
-                    <span class="text-slate-400 text-[10px]">Penulis Blog SiBi</span>
+                    <span class="text-neutral-500 text-[10px]">Penulis Blog SiBi</span>
                   </div>
                 </div>
 
@@ -132,9 +133,7 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
                   class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-amber-600 group-hover:text-amber-700 transition-colors shrink-0"
                 >
                   <span>Baca Esai</span>
-                  <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                  </svg>
+                  <AppIcon name="arrow-right" class="w-4 h-4 transition-transform group-hover:translate-x-1" />
                 </a>
               </div>
             </div>
@@ -164,24 +163,23 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
             class="text-xs sm:text-sm font-bold text-amber-600 hover:text-amber-700 transition-colors inline-flex items-center gap-1 shrink-0 self-start sm:self-auto"
           >
             <span>Lihat Semua Seri ({allSeries.length})</span>
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-            </svg>
+            <AppIcon name="chevron-right" class="w-4 h-4" />
           </a>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 px-4 sm:px-0">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-0 sm:gap-5 divide-y sm:divide-y-0 divide-slate-200/80 px-0">
           {allSeries.map((s) => {
             const firstPost = s.posts[0];
             const firstSlug = firstPost?.id.replace(/\.mdx?$/, '');
             return (
-              <div class="group bg-white rounded-2xl border border-slate-200/90 hover:border-amber-400 p-5 sm:p-6 transition-all duration-300 hover:shadow-md flex flex-col justify-between">
+              <div class="group bg-white rounded-none sm:rounded-lg border-x-0 sm:border border-y sm:border-y border-slate-200/90 hover:border-amber-400 p-5 sm:p-6 transition-colors duration-150 flex flex-col justify-between">
                 <div>
                   <div class="flex items-center justify-between gap-2 text-xs font-mono mb-3">
-                    <span class="px-2.5 py-0.5 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-900 font-bold text-[10px] sm:text-xs">
-                      📚 {s.posts.length} Bagian
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-900 font-bold text-[10px] sm:text-xs">
+                      <AppIcon name="book" class="w-3.5 h-3.5 text-amber-800 shrink-0" />
+                      <span>{s.posts.length} Bagian</span>
                     </span>
-                    <span class="text-slate-400 text-[10px]">Kurikulum</span>
+                    <span class="text-neutral-500 text-[10px]">Kurikulum</span>
                   </div>
                   <h3 class="text-base sm:text-lg font-black text-slate-950 group-hover:text-amber-600 transition-colors leading-snug mb-2.5">
                     <a href={`/seri/${s.id}/`}>
@@ -203,7 +201,7 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
                   {firstSlug && (
                     <a
                       href={`/posts/${firstSlug}/`}
-                      class="px-3.5 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-700 active:scale-95 text-white font-bold text-xs transition-all shadow-2xs"
+                      class="px-3.5 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-700 hover:scale-[1.02] active:scale-[0.98] text-white font-bold text-xs transition-all duration-150"
                     >
                       Mulai Baca
                     </a>
@@ -229,14 +227,14 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
         </div>
 
         <!-- Category Filters -->
-        <div class="flex flex-wrap items-center gap-1.5 overflow-x-auto pb-1 sm:pb-0" id="category-filter-group">
+        <div class="-mx-4 px-4 sm:mx-0 sm:px-0 flex sm:flex-wrap items-center gap-1.5 overflow-x-auto snap-x snap-mandatory scroll-fade-mask no-scrollbar py-1 after:content-[''] after:w-4 sm:after:hidden after:shrink-0" id="category-filter-group">
           {allCategories.map((cat, idx) => (
             <button
               type="button"
               class:list={[
-                "filter-btn px-3 py-1 rounded-full text-xs font-semibold transition-all cursor-pointer whitespace-nowrap",
+                "filter-btn snap-start px-3 py-1 rounded-full text-xs font-semibold transition-all cursor-pointer whitespace-nowrap shrink-0",
                 idx === 0 
-                  ? "bg-slate-950 text-white shadow-2xs font-bold" 
+                  ? "bg-slate-950 text-white font-bold" 
                   : "bg-slate-100 hover:bg-slate-200 text-slate-600"
               ]}
               data-cat={cat}
@@ -248,7 +246,7 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
       </div>
 
       <!-- Grid of Articles (SSR top 9 for lean HTML payload; rest loaded via /posts-index-id.json) -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0 sm:gap-8 divide-y sm:divide-y-0 divide-slate-200/80" id="posts-grid" data-total={totalPostsCount}>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0 sm:gap-6 divide-y sm:divide-y-0 divide-slate-200/80" id="posts-grid" data-total={totalPostsCount}>
         {initialPosts.map((post) => {
           const postSlug = post.id.replace(/\.mdx?$/, '');
           const postDate = new Intl.DateTimeFormat('id-ID', {
@@ -261,7 +259,7 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
 
           return (
             <article 
-              class="post-card group flex flex-col bg-white rounded-none sm:rounded-2xl border-x-0 sm:border border-y sm:border-y border-slate-200/80 overflow-hidden hover:border-amber-500/50 hover:shadow-md transition-all duration-200"
+              class="post-card group flex flex-col bg-white rounded-none sm:rounded-lg border-x-0 sm:border border-y sm:border-y border-slate-200/80 overflow-hidden hover:border-amber-500/50 transition-colors duration-150"
               data-categories={`Semua,${postCats}`}
             >
               <a href={`/posts/${postSlug}/`} class="aspect-[16/10] overflow-hidden bg-slate-100 block relative">
@@ -300,8 +298,8 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
                   </p>
                 </div>
 
-                <div class="pt-3 sm:pt-4 border-t border-slate-100 flex items-center justify-between text-[11px] sm:text-xs text-slate-400">
-                  <span class="font-medium text-slate-500">{post.data.author}</span>
+                <div class="pt-3 sm:pt-4 border-t border-slate-100 flex items-center justify-between text-[11px] sm:text-xs text-neutral-500">
+                  <span class="font-medium text-slate-600">{post.data.author}</span>
                   <time datetime={post.data.date.toISOString()}>{postDate}</time>
                 </div>
               </div>
@@ -316,35 +314,31 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
           id="load-more-btn"
           type="button"
           class:list={[
-            "group inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-slate-950 hover:bg-amber-600 active:scale-95 text-white font-bold text-xs sm:text-sm shadow-sm hover:shadow transition-all duration-200 cursor-pointer",
+            "group inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-slate-950 hover:bg-amber-600 hover:scale-[1.02] active:scale-[0.98] text-white font-bold text-xs sm:text-sm transition-all duration-150 cursor-pointer",
             totalPostsCount <= 9 ? "hidden" : ""
           ]}
         >
           <span>Muat Lebih Banyak ({Math.max(0, totalPostsCount - 9)} tersisa)</span>
-          <svg class="w-4 h-4 text-slate-300 group-hover:text-white transition-transform duration-200 group-hover:translate-y-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
-          </svg>
+          <AppIcon name="chevron-down" class="w-4 h-4 text-slate-300 group-hover:text-white transition-transform duration-200 group-hover:translate-y-0.5" />
         </button>
-        <p id="post-count-label" class="text-xs text-slate-400 mt-3 font-mono">
+        <p id="post-count-label" class="text-xs text-neutral-500 mt-3 font-mono">
           {totalPostsCount <= 9 ? `Menampilkan semua ${totalPostsCount} artikel` : `Menampilkan 9 dari total ${totalPostsCount} artikel`}
         </p>
       </div>
 
       <!-- Empty State for Filter -->
       <div id="empty-posts-state" class="hidden py-14 text-center">
-        <div class="w-12 h-12 mx-auto mb-3 rounded-full bg-slate-100 flex items-center justify-center text-slate-400">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" />
-          </svg>
+        <div class="w-12 h-12 mx-auto mb-3 rounded-full bg-slate-100 flex items-center justify-center text-neutral-500">
+          <AppIcon name="book" class="w-5 h-5" />
         </div>
         <p class="text-sm font-semibold text-slate-700">Belum ada artikel dalam kategori ini</p>
-        <p class="text-xs text-slate-400 mt-1">Silakan pilih kategori lain atau kembali ke "Semua".</p>
+        <p class="text-xs text-neutral-500 mt-1">Silakan pilih kategori lain atau kembali ke "Semua".</p>
       </div>
     </section>
 
     <!-- 4. CTA Section (Full Edge on Mobile) -->
     <section class="w-full bg-white pt-4 pb-2">
-      <div class="rounded-none sm:rounded-3xl border-x-0 sm:border border-y sm:border-y border-slate-200/90 bg-gradient-to-br from-slate-50 via-white to-amber-50/40 px-4 py-8 sm:p-10 lg:p-12 shadow-none sm:shadow-xs">
+      <div class="rounded-none sm:rounded-lg border-x-0 sm:border border-y sm:border-y border-slate-200/90 bg-gradient-to-br from-slate-50 via-white to-amber-50/40 px-4 py-8 sm:p-10 lg:p-12">
         <div class="w-full max-w-2xl">
           <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-900 text-[10px] font-bold uppercase tracking-wider mb-3 font-mono">
             Ekosistem SitusBisnis
@@ -360,18 +354,16 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
               href="https://situsbisnis.com" 
               target="_blank" 
               rel="noopener noreferrer"
-              class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-700 active:scale-95 text-white font-bold text-xs sm:text-sm transition-all shadow-sm text-center"
+              class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-amber-600 hover:bg-amber-700 hover:scale-[1.02] active:scale-[0.98] text-white font-bold text-xs sm:text-sm transition-all duration-150 text-center"
             >
               <span>Mulai Buat Toko Gratis</span>
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-              </svg>
+              <AppIcon name="arrow-right" class="w-3.5 h-3.5" />
             </a>
             <a 
               href="https://situsbisnis.com/#features" 
               target="_blank" 
               rel="noopener noreferrer"
-              class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl text-slate-700 hover:text-slate-950 font-semibold text-xs sm:text-sm transition-colors text-center"
+              class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg text-slate-700 hover:text-slate-950 font-semibold text-xs sm:text-sm transition-colors text-center"
             >
               Lihat Semua Fitur →
             </a>
@@ -429,7 +421,7 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
       ? `<span class="inline-block text-amber-950 bg-amber-200/70 border border-amber-300/80 px-2 py-0.5 rounded-full font-bold font-mono text-[9.5px]">Seri #${p.seriesPart}</span>`
       : '';
     return `
-      <article class="post-card card-fade-in group flex flex-col bg-white rounded-none sm:rounded-2xl border-x-0 sm:border border-y sm:border-y border-slate-200/80 overflow-hidden hover:border-amber-500/50 hover:shadow-md transition-all duration-200">
+      <article class="post-card card-fade-in group flex flex-col bg-white rounded-none sm:rounded-lg border-x-0 sm:border border-y sm:border-y border-slate-200/80 overflow-hidden hover:border-amber-500/50 transition-colors duration-150">
         <a href="${escapeHtml(p.url)}" class="aspect-[16/10] overflow-hidden bg-slate-100 block relative">
           <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
         </a>
@@ -444,8 +436,8 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
             </h3>
             <p class="text-xs sm:text-sm text-slate-600 line-clamp-2 leading-relaxed mb-4 font-normal">${escapeHtml(p.description)}</p>
           </div>
-          <div class="pt-3 sm:pt-4 border-t border-slate-100 flex items-center justify-between text-[11px] sm:text-xs text-slate-400">
-            <span class="font-medium text-slate-500">${escapeHtml(p.author)}</span>
+          <div class="pt-3 sm:pt-4 border-t border-slate-100 flex items-center justify-between text-[11px] sm:text-xs text-neutral-500">
+            <span class="font-medium text-slate-600">${escapeHtml(p.author)}</span>
             <time datetime="${escapeHtml(p.dateISO)}">${escapeHtml(p.dateFormatted)}</time>
           </div>
         </div>

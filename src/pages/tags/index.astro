@@ -38,11 +38,11 @@ const tags = Array.from(tagMap.entries())
     { name: 'Tag', url: '/tags/' },
   ]}
 >
-  <div class="w-full max-w-7xl mx-auto px-0 sm:px-6 lg:px-8 py-4 sm:py-12 lg:py-14">
+  <div class="w-full max-w-[1080px] mx-auto px-0 sm:px-6 lg:px-8 py-4 sm:py-12 lg:py-14">
     
     <!-- Header -->
     <header class="w-full max-w-3xl mx-auto px-4 sm:px-6 mb-10 sm:mb-16 text-center flex flex-col items-center">
-      <nav class="flex items-center gap-2 text-xs text-slate-500 mb-4 font-medium">
+      <nav class="hidden sm:flex items-center gap-2 text-xs text-slate-500 mb-4 font-medium" aria-label="Breadcrumb">
         <a href="/" class="hover:text-amber-600 transition-colors">Beranda</a>
         <span class="text-slate-300">/</span>
         <span class="text-slate-900 font-semibold">Tag</span>
@@ -63,16 +63,16 @@ const tags = Array.from(tagMap.entries())
     </header>
 
     <!-- Tags Cloud / Grid -->
-    <div class="max-w-4xl mx-auto px-4 sm:px-0 mb-16 sm:mb-24">
-      <div class="bg-white rounded-none sm:rounded-3xl border-x-0 sm:border border-y sm:border-y border-slate-200/90 p-6 sm:p-10 shadow-none sm:shadow-xs">
+    <div class="max-w-4xl mx-auto px-0 mb-16 sm:mb-24">
+      <div class="bg-white rounded-none sm:rounded-lg border-x-0 sm:border border-y sm:border-y border-slate-200/90 p-6 sm:p-10">
         <div class="flex flex-wrap items-center gap-2.5 sm:gap-3 justify-center">
           {tags.map((t) => (
             <a 
               href={`/tags/${t.slug}/`}
-              class="group inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-amber-50 border border-transparent hover:border-amber-200/80 text-xs sm:text-sm font-medium font-mono text-slate-700 hover:text-amber-900 transition-all active:scale-95 shadow-2xs"
+              class="group inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-100 hover:bg-amber-50 border border-transparent hover:border-amber-200/80 text-xs sm:text-sm font-medium font-mono text-slate-700 hover:text-amber-900 transition-all active:scale-95"
             >
               <span>#{t.name}</span>
-              <span class="px-1.5 py-0.2 rounded-md bg-white text-[10px] text-slate-400 group-hover:text-amber-700 group-hover:bg-amber-100/70 border border-slate-200 group-hover:border-amber-200">
+              <span class="px-1.5 py-0.2 rounded-md bg-white text-[10px] text-neutral-500 group-hover:text-amber-700 group-hover:bg-amber-100/70 border border-slate-200 group-hover:border-amber-200">
                 {t.count}
               </span>
             </a>

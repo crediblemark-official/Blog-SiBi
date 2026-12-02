@@ -39,11 +39,11 @@ const categories = Array.from(categoryMap.entries()).map(([slug, data]) => ({
   idUrl="/kategori/"
   enUrl="/en/kategori/"
 >
-  <div class="w-full max-w-7xl mx-auto px-0 sm:px-6 lg:px-8 py-4 sm:py-12 lg:py-14">
+  <div class="w-full max-w-[1080px] mx-auto px-0 sm:px-6 lg:px-8 py-4 sm:py-12 lg:py-14">
     
     <!-- Header -->
     <header class="w-full max-w-3xl mx-auto px-4 sm:px-6 mb-10 sm:mb-16 text-center flex flex-col items-center">
-      <nav class="flex items-center gap-2 text-xs text-slate-500 mb-4 font-medium" aria-label="Breadcrumb">
+      <nav class="hidden sm:flex items-center gap-2 text-xs text-slate-500 mb-4 font-medium" aria-label="Breadcrumb">
         <a href="/en/" class="hover:text-amber-600 transition-colors">Home</a>
         <span class="text-slate-300">/</span>
         <span class="text-slate-900 font-semibold">Categories</span>
@@ -64,9 +64,9 @@ const categories = Array.from(categoryMap.entries()).map(([slug, data]) => ({
     </header>
 
     <!-- Categories Grid -->
-    <div class="px-4 sm:px-0 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16 sm:mb-24">
+    <div class="px-0 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0 sm:gap-6 divide-y sm:divide-y-0 divide-slate-200/80 mb-16 sm:mb-24">
       {categories.map((cat) => (
-        <div class="bg-white rounded-2xl border border-slate-200/90 hover:border-amber-400 p-6 sm:p-7 transition-all hover:shadow-md flex flex-col justify-between">
+        <div class="bg-white rounded-none sm:rounded-lg border-x-0 sm:border border-y sm:border-y border-slate-200/90 hover:border-amber-400 p-5 sm:p-6 transition-colors duration-150 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-4">
               <span class="text-xs font-mono font-bold text-amber-800 bg-amber-50 px-2.5 py-0.5 rounded-full border border-amber-200/60">

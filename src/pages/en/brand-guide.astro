@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import AppIcon from '../../components/AppIcon.astro';
 ---
 
 <BaseLayout
@@ -12,11 +13,11 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   idUrl="/brand-guide/"
   enUrl="/en/brand-guide/"
 >
-  <div class="w-full max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-14">
+  <div class="w-full max-w-[1080px] mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-14">
     
     <!-- Header -->
     <header class="mb-10 sm:mb-14 text-center max-w-2xl mx-auto flex flex-col items-center">
-      <nav class="flex items-center gap-2 text-xs text-slate-500 mb-4 font-medium" aria-label="Breadcrumb">
+      <nav class="hidden sm:flex items-center gap-2 text-xs text-slate-500 mb-4 font-medium" aria-label="Breadcrumb">
         <a href="/en/" class="hover:text-amber-600 transition-colors">Home</a>
         <span class="text-slate-300">/</span>
         <span class="text-slate-900 font-semibold">Brand Guide</span>
@@ -51,8 +52,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
           <!-- Logo Card -->
-          <div class="bg-white rounded-2xl border border-slate-200/90 p-6 flex flex-col items-center justify-between text-center gap-6 shadow-xs">
-            <div class="w-full py-8 bg-slate-50 rounded-xl border border-slate-100 flex items-center justify-center">
+          <div class="bg-white rounded-lg border border-slate-200/90 p-6 flex flex-col items-center justify-between text-center gap-6">
+            <div class="w-full py-8 bg-slate-50 rounded-lg border border-slate-100 flex items-center justify-center">
               <img src="/logo.png" alt="Official SitusBisnis Logo" width="140" height="42" class="h-10 w-auto object-contain" />
             </div>
             <div class="w-full flex items-center justify-between gap-4 text-left">
@@ -67,8 +68,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
           </div>
 
           <!-- Icon Emblem Card -->
-          <div class="bg-white rounded-2xl border border-slate-200/90 p-6 flex flex-col items-center justify-between text-center gap-6 shadow-xs">
-            <div class="w-full py-8 bg-slate-50 rounded-xl border border-slate-100 flex items-center justify-center">
+          <div class="bg-white rounded-lg border border-slate-200/90 p-6 flex flex-col items-center justify-between text-center gap-6">
+            <div class="w-full py-8 bg-slate-50 rounded-lg border border-slate-100 flex items-center justify-center">
               <img src="/favicon.svg" alt="SitusBisnis Emblem Icon" width="48" height="48" class="w-12 h-12 object-contain" />
             </div>
             <div class="w-full flex items-center justify-between gap-4 text-left">
@@ -84,9 +85,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         </div>
 
         <!-- Rules Box -->
-        <div class="bg-slate-50 rounded-xl border border-slate-200/80 p-5 text-xs sm:text-sm space-y-3 text-slate-600">
+        <div class="bg-slate-50 rounded-lg border border-slate-200/80 p-5 text-xs sm:text-sm space-y-3 text-slate-600">
           <p class="font-bold text-slate-900 flex items-center gap-1.5">
-            <span class="text-amber-600">✓</span> Logo Usage Guidelines:
+            <AppIcon name="check" class="w-4 h-4 text-amber-600 shrink-0" /> Logo Usage Guidelines:
           </p>
           <ul class="list-disc list-inside space-y-1.5 text-slate-600">
             <li>Maintain safe clear space around the logo equal to the emblem height.</li>
@@ -110,42 +111,42 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
           <!-- Amber Gold -->
-          <div class="bg-white rounded-xl border border-slate-200/90 overflow-hidden shadow-xs">
+          <div class="bg-white rounded-lg border border-slate-200/90 overflow-hidden">
             <div class="h-20 bg-amber-600"></div>
             <div class="p-3 space-y-0.5">
               <p class="text-xs font-bold text-slate-900">Amber Gold</p>
               <p class="text-[11px] font-mono text-slate-500">#D97706</p>
-              <p class="text-[10px] text-slate-400">Primary Brand Accent</p>
+              <p class="text-[10px] text-neutral-500">Primary Brand Accent</p>
             </div>
           </div>
 
           <!-- Deep Slate -->
-          <div class="bg-white rounded-xl border border-slate-200/90 overflow-hidden shadow-xs">
+          <div class="bg-white rounded-lg border border-slate-200/90 overflow-hidden">
             <div class="h-20 bg-slate-950"></div>
             <div class="p-3 space-y-0.5">
               <p class="text-xs font-bold text-slate-900">Deep Slate</p>
               <p class="text-[11px] font-mono text-slate-500">#020617</p>
-              <p class="text-[10px] text-slate-400">Headings &amp; Core Dark</p>
+              <p class="text-[10px] text-neutral-500">Headings &amp; Core Dark</p>
             </div>
           </div>
 
           <!-- Warm Amber -->
-          <div class="bg-white rounded-xl border border-slate-200/90 overflow-hidden shadow-xs">
+          <div class="bg-white rounded-lg border border-slate-200/90 overflow-hidden">
             <div class="h-20 bg-amber-500"></div>
             <div class="p-3 space-y-0.5">
               <p class="text-xs font-bold text-slate-900">Warm Amber</p>
               <p class="text-[11px] font-mono text-slate-500">#F59E0B</p>
-              <p class="text-[10px] text-slate-400">Interactive &amp; Hover</p>
+              <p class="text-[10px] text-neutral-500">Interactive &amp; Hover</p>
             </div>
           </div>
 
           <!-- Neutral Slate -->
-          <div class="bg-white rounded-xl border border-slate-200/90 overflow-hidden shadow-xs">
+          <div class="bg-white rounded-lg border border-slate-200/90 overflow-hidden">
             <div class="h-20 bg-slate-600"></div>
             <div class="p-3 space-y-0.5">
               <p class="text-xs font-bold text-slate-900">Neutral Slate</p>
               <p class="text-[11px] font-mono text-slate-500">#475569</p>
-              <p class="text-[10px] text-slate-400">Body &amp; Subtitle</p>
+              <p class="text-[10px] text-neutral-500">Body &amp; Subtitle</p>
             </div>
           </div>
         </div>
@@ -163,10 +164,10 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div class="bg-white rounded-xl border border-slate-200/90 p-5 space-y-3 shadow-xs">
+          <div class="bg-white rounded-lg border border-slate-200/90 p-5 space-y-3">
             <div class="flex items-center justify-between">
               <span class="text-xs font-mono font-bold text-amber-800 bg-amber-50 px-2 py-0.5 rounded border border-amber-200/70">Primary Sans-Serif</span>
-              <span class="text-xs text-slate-400">Plus Jakarta Sans / Inter</span>
+              <span class="text-xs text-neutral-500">Plus Jakarta Sans / Inter</span>
             </div>
             <p class="text-2xl font-black text-slate-950 tracking-tight">Sovereign Creators, Independent Commerce</p>
             <p class="text-xs text-slate-600 leading-relaxed">
@@ -174,10 +175,10 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
             </p>
           </div>
 
-          <div class="bg-white rounded-xl border border-slate-200/90 p-5 space-y-3 shadow-xs">
+          <div class="bg-white rounded-lg border border-slate-200/90 p-5 space-y-3">
             <div class="flex items-center justify-between">
               <span class="text-xs font-mono font-bold text-slate-800 bg-slate-100 px-2 py-0.5 rounded border border-slate-200">Primary Monospace</span>
-              <span class="text-xs text-slate-400">JetBrains Mono / SF Mono</span>
+              <span class="text-xs text-neutral-500">JetBrains Mono / SF Mono</span>
             </div>
             <p class="text-xl font-black font-mono text-slate-950">Rp 18,450,000 — QRIS</p>
             <p class="text-xs text-slate-600 leading-relaxed">
@@ -200,9 +201,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
           <!-- Correct -->
-          <div class="bg-emerald-50/70 border border-emerald-200/80 rounded-xl p-5 space-y-3">
+          <div class="bg-emerald-50/70 border border-emerald-200/80 rounded-lg p-5 space-y-3">
             <p class="text-xs font-black uppercase tracking-wider text-emerald-800 flex items-center gap-1.5 font-mono">
-              <span>✓</span> Approved Formatting
+              <AppIcon name="check" class="w-4 h-4 text-emerald-700 shrink-0" /> Approved Formatting
             </p>
             <ul class="space-y-2 text-xs sm:text-sm text-emerald-950">
               <li><strong>SitusBisnis</strong> — Official platform name (single word, CamelCase capital S and B).</li>
@@ -213,9 +214,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
           </div>
 
           <!-- Avoid -->
-          <div class="bg-rose-50/70 border border-rose-200/80 rounded-xl p-5 space-y-3">
+          <div class="bg-rose-50/70 border border-rose-200/80 rounded-lg p-5 space-y-3">
             <p class="text-xs font-black uppercase tracking-wider text-rose-800 flex items-center gap-1.5 font-mono">
-              <span>✕</span> Formatting to Avoid
+              <AppIcon name="x" class="w-4 h-4 text-rose-700 shrink-0" /> Formatting to Avoid
             </p>
             <ul class="space-y-2 text-xs sm:text-sm text-rose-950">
               <li><em>Situs Bisnis</em> (separated into two words).</li>
@@ -228,7 +229,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       </section>
 
       <!-- Section 5: Media Inquiries -->
-      <section class="bg-white rounded-2xl border border-slate-200/90 p-6 sm:p-8 space-y-4 shadow-xs">
+      <section class="bg-white rounded-lg border border-slate-200/90 p-6 sm:p-8 space-y-4">
         <h2 class="text-lg sm:text-xl font-bold text-slate-950">
           Media Inquiries &amp; Asset Licensing
         </h2>
@@ -236,10 +237,10 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
           Journalists, content creators, researchers, and ecosystem partners are welcome to embed official SitusBisnis branding for editorial coverage, educational analyses, and partnership badges, provided appropriate attribution links to <a href="https://situsbisnis.com" class="font-bold text-amber-600 underline">https://situsbisnis.com</a> are preserved.
         </p>
         <div class="pt-2 flex flex-wrap gap-3">
-          <a href="https://situsbisnis.com/kontak" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-950 hover:bg-slate-800 text-white text-xs font-bold transition-colors">
+          <a href="https://situsbisnis.com/kontak" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-slate-950 hover:bg-slate-800 text-white text-xs font-bold transition-colors">
             Contact Media &amp; PR Relations &rarr;
           </a>
-          <a href="https://situsbisnis.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold transition-colors">
+          <a href="https://situsbisnis.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold transition-colors">
             Visit SitusBisnis Platform
           </a>
         </div>

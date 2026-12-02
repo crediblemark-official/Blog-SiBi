@@ -34,9 +34,9 @@ const aboutPageSchema = {
 >
   <script type="application/ld+json" set:html={JSON.stringify(aboutPageSchema)} />
 
-  <div class="w-full max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-14">
+  <div class="w-full max-w-[1080px] mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-14">
     <header class="mb-10 sm:mb-14">
-      <nav class="flex items-center gap-2 text-xs text-slate-500 mb-4 font-medium">
+      <nav class="hidden sm:flex items-center gap-2 text-xs text-slate-500 mb-4 font-medium" aria-label="Breadcrumb">
         <a href="/" class="hover:text-amber-600 transition-colors">Beranda</a>
         <span class="text-slate-300">/</span>
         <span class="text-slate-900 font-semibold">Tentang Redaksi</span>
@@ -57,16 +57,16 @@ const aboutPageSchema = {
 
     <!-- Publication Snapshot -->
     <section class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-12">
-      <div class="bg-slate-50/80 rounded-2xl border border-slate-200/80 p-4">
-        <div class="text-[11px] font-mono text-slate-400 uppercase">Publikasi ID</div>
+      <div class="bg-slate-50/80 rounded-lg border border-slate-200/80 p-4">
+        <div class="text-[11px] font-mono text-neutral-500 uppercase">Publikasi ID</div>
         <div class="text-xl font-black text-slate-950 font-mono mt-1">{idPostsCount} Artikel</div>
       </div>
-      <div class="bg-slate-50/80 rounded-2xl border border-slate-200/80 p-4">
-        <div class="text-[11px] font-mono text-slate-400 uppercase">Publikasi EN</div>
+      <div class="bg-slate-50/80 rounded-lg border border-slate-200/80 p-4">
+        <div class="text-[11px] font-mono text-neutral-500 uppercase">Publikasi EN</div>
         <div class="text-xl font-black text-slate-950 font-mono mt-1">{enPostsCount} Artikel</div>
       </div>
-      <div class="bg-slate-50/80 rounded-2xl border border-slate-200/80 p-4 col-span-2 sm:col-span-1">
-        <div class="text-[11px] font-mono text-slate-400 uppercase">Entitas Penerbit</div>
+      <div class="bg-slate-50/80 rounded-lg border border-slate-200/80 p-4 col-span-2 sm:col-span-1">
+        <div class="text-[11px] font-mono text-neutral-500 uppercase">Entitas Penerbit</div>
         <div class="text-xs sm:text-sm font-bold text-slate-900 mt-1.5">PT HORIZON DIGITAL INDONESIA</div>
       </div>
     </section>
@@ -98,9 +98,9 @@ const aboutPageSchema = {
         </p>
       </div>
 
-      <div class="rounded-3xl border border-slate-200/90 bg-slate-50/70 p-6 sm:p-8">
+      <div class="rounded-none sm:rounded-lg -mx-4 sm:mx-0 border-x-0 sm:border border-y sm:border-y border-slate-200/90 bg-slate-50/70 p-6 sm:p-8">
         <div class="flex flex-col sm:flex-row items-start gap-5">
-          <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-amber-100 border border-amber-300/80 flex items-center justify-center shrink-0">
+          <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-lg bg-amber-100 border border-amber-300/80 flex items-center justify-center shrink-0">
             <span class="text-lg sm:text-xl font-black text-amber-900 font-mono">ZA</span>
           </div>
           <div class="space-y-3">
@@ -125,7 +125,7 @@ const aboutPageSchema = {
                 href="https://id.linkedin.com/in/m-zain-afton-jalaludin-179880386"
                 target="_blank"
                 rel="noopener noreferrer me"
-                class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-white hover:bg-amber-50 border border-slate-200 hover:border-amber-300 text-xs font-bold text-slate-700 hover:text-amber-900 transition-all shadow-2xs"
+                class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-white hover:bg-amber-50 border border-slate-200 hover:border-amber-300 text-xs font-bold text-slate-700 hover:text-amber-900 transition-colors"
               >
                 <svg class="w-3.5 h-3.5 fill-current text-[#0A66C2]" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
                 <span>LinkedIn Zain Afton Jalaluddin →</span>

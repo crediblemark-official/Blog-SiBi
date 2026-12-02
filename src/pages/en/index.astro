@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import AppIcon from '../../components/AppIcon.astro';
 import { getCollection } from 'astro:content';
 import { slugify } from '../../utils/slug';
 
@@ -23,7 +24,7 @@ const allCategories = ['All', ...Array.from(new Set(sortedPosts.flatMap(p => p.d
   idUrl="/"
   enUrl="/en/"
 >
-  <div class="w-full max-w-7xl mx-auto px-0 sm:px-6 lg:px-8 py-4 sm:py-12 lg:py-14">
+  <div class="w-full max-w-[1080px] mx-auto px-0 sm:px-6 lg:px-8 py-4 sm:py-12 lg:py-14">
     
     <!-- 1. Header / Intro Hero Section -->
     <header class="w-full max-w-3xl mx-auto px-4 sm:px-6 mb-10 sm:mb-16 text-center flex flex-col items-center">
@@ -44,12 +45,12 @@ const allCategories = ['All', ...Array.from(new Set(sortedPosts.flatMap(p => p.d
       <section class="mb-10 sm:mb-20">
         <div class="px-4 sm:px-0 flex items-center gap-2 mb-3 sm:mb-4">
           <span class="w-2 h-2 rounded-full bg-amber-500"></span>
-          <h2 class="text-xs font-black uppercase tracking-wider text-slate-400 font-mono">
+          <h2 class="text-xs font-black uppercase tracking-wider text-neutral-500 font-mono">
             Editor's Choice
           </h2>
         </div>
 
-        <article class="group bg-white rounded-none sm:rounded-3xl border-x-0 sm:border border-y sm:border-y border-slate-200/90 overflow-hidden hover:border-amber-500/50 hover:shadow-lg transition-all duration-300">
+        <article class="group bg-white rounded-none sm:rounded-lg border-x-0 sm:border border-y sm:border-y border-slate-200/90 overflow-hidden hover:border-amber-500/50 transition-colors duration-150">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-0 items-center">
             
             <a 
@@ -94,7 +95,7 @@ const allCategories = ['All', ...Array.from(new Set(sortedPosts.flatMap(p => p.d
                   </div>
                   <div>
                     <a href="/en/about/#writers" class="font-bold text-slate-900 hover:text-amber-700 text-xs block leading-tight transition-colors">{featuredPost.data.author}</a>
-                    <span class="text-slate-400 text-[10px]">Blog SiBi Author</span>
+                    <span class="text-neutral-500 text-[10px]">Blog SiBi Author</span>
                   </div>
                 </div>
 
@@ -103,9 +104,7 @@ const allCategories = ['All', ...Array.from(new Set(sortedPosts.flatMap(p => p.d
                   class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-amber-600 group-hover:text-amber-700 transition-colors shrink-0"
                 >
                   <span>Read Essay</span>
-                  <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                  </svg>
+                  <AppIcon name="arrow-right" class="w-4 h-4 transition-transform group-hover:translate-x-1" />
                 </a>
               </div>
             </div>
@@ -128,15 +127,15 @@ const allCategories = ['All', ...Array.from(new Set(sortedPosts.flatMap(p => p.d
         </div>
 
         <!-- Category Pills -->
-        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1" id="en-category-filter-group">
+        <div class="-mx-4 px-4 sm:mx-0 sm:px-0 flex items-center gap-1.5 overflow-x-auto snap-x snap-mandatory scroll-fade-mask no-scrollbar py-1 after:content-[''] after:w-4 sm:after:hidden after:shrink-0" id="en-category-filter-group">
           {allCategories.map((cat, idx) => (
             <button
               type="button"
               data-cat={cat}
               class:list={[
-                "en-filter-btn px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition-all select-none shrink-0 cursor-pointer",
+                "en-filter-btn snap-start px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition-all select-none shrink-0 cursor-pointer",
                 idx === 0
-                  ? "bg-slate-950 text-white font-bold shadow-2xs"
+                  ? "bg-slate-950 text-white font-bold"
                   : "bg-white hover:bg-slate-100 text-slate-600 border border-slate-200/80"
               ]}
             >
@@ -147,12 +146,12 @@ const allCategories = ['All', ...Array.from(new Set(sortedPosts.flatMap(p => p.d
       </div>
 
       <!-- Articles Grid (SSR top 9; rest loaded on demand via /posts-index-en.json) -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 px-4 sm:px-0" id="en-posts-grid">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0 sm:gap-6 divide-y sm:divide-y-0 divide-slate-200/80 px-0" id="en-posts-grid">
         {initialPosts.map((post) => {
           const postSlug = post.id.replace(/^en\//, '').replace(/\.mdx?$/, '');
           const primaryCategory = post.data.categories?.[0] || 'Strategy';
           return (
-            <article class="group bg-white rounded-2xl border border-slate-200/80 overflow-hidden hover:border-amber-500/40 hover:shadow-md transition-all duration-200 flex flex-col justify-between">
+            <article class="group bg-white rounded-none sm:rounded-lg border-x-0 sm:border border-y sm:border-y border-slate-200/80 overflow-hidden hover:border-amber-500/40 transition-colors duration-150 flex flex-col justify-between">
               <div>
                 <a href={`/en/posts/${postSlug}/`} class="aspect-[16/10] overflow-hidden bg-slate-100 block">
                   <img 
@@ -169,7 +168,7 @@ const allCategories = ['All', ...Array.from(new Set(sortedPosts.flatMap(p => p.d
                       {primaryCategory}
                     </a>
                     <span class="text-slate-300">•</span>
-                    <span class="text-slate-400 font-medium">
+                    <span class="text-neutral-500 font-medium">
                       {new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric' }).format(new Date(post.data.date))}
                     </span>
                   </div>
@@ -187,7 +186,7 @@ const allCategories = ['All', ...Array.from(new Set(sortedPosts.flatMap(p => p.d
               </div>
 
               <div class="p-4 sm:p-5 pt-0 border-t border-slate-50 flex items-center justify-between mt-auto">
-                <span class="text-[11px] font-medium text-slate-400">
+                <span class="text-[11px] font-medium text-neutral-500">
                   {post.data.author}
                 </span>
                 <a 
@@ -208,24 +207,25 @@ const allCategories = ['All', ...Array.from(new Set(sortedPosts.flatMap(p => p.d
           id="en-load-more-btn"
           type="button"
           class:list={[
-            "inline-flex items-center gap-2 px-6 py-3 rounded-full bg-slate-950 hover:bg-amber-600 active:scale-95 text-white font-bold text-xs sm:text-sm shadow-sm transition-all cursor-pointer",
+            "inline-flex items-center gap-2 px-6 py-3 rounded-full bg-slate-950 hover:bg-amber-600 hover:scale-[1.02] active:scale-[0.98] text-white font-bold text-xs sm:text-sm transition-all duration-150 cursor-pointer",
             totalPostsCount <= 9 ? "hidden" : ""
           ]}
         >
           <span>Load More ({Math.max(0, totalPostsCount - 9)} remaining)</span>
         </button>
-        <p id="en-post-count-label" class="text-xs text-slate-400 mt-3 font-mono">
+        <p id="en-post-count-label" class="text-xs text-neutral-500 mt-3 font-mono">
           {totalPostsCount <= 9 ? `Showing all ${totalPostsCount} articles` : `Showing 9 of ${totalPostsCount} articles`}
         </p>
       </div>
     </section>
 
     <!-- 4. Global Platform CTA Banner -->
-    <section class="mt-16 sm:mt-24 px-4 sm:px-0">
-      <div class="rounded-3xl bg-gradient-to-br from-slate-950 via-slate-900 to-amber-950 p-6 sm:p-10 lg:p-12 text-white border border-slate-800 flex flex-col md:flex-row items-center justify-between gap-6">
+    <section class="mt-16 sm:mt-24 px-0">
+      <div class="rounded-none sm:rounded-lg border-x-0 sm:border border-y sm:border-y border-slate-800 bg-gradient-to-br from-slate-950 via-slate-900 to-amber-950 p-6 sm:p-10 lg:p-12 text-white flex flex-col md:flex-row items-center justify-between gap-6">
         <div class="space-y-3 max-w-xl text-center md:text-left">
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-mono font-bold">
-            ⭐ Independent Storefront Infrastructure
+            <AppIcon name="sparkles" class="w-3.5 h-3.5 text-amber-400 shrink-0" />
+            <span>Independent Storefront Infrastructure</span>
           </div>
           <h2 class="text-2xl sm:text-3xl font-black tracking-tight">
             Ready to Launch Your Sovereign Storefront?
@@ -239,7 +239,7 @@ const allCategories = ['All', ...Array.from(new Set(sortedPosts.flatMap(p => p.d
           href="https://situsbisnis.com" 
           target="_blank" 
           rel="noopener noreferrer"
-          class="px-6 py-3.5 rounded-2xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-sm transition-all shadow-md active:scale-95 whitespace-nowrap"
+          class="px-6 py-3.5 rounded-lg bg-amber-500 hover:bg-amber-400 hover:scale-[1.02] active:scale-[0.98] text-slate-950 font-black text-sm transition-all duration-150 whitespace-nowrap"
         >
           Build Your Free Store →
         </a>
@@ -273,7 +273,7 @@ const allCategories = ['All', ...Array.from(new Set(sortedPosts.flatMap(p => p.d
 
   function buildEnCard(p: EnPostItem): string {
     return `
-      <article class="group bg-white rounded-2xl border border-slate-200/80 overflow-hidden hover:border-amber-500/40 hover:shadow-md transition-all duration-200 flex flex-col justify-between">
+      <article class="group bg-white rounded-none sm:rounded-lg border-x-0 sm:border border-y sm:border-y border-slate-200/80 overflow-hidden hover:border-amber-500/40 transition-colors duration-150 flex flex-col justify-between">
         <div>
           <a href="${escapeEnHtml(p.url)}" class="aspect-[16/10] overflow-hidden bg-slate-100 block">
             <img src="${escapeEnHtml(p.image)}" alt="${escapeEnHtml(p.title)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
@@ -282,7 +282,7 @@ const allCategories = ['All', ...Array.from(new Set(sortedPosts.flatMap(p => p.d
             <div class="flex items-center gap-2 text-[11px] font-mono">
               <a href="/en/kategori/${escapeEnHtml(p.primaryCategorySlug)}/" class="text-amber-800 bg-amber-50 hover:bg-amber-100 px-2 py-0.5 rounded-full border border-amber-200/70 font-semibold transition-colors">${escapeEnHtml(p.primaryCategory)}</a>
               <span class="text-slate-300">•</span>
-              <span class="text-slate-400 font-medium">${escapeEnHtml(p.dateFormatted)}</span>
+              <span class="text-neutral-500 font-medium">${escapeEnHtml(p.dateFormatted)}</span>
             </div>
             <h3 class="text-base sm:text-lg font-black text-slate-950 tracking-tight leading-snug group-hover:text-amber-600 transition-colors">
               <a href="${escapeEnHtml(p.url)}">${escapeEnHtml(p.title)}</a>
@@ -291,7 +291,7 @@ const allCategories = ['All', ...Array.from(new Set(sortedPosts.flatMap(p => p.d
           </div>
         </div>
         <div class="p-4 sm:p-5 pt-0 border-t border-slate-50 flex items-center justify-between mt-auto">
-          <span class="text-[11px] font-medium text-slate-400">${escapeEnHtml(p.author)}</span>
+          <span class="text-[11px] font-medium text-neutral-500">${escapeEnHtml(p.author)}</span>
           <a href="${escapeEnHtml(p.url)}" class="text-xs font-bold text-amber-600 group-hover:text-amber-700 inline-flex items-center gap-1">
             <span>Read</span> →
           </a>

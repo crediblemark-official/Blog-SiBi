@@ -51,9 +51,9 @@ const { tagName, tagSlug, posts, allTags } = Astro.props;
     { name: `#${tagName}`, url: `/en/tags/${tagSlug}/` },
   ]}
 >
-  <div class="w-full max-w-7xl mx-auto px-0 sm:px-6 lg:px-8 py-4 sm:py-12 lg:py-14">
+  <div class="w-full max-w-[1080px] mx-auto px-0 sm:px-6 lg:px-8 py-4 sm:py-12 lg:py-14">
     <header class="w-full max-w-3xl mx-auto px-4 sm:px-6 mb-8 sm:mb-12 text-center flex flex-col items-center">
-      <nav class="flex items-center gap-2 text-xs text-slate-500 mb-4 font-medium">
+      <nav class="hidden sm:flex items-center gap-2 text-xs text-slate-500 mb-4 font-medium" aria-label="Breadcrumb">
         <a href="/en/" class="hover:text-amber-600 transition-colors">Home</a>
         <span class="text-slate-300">/</span>
         <a href="/en/tags/" class="hover:text-amber-600 transition-colors">Tags</a>
@@ -75,11 +75,11 @@ const { tagName, tagSlug, posts, allTags } = Astro.props;
       </p>
     </header>
 
-    <div class="px-4 sm:px-0 mb-8 sm:mb-12">
-      <div class="flex items-center gap-1.5 overflow-x-auto pb-2 no-scrollbar justify-start sm:justify-center">
+    <div class="px-0 mb-8 sm:mb-12">
+      <div class="flex items-center gap-1.5 overflow-x-auto snap-x snap-mandatory scroll-fade-mask pb-2 px-4 sm:px-0 no-scrollbar justify-start sm:justify-center after:content-[''] after:w-4 sm:after:hidden after:shrink-0">
         <a 
           href="/en/tags/" 
-          class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-600 transition-all shrink-0"
+          class="snap-start px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-600 transition-all shrink-0"
         >
           All Tags
         </a>
@@ -87,20 +87,20 @@ const { tagName, tagSlug, posts, allTags } = Astro.props;
           <a 
             href={`/en/tags/${t.slug}/`}
             class:list={[
-              "px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all shrink-0 font-mono",
+              "snap-start px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all shrink-0 font-mono",
               t.slug === tagSlug 
-                ? "bg-slate-950 text-white font-bold shadow-2xs" 
+                ? "bg-slate-950 text-white font-bold" 
                 : "bg-slate-100 hover:bg-slate-200 text-slate-600"
             ]}
           >
-            #{t.name} <span class:list={["text-[10px] ml-0.5", t.slug === tagSlug ? "text-amber-400" : "text-slate-400"]}>({t.count})</span>
+            #{t.name} <span class:list={["text-[10px] ml-0.5", t.slug === tagSlug ? "text-amber-400" : "text-neutral-500"]}>({t.count})</span>
           </a>
         ))}
       </div>
     </div>
 
     <section class="mb-14 sm:mb-24">
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0 sm:gap-8 divide-y sm:divide-y-0 divide-slate-200/80">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0 sm:gap-6 divide-y sm:divide-y-0 divide-slate-200/80">
         {posts.map((post) => {
           const postSlug = post.id.replace(/^en\//, '').replace(/\.mdx?$/, '');
           const postDate = new Intl.DateTimeFormat('en-US', {
@@ -111,7 +111,7 @@ const { tagName, tagSlug, posts, allTags } = Astro.props;
           const primaryCategory = post.data.categories?.[0] || 'Strategy';
 
           return (
-            <article class="group flex flex-col bg-white rounded-none sm:rounded-2xl border-x-0 sm:border border-y sm:border-y border-slate-200/80 overflow-hidden hover:border-amber-500/50 hover:shadow-md transition-all duration-200">
+            <article class="group flex flex-col bg-white rounded-none sm:rounded-lg border-x-0 sm:border border-y sm:border-y border-slate-200/80 overflow-hidden hover:border-amber-500/50 transition-colors duration-150">
               <a href={`/en/posts/${postSlug}/`} class="aspect-[16/10] overflow-hidden bg-slate-100 block relative">
                 <img 
                   src={post.data.image || "/images/posts/creator-commerce-cover.svg"} 
@@ -141,8 +141,8 @@ const { tagName, tagSlug, posts, allTags } = Astro.props;
                   </p>
                 </div>
 
-                <div class="pt-3 sm:pt-4 border-t border-slate-100 flex items-center justify-between text-[11px] sm:text-xs text-slate-400">
-                  <span class="font-medium text-slate-500">{post.data.author}</span>
+                <div class="pt-3 sm:pt-4 border-t border-slate-100 flex items-center justify-between text-[11px] sm:text-xs text-neutral-500">
+                  <span class="font-medium text-slate-600">{post.data.author}</span>
                   <time datetime={post.data.date.toISOString()}>{postDate}</time>
                 </div>
               </div>
