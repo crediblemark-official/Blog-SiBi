@@ -1,11 +1,20 @@
 ---
-title: "Perbandingan Platform Jual Produk Digital di Indonesia dan Biaya Potongannya (Lynk id, Mayar, KaryaKarsa, dan SitusBisnis)"
+title: "Perbandingan Biaya Platform Jual Produk Digital Indonesia"
 description: "Riset mendalam perbandingan biaya transaksi Lynk id, Mayar, KaryaKarsa, Tribelio, dan struktur paket SitusBisnis (Starter 5%, Pro 1%, Scale 0% Zero Fee)."
 date: 2026-11-02T15:00:00.000Z
+updatedDate: 2026-12-02
 categories: ["Strategi Bisnis", "Monetisasi"]
 tags: ["alternatif-lynk-id", "alternatif-mayar", "biaya-platform", "jual-produk-digital", "situsbisnis", "komisi-hemat"]
-author: "Tim SitusBisnis"
+author: "Zain Afton Jalaluddin"
 image: "/images/posts/platform-comparison-cover.svg"
+keyTakeaway: "Pemilihan platform penjualan produk digital di Indonesia sangat menentukan margin laba bersih ketika volume order bulanan mulai bertumbuh. Lynk.id mengenakan potongan 5% pada akun gratis dan tetap memotong komisi 3% meski pengguna membayar langganan Pro Rp 99.000/bulan. Mayar.id mengenakan platform fee 3%–4% di luar biaya gateway dan PPN sehingga total potongan efektif mencapai 4,5%–6%, sementara KaryaKarsa memotong 10% per transaksi dan Tribelio membebankan langganan tetap Rp 149.000–Rp 398.000/bulan. Sebaliknya, SitusBisnis menawarkan struktur berjenjang yang lebih hemat: Starter gratis (fee 5%), Basic Rp 69.000/bulan (fee 2%), Pro Creator Rp 79.000/bulan atau Rp 468.000/tahun (hanya 1% fee dengan white-label dan 3 toko), hingga Business Scale Rp 199.000/bulan dengan 0% komisi penjualan (Zero Fee) di luar standar QRIS Bank Indonesia ~0,7%. Pada omzet Rp 75 juta/bulan, Business Scale menghemat jutaan rupiah per bulan sekaligus memberikan kepemilikan penuh database CRM email dan WhatsApp."
+faqs:
+  - question: "Platform jual produk digital mana yang menawarkan 0% komisi transaksi di Indonesia?"
+    answer: "SitusBisnis pada paket Business Scale (Rp 199.000/bulan atau Rp 1.590.000/tahun) menerapkan 0% potongan komisi platform (Zero Fee), sehingga kreator hanya menanggung biaya gateway pembayaran standar seperti QRIS."
+  - question: "Apakah Lynk.id Pro masih mengenakan potongan komisi per penjualan?"
+    answer: "Ya. Meskipun pengguna sudah membayar biaya langganan Pro sebesar Rp 99.000 per bulan, setiap transaksi di Lynk.id Pro tetap dikenakan potongan komisi 3% dan biaya admin penarikan Rp 5.000."
+  - question: "Kapan kreator sebaiknya beralih dari paket gratis ke paket berbayar 1% atau 0%?"
+    answer: "Begitu omzet bulanan menembus Rp 5 juta hingga Rp 20 juta ke atas, selisih potongan komisi 3%–5% jauh lebih besar daripada biaya langganan flat, ditambah Anda mendapatkan custom domain, white-label, dan ekspor CRM penuh."
 ---
 
 Bagi siapa pun yang menjual produk digital di Indonesia—mulai dari e-book panduan, template lembar kerja, rekaman workshop, kelas online (*LMS*), penawaran jasa, hingga produk fisik—pertanyaan pertama yang selalu muncul di benak adalah:
@@ -18,7 +27,7 @@ Namun, begitu produk Anda mulai laku keras dan angka penjualan tembus puluhan hi
 
 Bukan hanya masalah uang, ada risiko bisnis yang jauh lebih krusial: **kebanyakan platform menyamarkan nomor WhatsApp dan email pembeli**, sehingga Anda tidak bisa menyapa atau menjual produk baru ke pembeli lama Anda sendiri.
 
-Artikel ini menyajikan riset objektif dan komparasi mendalam antara platform populer di Indonesia—seperti **Lynk.id, Mayar.id, KaryaKarsa, Tribelio**—serta membedah struktur berjenjang dari **[SitusBisnis](https://situsbisnis.com)** secara akurat dan transparan berdasarkan data resmi.
+Artikel ini menyajikan riset objektif dan komparasi mendalam antara platform populer di Indonesia—seperti **Lynk.id, Mayar.id, KaryaKarsa, Tribelio**—serta membedah struktur berjenjang dari **[SitusBisnis](https://situsbisnis.com)** secara akurat dan transparan berdasarkan data resmi, termasuk mengacu pada standar biaya kliring pembayaran nasional [QRIS Bank Indonesia](https://www.bi.go.id) serta lanskap pasar internet lokal dari [APJII](https://apjii.or.id).
 
 ```mermaid
 graph TD

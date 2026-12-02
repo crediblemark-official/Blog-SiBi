@@ -25,16 +25,20 @@ export function getSeriesContext(
   const series = currentPost.data.series;
   if (!series) return null;
 
-  // Filter and sort all posts in the same series
+  const currentLang = currentPost.data.lang || 'id';
+
+  // Filter and sort all posts in the same series and language
   const seriesPosts = allPosts
-    .filter((p) => p.data.series?.id === series.id)
+    .filter((p) => (p.data.lang || 'id') === currentLang && p.data.series?.id === series.id)
     .sort((a, b) => (a.data.series?.part || 0) - (b.data.series?.part || 0));
 
   const totalParts = series.totalParts || Math.max(series.part, seriesPosts.length);
   const currentPart = series.part;
 
+  const cleanSlug = (id: string) => id.replace(/^en\//, '').replace(/\.mdx?$/, '');
+
   const parts: SeriesPartInfo[] = seriesPosts.map((p) => ({
-    slug: p.id.replace(/\.mdx?$/, ''),
+    slug: cleanSlug(p.id),
     part: p.data.series!.part,
     title: p.data.title,
     description: p.data.description,
@@ -50,8 +54,8 @@ export function getSeriesContext(
     currentPart,
     totalParts,
     parts,
-    prevPost: prev ? { slug: prev.id.replace(/\.mdx?$/, ''), title: prev.data.title, part: prev.data.series!.part } : undefined,
-    nextPost: next ? { slug: next.id.replace(/\.mdx?$/, ''), title: next.data.title, part: next.data.series!.part } : undefined,
+    prevPost: prev ? { slug: cleanSlug(prev.id), title: prev.data.title, part: prev.data.series!.part } : undefined,
+    nextPost: next ? { slug: cleanSlug(next.id), title: next.data.title, part: next.data.series!.part } : undefined,
   };
 }
 

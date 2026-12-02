@@ -4,7 +4,8 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { slugify } from '../../utils/slug';
 
 export async function getStaticPaths() {
-  const posts = await getCollection('blog');
+  const allPosts = await getCollection('blog');
+  const posts = allPosts.filter((p) => (p.data.lang || 'id') === 'id');
   
   // Extract all tags map: slug -> { name, posts }
   const tagMap = new Map<string, { name: string; posts: CollectionEntry<'blog'>[] }>();
@@ -42,6 +43,9 @@ const { tagName, tagSlug, posts, allTags } = Astro.props;
 <BaseLayout 
   title={`#${tagName} — Topik Tag Blog SiBi`}
   description={`Kumpulan tulisan dan analisis mendalam dengan tag #${tagName} di Blog SiBi.`}
+  noindex={posts.length < 3}
+  idUrl={`/tags/${tagSlug}/`}
+  enUrl="/en/tags/"
   breadcrumbs={[
     { name: 'Beranda', url: '/' },
     { name: 'Tag', url: '/tags/' },

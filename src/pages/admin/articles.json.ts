@@ -21,7 +21,7 @@ export async function GET(context: APIContext) {
       date: p.data.date,
       categories: p.data.categories || [],
       tags: p.data.tags || [],
-      author: p.data.author || 'Tim Editorial SitusBisnis',
+      author: p.data.author || 'Zain Afton Jalaluddin',
       image: p.data.image || '/images/posts/creator-commerce-cover.svg',
       translationOf: p.data.translationOf || null,
       filePath: `src/content/blog/${fileRelPath}`,

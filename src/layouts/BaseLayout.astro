@@ -19,6 +19,8 @@ interface Props {
   noindex?: boolean;
   idUrl?: string;
   enUrl?: string;
+  wordCount?: number;
+  faqs?: { question: string; answer: string }[];
 }
 
 const {
@@ -29,13 +31,15 @@ const {
   type = 'website',
   publishedTime,
   modifiedTime,
-  author = 'Tim SitusBisnis',
+  author = 'Zain Afton Jalaluddin',
   section = 'Bisnis Digital',
   tags = [],
   breadcrumbs = [],
   noindex = false,
   idUrl,
   enUrl,
+  wordCount,
+  faqs = [],
 } = Astro.props;
 
 const siteUrl = (Astro.site ? Astro.site.toString() : 'https://blog.situsbisnis.com').replace(/\/$/, '');
@@ -59,6 +63,8 @@ if (!targetIdUrl) {
       targetIdUrl = '/';
     } else if (pathname.startsWith('/en/brand-guide')) {
       targetIdUrl = '/brand-guide/';
+    } else if (pathname.startsWith('/en/about')) {
+      targetIdUrl = '/tentang/';
     } else if (pathname.startsWith('/en/rss.xml')) {
       targetIdUrl = '/rss.xml';
     } else {
@@ -75,6 +81,8 @@ if (!targetEnUrl) {
       targetEnUrl = '/en/';
     } else if (pathname.startsWith('/brand-guide')) {
       targetEnUrl = '/en/brand-guide/';
+    } else if (pathname.startsWith('/tentang')) {
+      targetEnUrl = '/en/about/';
     } else if (pathname.startsWith('/rss.xml')) {
       targetEnUrl = '/en/rss.xml';
     } else {
@@ -94,12 +102,17 @@ if (targetEnUrl && !targetEnUrl.endsWith('/') && !targetEnUrl.includes('.')) {
 
 const currentCanonical = canonicalURL || `${siteUrl}${pathname === '/' ? '/' : `${pathname}/`}`;
 
-// Normalize image to absolute URL
+// Normalize image to absolute URL and map SVG post covers to raster 1200x630 OG PNG
 const absoluteImage = image.startsWith('http') 
   ? image 
   : `${siteUrl}${image.startsWith('/') ? '' : '/'}${image}`;
 
+const ogMatch = image.match(/^\/images\/posts\/([^/]+)\.svg$/i);
+const ogImage = ogMatch ? `${siteUrl}/images/og/${ogMatch[1]}.png` : absoluteImage;
+
 const siteTitle = title.includes('Blog SiBi') ? title : `${title} | Blog SiBi`;
+const inLanguage = isEn ? 'en-US' : 'id-ID';
+const authorUrl = isEn ? `${siteUrl}/en/about/` : `${siteUrl}/tentang/`;
 
 // Structured Data: Organization & WebSite
 const organizationSchema = {
@@ -134,11 +147,8 @@ const organizationSchema = {
     'Monetisasi Produk Digital'
   ],
   'sameAs': [
-    'https://instagram.com',
-    'https://x.com',
-    'https://youtube.com',
-    'https://tiktok.com',
-    'https://linkedin.com'
+    'https://situsbisnis.com',
+    'https://blog.situsbisnis.com'
   ]
 };
 
@@ -148,14 +158,38 @@ const websiteSchema = {
   '@id': `${siteUrl}/#website`,
   'url': siteUrl,
   'name': 'Blog SiBi',
-  'description': 'Publikasi resmi SitusBisnis berisi esai, riset, dan panduan komprehensif seputar creator economy.',
+  'description': isEn
+    ? 'Official SitusBisnis publication featuring strategic essays, research, and comprehensive playbooks on the creator economy and digital commerce.'
+    : 'Publikasi resmi SitusBisnis berisi esai, riset, dan panduan komprehensif seputar creator economy.',
   'publisher': {
     '@id': 'https://situsbisnis.com/#organization'
   },
-  'inLanguage': 'id-ID'
+  'inLanguage': inLanguage
 };
 
 // Structured Data: Article (if type is article)
+const isOrgAuthor = author === 'Tim SitusBisnis' || author === 'SitusBisnis Editorial Team';
+const articleAuthorSchema = isOrgAuthor
+  ? {
+      '@type': 'Organization',
+      '@id': 'https://situsbisnis.com/#organization',
+      'name': author,
+      'url': 'https://situsbisnis.com'
+    }
+  : {
+      '@type': 'Person',
+      '@id': `${authorUrl}#author`,
+      'name': author,
+      'url': authorUrl,
+      'jobTitle': isEn ? 'Founder & Digital Commerce Strategist' : 'Founder & Strategis Bisnis Digital',
+      'sameAs': [
+        'https://id.linkedin.com/in/m-zain-afton-jalaludin-179880386'
+      ],
+      'worksFor': {
+        '@id': 'https://situsbisnis.com/#organization'
+      }
+    };
+
 const articleSchema = type === 'article' ? {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
@@ -169,24 +203,35 @@ const articleSchema = type === 'article' ? {
   },
   'headline': title,
   'description': description,
-  'image': [absoluteImage],
+  'image': [ogImage],
   'datePublished': (publishedTime || new Date()).toISOString(),
   'dateModified': (modifiedTime || publishedTime || new Date()).toISOString(),
-  'author': {
-    '@type': 'Person',
-    'name': author,
-    'url': 'https://situsbisnis.com'
-  },
+  'author': articleAuthorSchema,
   'publisher': {
     '@id': 'https://situsbisnis.com/#organization'
   },
-  'inLanguage': 'id-ID',
+  'inLanguage': inLanguage,
   'articleSection': section,
+  ...(wordCount ? { 'wordCount': wordCount } : {}),
   'speakable': {
     '@type': 'SpeakableSpecification',
     'cssSelector': ['h1', 'header p', '.prose > p']
   },
   'keywords': tags.length > 0 ? tags.join(', ') : undefined
+} : null;
+
+// Structured Data: FAQPage (if faqs provided)
+const faqSchema = faqs.length > 0 ? {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  'mainEntity': faqs.map((item) => ({
+    '@type': 'Question',
+    'name': item.question,
+    'acceptedAnswer': {
+      '@type': 'Answer',
+      'text': item.answer
+    }
+  }))
 } : null;
 
 // Structured Data: BreadcrumbList (if breadcrumbs provided)
@@ -254,7 +299,7 @@ const breadcrumbSchema = breadcrumbs.length > 0 ? {
     <meta property="og:url" content={currentCanonical} />
     <meta property="og:title" content={siteTitle} />
     <meta property="og:description" content={description} />
-    <meta property="og:image" content={absoluteImage} />
+    <meta property="og:image" content={ogImage} />
     <meta property="og:image:alt" content={title} />
     <meta property="og:site_name" content="Blog SiBi" />
 
@@ -276,7 +321,7 @@ const breadcrumbSchema = breadcrumbs.length > 0 ? {
     <meta name="twitter:url" content={currentCanonical} />
     <meta name="twitter:title" content={siteTitle} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={absoluteImage} />
+    <meta name="twitter:image" content={ogImage} />
     <meta name="twitter:image:alt" content={title} />
     <meta name="twitter:site" content="@situsbisnis" />
     <meta name="twitter:creator" content="@situsbisnis" />
@@ -286,6 +331,7 @@ const breadcrumbSchema = breadcrumbs.length > 0 ? {
     <script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
     {articleSchema && <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />}
     {breadcrumbSchema && <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />}
+    {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
   </head>
   <body class="min-h-screen flex flex-col bg-white text-slate-900 selection:bg-amber-100 selection:text-amber-900">
     <Header idUrl={targetIdUrl} enUrl={targetEnUrl} />

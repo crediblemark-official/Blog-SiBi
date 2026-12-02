@@ -1,11 +1,20 @@
 ---
-title: "Eksperimen 30 Hari Pindah dari Marketplace ke Toko Sendiri yang Ternyata Menyelamatkan Jutaan Rupiah"
+title: "Eksperimen 30 Hari Hapus Komisi Marketplace ke Toko Mandiri"
 description: "Catatan jujur tentang apa yang terjadi saat kami berhenti bayar biaya potongan komisi 15% dan mengalihkan seluruh audiens ke domain toko independen."
 date: 2026-11-02
+updatedDate: 2026-12-02
 categories: [Strategi Bisnis, Monetisasi]
 tags: [zero-commission, studi-kasus, toko-mandiri, profit-margin, situsbisnis]
-author: "Tim SitusBisnis"
+author: "Zain Afton Jalaluddin"
 image: "/images/posts/creator-commerce-cover.svg"
+keyTakeaway: "Eksperimen 30 hari memindahkan 100% penjualan produk digital dari marketplace berpotongan komisi 15% ke toko mandiri SitusBisnis paket Business Scale membuktikan bahwa ketakutan kehilangan trafik tidak terbukti. Justru volume pesanan naik 11,2% dari 142 menjadi 158 transaksi (omzet Rp 31.600.000 dibanding Rp 28.400.000) karena pembeli percaya pada kreatornya dan pengunjung tidak terdistraksi rekomendasi produk kompetitor di halaman penawaran yang bersih. Dengan biaya langganan flat Rp 199.000 per bulan, komisi platform Rp 0 (Zero Fee), dan biaya gateway QRIS sekitar 0,7% (Rp 221.200), laba bersih yang masuk ke rekening melonjak Rp 7.039.800 (+29,1%) dari Rp 24.140.000 menjadi Rp 31.179.800 dalam sebulan. Keuntungan jangka panjang terbesar datang dari kepemilikan 158 data email dan nomor WhatsApp pembeli yang sebelumnya disamarkan marketplace: dua minggu kemudian, satu email penawaran template Rp 99.000 langsung menghasilkan 42 transaksi dalam 24 jam senilai Rp 4.158.000 tanpa biaya iklan maupun potongan komisi."
+faqs:
+  - question: "Apakah penjualan turun jika link marketplace ditarik ke toko sendiri?"
+    answer: "Dalam eksperimen 30 hari ini, pesanan justru naik 11,2% dari 142 menjadi 158 order karena pembeli percaya pada kreatornya dan halaman toko mandiri bebas dari iklan serta rekomendasi kompetitor."
+  - question: "Berapa tambahan laba bersih dari menghapus komisi marketplace 15%?"
+    answer: "Pada studi kasus omzet Rp 31,6 juta, penghematan komisi Rp 4,26 juta dan kenaikan pesanan menghasilkan tambahan kas bersih Rp 7.039.800 (+29,1%) di bulan pertama setelah dikurangi langganan Business Scale Rp 199.000 dan fee QRIS Rp 221.200."
+  - question: "Mengapa kepemilikan database email dan WhatsApp pembeli sangat krusial?"
+    answer: "Database kontak milik sendiri memungkinkan repeat order tanpa biaya iklan. Saat ditawarkan produk pendamping Rp 99.000 kepada 158 pembeli pertama, 42 orang langsung membeli dalam 24 jam menghasilkan Rp 4.158.000 bersih."
 ---
 
 Bulan lalu, kami memutuskan melakukan sebuah eksperimen radikal yang sempat bikin cemas:
@@ -38,7 +47,7 @@ Berikut adalah catatan metrik riil selama 30 hari pertama toko mandiri kami berj
 | **Laba Bersih yang Masuk Rekening** | Rp 24.140.000 | **Rp 31.179.800** | **+Rp 7.039.800 (+29.1% Profit Tambahan!)** |
 
 > [!NOTE]
-> Eksperimen di atas menggunakan paket **Business Scale** di [SitusBisnis](https://situsbisnis.com) yang memiliki fasilitas **0% Potongan Penjualan (Zero Fee)** dengan biaya flat Rp 199.000/bulan. Bahkan setelah dikurangi biaya langganan tersebut, bisnis tetap mengantongi tambahan keuntungan bersih lebih dari **Rp 7.000.000** hanya dalam 30 hari pertama! Bagi kreator pemula, tersedia pula paket **Pro Creator** (hanya 1% fee transaksi, Rp 79rb/bln) dan paket **Starter** (Rp 0 gratis selamanya).
+> Eksperimen di atas menggunakan paket **Business Scale** di [SitusBisnis](https://situsbisnis.com) yang memiliki fasilitas **0% Potongan Penjualan (Zero Fee)** dengan biaya flat Rp 199.000/bulan serta pembayaran QRIS resmi [Bank Indonesia (QRIS)](https://www.bi.go.id) berbiaya sekitar 0,7%. Bahkan setelah dikurangi biaya langganan tersebut, bisnis tetap mengantongi tambahan keuntungan bersih lebih dari **Rp 7.000.000** hanya dalam 30 hari pertama! Bagi kreator pemula, tersedia pula paket **Pro Creator** (hanya 1% fee transaksi, Rp 79rb/bln) dan paket **Starter** (Rp 0 gratis selamanya).
 
 ```mermaid
 graph TD
@@ -84,7 +93,7 @@ Ini keuntungan paling dahsyat: dengan mengantongi 158 data email dan nomor Whats
 
 Hasilnya? **42 orang dari pembeli lama langsung membeli template baru tersebut dalam 24 jam pertama!**
 
-Kami mendapatkan tambahan omzet Rp 4.158.000 dalam sehari **tanpa mengeluarkan biaya iklan dan tanpa potongan komisi sepeser pun**. Di marketplace, hal ini mustahil dilakukan karena kamu tidak pernah diberi akses ke data kontak pembelimu sendiri!
+Kami mendapatkan tambahan omzet Rp 4.158.000 dalam sehari **tanpa mengeluarkan biaya iklan dan tanpa potongan komisi sepeser pun**. Di marketplace, hal ini mustahil dilakukan karena kamu tidak pernah diberi akses ke data kontak pembelimu sendiri, padahal riset [McKinsey & Company](https://www.mckinsey.com) menunjukkan bahwa pemanfaatan data pelanggan pihak pertama (*first-party data*) merupakan pendorong utama pertumbuhan pendapatan berulang yang efisien.
 
 ---
 

@@ -18,11 +18,24 @@ export default defineConfig({
     },
   },
   redirects: {
-    '/categories': '/kategori',
-    '/tag': '/tags',
+    '/categories': '/kategori/',
+    '/tag': '/tags/',
+    '/en/categories': '/en/kategori/',
   },
   integrations: [
-    sitemap(),
+    sitemap({
+      filter: (page) => {
+        const pathname = new URL(page).pathname;
+        if (pathname.startsWith('/admin')) return false;
+        if (pathname.startsWith('/en/categories')) return false;
+        if (pathname === '/en/kategori/sales-funnels/' || pathname === '/en/kategori/sales-funnels') return false;
+        // Exclude individual tag archive pages from sitemap to prevent thin-content bloat (keep /tags/ and /en/tags/ indexes)
+        if (/^\/(?:en\/)?tags\/.+/.test(pathname)) return false;
+        // Exclude JSON/txt endpoints if accidentally picked up
+        if (pathname.endsWith('.json')) return false;
+        return true;
+      },
+    }),
     {
       name: 'sitemap-and-rss-alias',
       hooks: {

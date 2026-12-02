@@ -64,11 +64,14 @@ export async function getStaticPaths() {
 }
 
 const { categoryName, categorySlug, posts, allCategories, idUrl, enUrl } = Astro.props;
+const isAlias = Astro.params.category === 'sales-funnels';
 ---
 
 <BaseLayout 
   title={`${categoryName} — Blog SiBi Categories`}
   description={`Collection of strategic essays, research teardowns, and actionable playbooks on ${categoryName} from SitusBisnis.`}
+  noindex={isAlias}
+  canonicalURL={isAlias ? 'https://blog.situsbisnis.com/en/kategori/sales-funnel/' : undefined}
   breadcrumbs={[
     { name: 'Home', url: '/en/' },
     { name: 'Categories', url: '/en/kategori/' },

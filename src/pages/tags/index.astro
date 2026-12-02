@@ -3,7 +3,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { slugify } from '../../utils/slug';
 
-const posts = await getCollection('blog');
+const allPosts = await getCollection('blog');
+const posts = allPosts.filter((p) => (p.data.lang || 'id') === 'id');
 
 // Aggregate tags with their post counts
 const tagMap = new Map<string, { name: string; posts: CollectionEntry<'blog'>[] }>();
@@ -30,6 +31,8 @@ const tags = Array.from(tagMap.entries())
 <BaseLayout 
   title="Daftar Tag & Topik — Blog SiBi"
   description="Daftar lengkap tag dan topik pembahasan strategi digital, funnel, dan creator economy di Blog SiBi."
+  idUrl="/tags/"
+  enUrl="/en/tags/"
   breadcrumbs={[
     { name: 'Beranda', url: '/' },
     { name: 'Tag', url: '/tags/' },

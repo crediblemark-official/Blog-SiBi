@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import PostLayout from '../../../layouts/PostLayout.astro';
 import { getSeriesContext } from '../../../utils/series';
+import { getRelatedPosts } from '../../../utils/related';
 
 export async function getStaticPaths() {
   const allBlogPosts = await getCollection('blog');
@@ -43,10 +44,8 @@ const { Content, headings } = await render(post);
 const wordCount = post.body ? post.body.split(/\s+/).length : 600;
 const readingTimeMinutes = Math.max(1, Math.ceil(wordCount / 200));
 
-// Related English posts
-const relatedPosts = allPosts
-  .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime())
-  .slice(0, 3);
+// Related English posts scored by category, tag, and series relevance
+const relatedPosts = getRelatedPosts(post, allPosts, 3);
 
 // Series context if part of an English series
 const seriesContext = getSeriesContext(post, rawAllPosts);
@@ -56,6 +55,10 @@ const seriesContext = getSeriesContext(post, rawAllPosts);
   title={post.data.title}
   description={post.data.description}
   date={post.data.date}
+  updatedDate={post.data.updatedDate}
+  keyTakeaway={post.data.keyTakeaway}
+  faqs={post.data.faqs}
+  wordCount={wordCount}
   categories={post.data.categories}
   tags={post.data.tags}
   author={post.data.author}

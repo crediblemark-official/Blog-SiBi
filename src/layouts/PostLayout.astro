@@ -7,6 +7,10 @@ interface Props {
   title: string;
   description: string;
   date: Date;
+  updatedDate?: Date;
+  keyTakeaway?: string;
+  faqs?: { question: string; answer: string }[];
+  wordCount?: number;
   categories?: string[];
   tags?: string[];
   author?: string;
@@ -24,9 +28,13 @@ const {
   title,
   description,
   date,
+  updatedDate,
+  keyTakeaway,
+  faqs = [],
+  wordCount,
   categories = [],
   tags = [],
-  author = 'Tim SitusBisnis',
+  author = 'Zain Afton Jalaluddin',
   image = '/images/posts/creator-commerce-cover.svg',
   headings = [],
   readingTimeMinutes = 5,
@@ -46,6 +54,15 @@ const formattedDate = new Intl.DateTimeFormat(isEn ? 'en-US' : 'id-ID', {
   month: 'long',
   day: 'numeric'
 }).format(new Date(date));
+
+const formattedUpdatedDate = updatedDate
+  ? new Intl.DateTimeFormat(isEn ? 'en-US' : 'id-ID', {
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric'
+    }).format(new Date(updatedDate))
+  : null;
+
 const breadcrumbs = [
   { name: isEn ? 'Home' : 'Beranda', url: isEn ? '/en/' : '/' },
   { name: primaryCategory, url: isEn ? `/en/kategori/${slugify(primaryCategory)}/` : `/kategori/${slugify(primaryCategory)}/` },
@@ -59,12 +76,15 @@ const breadcrumbs = [
   image={image} 
   type="article"
   publishedTime={new Date(date)}
+  modifiedTime={updatedDate ? new Date(updatedDate) : undefined}
   author={author}
   section={primaryCategory}
   tags={tags}
   breadcrumbs={breadcrumbs}
   idUrl={idUrl}
   enUrl={enUrl}
+  wordCount={wordCount}
+  faqs={faqs}
 >
   
   <!-- Centered Single Column Article Container (Full edge on mobile px-0, padded on desktop) -->
@@ -157,11 +177,23 @@ const breadcrumbs = [
               </div>
               <div>
                 <div class="flex items-center gap-1.5">
-                  <span class="font-bold text-slate-950 text-xs sm:text-sm">{author}</span>
-                  <span class="text-[9.5px] font-semibold text-amber-800 bg-amber-100/80 px-1.5 py-0.2 rounded font-mono">Editorial</span>
+                  <a href={isEn ? "/en/about/" : "/tentang/"} class="font-bold text-slate-950 hover:text-amber-700 transition-colors text-xs sm:text-sm">
+                    {author}
+                  </a>
+                  <span class="text-[9.5px] font-semibold text-amber-800 bg-amber-100/80 px-1.5 py-0.2 rounded font-mono">
+                    {isEn ? "Author" : "Penulis"}
+                  </span>
                 </div>
-                <div class="flex items-center gap-2 text-slate-500 text-[11px] sm:text-xs mt-0.5">
+                <div class="flex flex-wrap items-center gap-2 text-slate-500 text-[11px] sm:text-xs mt-0.5">
                   <time datetime={date.toISOString()}>{formattedDate}</time>
+                  {formattedUpdatedDate && (
+                    <>
+                      <span class="text-slate-300">•</span>
+                      <span class="text-emerald-700 font-medium">
+                        {isEn ? `Updated ${formattedUpdatedDate}` : `Diperbarui ${formattedUpdatedDate}`}
+                      </span>
+                    </>
+                  )}
                   <span class="text-slate-300">•</span>
                   <span>{readingTimeMinutes} {isEn ? "min read" : "menit baca"}</span>
                 </div>
@@ -259,6 +291,19 @@ const breadcrumbs = [
           </details>
         )}
 
+        <!-- Key Takeaways Callout (GEO Citability Block) -->
+        {keyTakeaway && (
+          <aside class="mb-8 rounded-2xl border border-amber-200/90 bg-amber-50/60 p-5 sm:p-6">
+            <div class="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-amber-900 font-mono mb-2">
+              <span class="w-2 h-2 rounded-full bg-amber-600"></span>
+              <span>{isEn ? "Key Takeaways" : "Ringkasan Utama"}</span>
+            </div>
+            <p class="text-sm sm:text-base text-slate-800 leading-relaxed m-0">
+              {keyTakeaway}
+            </p>
+          </aside>
+        )}
+
         <!-- 4. Article Content (Centered Single Column Typography, Full Edge media on mobile) -->
         <div class="prose prose-slate prose-base sm:prose-lg max-w-none
           prose-headings:font-black prose-headings:tracking-tight prose-headings:text-slate-950
@@ -277,13 +322,35 @@ const breadcrumbs = [
           <slot />
         </div>
 
+        <!-- FAQ Accordion Section (Rendered when frontmatter faqs exist) -->
+        {faqs.length > 0 && (
+          <section class="mt-12 pt-8 border-t border-slate-200">
+            <h2 class="text-xl sm:text-2xl font-black text-slate-950 tracking-tight mb-5">
+              {isEn ? "Frequently Asked Questions (FAQ)" : "Pertanyaan yang Sering Diajukan (FAQ)"}
+            </h2>
+            <div class="space-y-3">
+              {faqs.map((item) => (
+                <details class="group rounded-2xl border border-slate-200 bg-slate-50/60 p-4 sm:p-5">
+                  <summary class="flex items-center justify-between gap-3 cursor-pointer list-none font-bold text-slate-900 text-sm sm:text-base">
+                    <span>{item.question}</span>
+                    <span class="text-amber-600 font-mono text-sm shrink-0 group-open:rotate-45 transition-transform">+</span>
+                  </summary>
+                  <p class="mt-3 pt-3 border-t border-slate-200/70 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    {item.answer}
+                  </p>
+                </details>
+              ))}
+            </div>
+          </section>
+        )}
+
         <!-- 5. Topic Tags Row -->
         {tags.length > 0 && (
           <div class="mt-12 pt-6 border-t border-slate-100 flex flex-wrap items-center gap-2">
-            <span class="text-xs font-bold uppercase tracking-wider text-slate-400 mr-1 font-mono">Topik:</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-400 mr-1 font-mono">{isEn ? "Topics:" : "Topik:"}</span>
             {tags.map((tag) => (
               <a 
-                href={`/tags/${slugify(tag)}/`}
+                href={isEn ? `/en/tags/${slugify(tag)}/` : `/tags/${slugify(tag)}/`}
                 class="text-xs font-medium text-slate-600 hover:text-amber-800 bg-slate-100 hover:bg-amber-50 border border-transparent hover:border-amber-200/80 px-2.5 py-1 rounded-md transition-all active:scale-95"
               >
                 #{tag}
@@ -397,7 +464,7 @@ const breadcrumbs = [
                 <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between">
                   <div>
                     <a 
-                      href={isEn ? "/en/" : `/kategori/${slugify(rCat)}/`}
+                      href={isEn ? `/en/kategori/${slugify(rCat)}/` : `/kategori/${slugify(rCat)}/`}
                       class="inline-block text-amber-800 bg-amber-50 hover:bg-amber-100 px-2 py-0.5 rounded-full border border-amber-200/60 font-semibold font-mono text-[10px] mb-2.5 transition-colors"
                     >
                       {rCat}

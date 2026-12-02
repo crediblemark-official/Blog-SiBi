@@ -783,7 +783,7 @@
 
         <div>
           <label class="form-label" for="edit-author">Penulis</label>
-          <input type="text" id="edit-author" class="input-box" value="Tim Editorial SitusBisnis" />
+          <input type="text" id="edit-author" class="input-box" value="Zain Afton Jalaluddin" />
         </div>
 
         <div>
@@ -1254,7 +1254,7 @@
         document.getElementById('edit-title').value = '';
         document.getElementById('edit-slug').value = '';
         document.getElementById('edit-desc').value = '';
-        document.getElementById('edit-author').value = 'Tim Editorial SitusBisnis';
+        document.getElementById('edit-author').value = 'Zain Afton Jalaluddin';
         document.getElementById('edit-date').value = new Date().toISOString().slice(0, 16);
         document.getElementById('edit-tags').value = '';
         document.getElementById('edit-image').value = '/images/posts/creator-commerce-cover.svg';
@@ -1273,7 +1273,7 @@
         this.setEditorLanguage('en');
         document.getElementById('editor-title-badge').textContent = `EN: ${sourceSlug}`;
         document.getElementById('edit-slug').value = sourceSlug;
-        document.getElementById('edit-author').value = 'SitusBisnis Editorial Team';
+        document.getElementById('edit-author').value = 'Zain Afton Jalaluddin';
         this.populateTranslationOptions(`${sourceSlug}.md`);
         document.getElementById('edit-translation').value = `${sourceSlug}.md`;
       }
@@ -1322,7 +1322,7 @@
           document.getElementById('edit-title').value = fm.title || '';
           document.getElementById('edit-slug').value = cleanSlug;
           document.getElementById('edit-desc').value = fm.description || '';
-          document.getElementById('edit-author').value = fm.author || (isEn ? 'SitusBisnis Editorial Team' : 'Tim Editorial SitusBisnis');
+          document.getElementById('edit-author').value = fm.author || 'Zain Afton Jalaluddin';
           
           if (fm.date) {
             try {

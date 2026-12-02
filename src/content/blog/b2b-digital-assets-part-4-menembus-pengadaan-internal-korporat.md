@@ -1,10 +1,19 @@
 ---
-title: "Menembus Pengadaan Internal Korporat Lewat Payment Gateway Mandiri"
+title: "Menembus Pengadaan Korporat Tanpa Birokrasi Vendor"
 description: "Seri B2B Digital Assets Part 4: Trik bypass birokrasi procurement berbulan-bulan menggunakan invoice virtual account dan verifikasi instan tanpa komisi."
 date: 2026-11-02T11:00:00.000Z
+updatedDate: 2026-12-02
+keyTakeaway: "Penjualan aset B2B sering tersendat di divisi pengadaan korporat yang menuntut berkas legal fisik vendor dan termin pembayaran tunda 60 hingga 90 hari. Solusi legalnya adalah memposisikan harga paket di bawah batas otorisasi belanja bebas manajer atau discretionary budget antara Rp 2.500.000 hingga Rp 5.000.000—misalnya Rp 2.490.000 hingga Rp 4.900.000—sehingga manajer divisi dapat langsung membayar via kartu kredit korporat atau reimbursement kas kecil dalam 48 jam tanpa tender. Agar lolos verifikasi akuntansi klien, halaman checkout wajib menyediakan kolom nama entitas PT atau CV, kolom NPWP perusahaan, pilihan Virtual Account bank nasional atau QRIS instan, serta faktur PDF otomatis berstempel lunas. Selain itu, menjual lewat toko mandiri dengan komisi nol persen menyelamatkan Rp 350.000 per transaksi dibanding marketplace berpotongan 10 persen—menghemat Rp 8.750.000 per bulan dari 25 transaksi sekaligus menjaga kepemilikan database email klien untuk perpanjangan tahunan."
+faqs:
+  - question: "Bagaimana cara menghindari proses procurement korporat dan termin pembayaran 90 hari?"
+    answer: "Tetapkan harga paket di bawah batas otorisasi belanja bebas manajer sekitar Rp 2,5 juta hingga Rp 5 juta agar transaksi bisa dibayar instan memakai kartu kredit korporat atau klaim kas kecil."
+  - question: "Data apa yang wajib ada di halaman checkout B2B agar invoice lolos bagian keuangan?"
+    answer: "Sediakan kolom nama entitas perusahaan, kolom NPWP, pilihan Virtual Account bank nasional, serta penerbitan faktur PDF otomatis berstempel lunas lengkap dengan rincian transaksi."
+  - question: "Mengapa vendor aset B2B sebaiknya menghindari marketplace berkomisi 10 hingga 20 persen?"
+    answer: "Selain memangkas margin jutaan rupiah setiap bulan, marketplace pihak ketiga menyembunyikan kontak email korporat klien sehingga Anda kehilangan peluang menawarkan perpanjangan lisensi tahunan."
 categories: ["Funnel Penjualan", "Strategi Bisnis"]
 tags: ["b2b-playbook", "procurement-bypass", "corporate-checkout", "virtual-account"]
-author: "Tim SitusBisnis"
+author: "Zain Afton Jalaluddin"
 image: "/images/posts/b2b-assets-cover.svg"
 series:
   id: "b2b-digital-assets-playbook"
@@ -67,7 +76,7 @@ Menjual aset korporat seharga Rp 3.500.000 di platform marketplace konsumen atau
 - **Tidak Memiliki Kontrol Database Klien**: Platform pihak ketiga sering menyembunyikan alamat email korporat atau riwayat transaksi, sehingga Anda tidak bisa menawarkan kontrak perpanjangan tahun berikutnya.
 
 Dengan membangun toko digital mandiri di [SitusBisnis](https://situsbisnis.com):
-- Anda mendapatkan sistem checkout modern dengan opsi pembayaran lengkap (QRIS instan, Virtual Account semua bank utama).
+- Anda mendapatkan sistem checkout modern dengan opsi pembayaran lengkap yang terintegrasi dengan infrastruktur pembayaran nasional seperti [Bank Indonesia (QRIS)](https://www.bi.go.id) serta Virtual Account semua bank utama, mendukung kelancaran transaksi usaha yang selaras dengan agenda digitalisasi [Kementerian Koperasi dan UKM](https://kemenkopukm.go.id).
 - Menerbitkan faktur tagihan profesional yang siap di-reimburse bagian keuangan pembeli.
 - Yang paling penting: **0% komisi transaksi**. Seluruh laba bersih dari penjualan aset B2B Anda 100% masuk ke rekening bisnis Anda.
 

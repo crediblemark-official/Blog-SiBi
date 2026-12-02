@@ -1,16 +1,25 @@
 ---
-title: "Bongkar Rahasia Landing Page 1 Halaman yang Bikin Pengunjung Betah dan Langsung Pengen Beli"
+title: "Anatomi Landing Page 1 Halaman Berkonversi Tinggi"
 description: "Lupakan desain rumit yang bikin pusing. Ini susunan 5 elemen wajib di website penjualan kamu biar pengunjung nggak buru-buru klik tombol back."
 date: 2026-11-02
+updatedDate: 2026-12-02
 categories: [Funnel Penjualan, Strategi Bisnis]
 tags: [landing-page, konversi-tinggi, desain-website, funnel-penjualan, copywriting]
-author: "Tim SitusBisnis"
+author: "Zain Afton Jalaluddin"
 image: "/images/posts/zero-to-fifty-cover.svg"
 series:
   id: "zero-to-50-juta-produk-digital"
   name: "Dari 0 ke Rp 50 Juta Jualan Produk Digital"
   part: 3
   totalParts: 5
+keyTakeaway: "Landing page produk digital satu halaman yang menghasilkan konversi tinggi tidak membutuhkan desain korporat yang berat atau animasi mencolok, melainkan kecepatan muat di bawah dua detik dan struktur lima blok yang jernih. Kelima blok esensial dari atas ke bawah adalah Hero Section yang langsung menghentikan pengunjung dalam lima detik pertama lewat judul hasil impian dan tombol CTA berorientasi nilai, Problem dan Agitation untuk menyentuh keluhan nyata pembeli, The Solution yang menampilkan tangkapan layar produk serta daftar checklist bernilai, Social Proof dan garansi uang kembali 14 hari guna meredam keraguan, serta Clean Checkout Box tanpa hambatan. Pada tahap pembayaran, cukup minta tiga data wajib—nama lengkap, alamat email, dan nomor WhatsApp—tanpa memaksa pembuatan akun baru atau mengisi alamat rumah. Memangkas jumlah kolom isian serta menghubungkan pembayaran QRIS langsung di halaman yang sama terbukti meningkatkan rasio transaksi lunas."
+faqs:
+  - question: "Apa saja lima blok wajib pada landing page satu halaman untuk produk digital?"
+    answer: "Susun halaman secara berurutan dari Hero Section, Problem dan Agitation, rincian The Solution lengkap dengan pratinjau visual, Social Proof beserta garansi 14 hari, lalu kotak checkout ringkas."
+  - question: "Data apa saja yang sebaiknya diminta pada formulir checkout produk digital?"
+    answer: "Cukup minta tiga data penting: nama lengkap, alamat email untuk pengiriman tautan akses, dan nomor WhatsApp untuk invoice cadangan. Hindari meminta alamat rumah atau registrasi akun baru."
+  - question: "Mengapa desain sederhana dengan load speed di bawah 2 detik lebih laku?"
+    answer: "Pengunjung ponsel cenderung menutup halaman yang lambat atau penuh distraksi dalam 5 detik pertama, sehingga tampilan bersih dan tombol QRIS instan menjaga fokus menuju pembayaran."
 ---
 
 Pernah nggak kamu ngeklik link produk di bio Instagram seseorang, lalu pas kebuka... layarnya lama banget dimuat, animasinya muter-muter bikin pusing, font-nya warna-warni nggak karuan, dan kamu harus scroll panjang cuma buat nyari tahu: *"Ini sebenarnya jualan apa sih?"*
@@ -73,7 +82,7 @@ Belanja di internet selalu memicu rasa was-was. Atasi ini dengan:
 2. **Garansi Uang Kembali:** *"Coba pelajari materinya. Kalau dalam 14 hari kamu merasa produk ini nggak ada gunanya buat bisnismu, hubungi kami dan kami kembalikan uangmu 100% tanpa ribet."*
 
 ### Blok 5: Checkout Bersih Tanpa Hambatan
-Ini rahasia terpenting: **Jangan minta data yang nggak kamu butuhkan!**
+Ini rahasia terpenting yang sejalan dengan riset kegunaan checkout dari [Baymard Institute](https://baymard.com): **Jangan minta data yang nggak kamu butuhkan!**
 Untuk produk digital, kamu cuma butuh:
 1. Nama Lengkap
 2. Alamat Email (buat kirim link akses)
@@ -92,7 +101,7 @@ Nggak perlu minta alamat rumah lengkap, kode pos, atau nomor KTP. Semakin sediki
 | Memaksa calon pembeli buat akun baru dan verifikasi email rumit | Langsung checkout instan via QRIS di satu halaman yang sama |
 
 > **Catatan Buat Kamu:**
-> Dengan menggunakan platform seperti [SitusBisnis](https://situsbisnis.com), seluruh tata letak landing page mobile-first dan formulir checkout QRIS ini sudah tersedia siap pakai. Kamu tinggal fokus isi teks penawaranmu tanpa perlu menyewa programmer mahal.
+> Dengan menggunakan platform seperti [SitusBisnis](https://situsbisnis.com), seluruh tata letak landing page mobile-first dan formulir checkout [Bank Indonesia (QRIS)](https://www.bi.go.id) ini sudah tersedia siap pakai. Kamu tinggal fokus isi teks penawaranmu tanpa perlu menyewa programmer mahal.
 
 ---
 

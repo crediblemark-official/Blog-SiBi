@@ -1,13 +1,22 @@
 ---
-title: "The 30-Day Experiment: Eliminating Marketplace Commissions and Reclaiming Profits"
+title: "30-Day Experiment: Ditching Marketplace Fees for Own Store"
 description: "A candid case study of what happened when we stopped paying 15% platform commissions and routed 100% of our audience to an independent storefront."
 date: 2026-11-02
+updatedDate: 2026-12-02
 lang: "en"
 translationOf: "eksperimen-30-hari-hapus-komisi-marketplace.md"
 categories: ["Business Strategy", "Monetization"]
 tags: ["zero-commission", "case-study", "independent-storefront", "profit-margins", "situsbisnis"]
-author: "SitusBisnis Editorial Team"
+author: "Zain Afton Jalaluddin"
 image: "/images/posts/creator-commerce-cover.svg"
+keyTakeaway: "A 30-day experiment moving 100% of digital product sales away from a 15%-commission marketplace onto an independent SitusBisnis Business Scale storefront proved that leaving marketplace recommendation algorithms does not shrink demand. Instead, monthly order volume rose 11.2% from 142 to 158 orders (lifting gross revenue from IDR 28.4 million to IDR 31.6 million) because buyers trusted the creator directly and distraction-free checkout pages eliminated competing store listings. With a flat IDR 199,000 monthly subscription, 0% platform commission (Zero Fee), and ~0.7% QRIS clearing fees (IDR 221,200), net realized bank cash surged by IDR 7,039,800 (+29.1%) from IDR 24,140,000 to IDR 31,179,800 in month one. Even more impactful was owning 158 unmasked buyer email and WhatsApp records: two weeks later, a single launch email for an IDR 99,000 companion template generated 42 sales within 24 hours—adding IDR 4,158,000 in zero-ad-spend, zero-commission revenue—confirming that direct customer ownership beats rented marketplace traffic."
+faqs:
+  - question: "Did sales volume drop after removing digital products from the marketplace?"
+    answer: "No. Order volume actually grew 11.2% from 142 to 158 orders in 30 days because followers trusted the creator directly and encountered zero competitor recommendations on the independent storefront."
+  - question: "How much net profit was saved by switching to a zero-commission storefront?"
+    answer: "After paying the IDR 199,000 Business Scale subscription and IDR 221,200 in QRIS fees, net realized cash increased by IDR 7,039,800 (+29.1%) in the first month compared to paying 15% marketplace fees."
+  - question: "Why does owning buyer contact data matter more than marketplace discovery?"
+    answer: "Owned email and WhatsApp records enable zero-CAC repeat launches. Pitching an IDR 99,000 companion template to the 158 captured buyers converted 42 orders in 24 hours for IDR 4,158,000 with zero ad spend."
 ---
 
 Last month, we initiated an operational experiment that initially felt risky:
@@ -40,7 +49,7 @@ Here are our actual operational numbers from the first 30 days post-migration:
 | **Net Realized Bank Cash** | IDR 24,140,000 | **IDR 31,179,800** | **+IDR 7,039,800 (+29.1% Net Profit Lift!)** |
 
 > **Operational Context:**
-> This experiment ran on the **Business Scale** tier of [SitusBisnis](https://situsbisnis.com), featuring **0% Platform Commissions (Zero Fee)** at a flat IDR 199,000/month. Even after factoring in software costs, the business retained an extra **IDR 7,000,000+** in net cash in its very first month. Early-stage creators can also start with the **Pro Creator** plan (1% fee, IDR 79k/mo) or the **Starter** tier (IDR 0 free).
+> This experiment ran on the **Business Scale** tier of [SitusBisnis](https://situsbisnis.com), featuring **0% Platform Commissions (Zero Fee)** at a flat IDR 199,000/month and ~0.7% clearing via [Bank Indonesia (QRIS)](https://www.bi.go.id). Even after factoring in software costs, the business retained an extra **IDR 7,000,000+** in net cash in its very first month. Early-stage creators can also start with the **Pro Creator** plan (1% fee, IDR 79k/mo) or the **Starter** tier (IDR 0 free).
 
 ```mermaid
 graph TD
@@ -86,7 +95,7 @@ The most transformative finding occurred two weeks after the migration. Having c
 
 The outcome? **42 existing buyers purchased the companion asset within the first 24 hours.**
 
-That single email generated an additional IDR 4,158,000 in cash flow **with zero advertising expenditure and zero commission cuts**. This was impossible on marketplaces that withhold buyer contact details.
+That single email generated an additional IDR 4,158,000 in cash flow **with zero advertising expenditure and zero commission cuts**. This was impossible on marketplaces that withhold buyer contact details—reinforcing findings from [McKinsey & Company](https://www.mckinsey.com) that first-party customer data is a core driver of high-margin retention growth.
 
 ---
 

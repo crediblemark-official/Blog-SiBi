@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
+import { slugify } from '../../utils/slug';
 
 const allPosts = await getCollection('blog');
 const posts = allPosts.filter((p) => p.data.lang === 'en');
@@ -11,7 +12,8 @@ const sortedPosts = posts.sort((a, b) => {
 });
 
 const featuredPost = sortedPosts[0];
-const remainingPosts = sortedPosts.slice(1);
+const initialPosts = sortedPosts.slice(0, 9);
+const totalPostsCount = sortedPosts.length;
 const allCategories = ['All', ...Array.from(new Set(sortedPosts.flatMap(p => p.data.categories || [])))];
 ---
 
@@ -91,8 +93,8 @@ const allCategories = ['All', ...Array.from(new Set(sortedPosts.flatMap(p => p.d
                     <img src="/logo.png" alt="SitusBisnis" class="w-full h-full object-contain" />
                   </div>
                   <div>
-                    <span class="font-bold text-slate-900 text-xs block leading-tight">{featuredPost.data.author}</span>
-                    <span class="text-slate-400 text-[10px]">SitusBisnis Editorial</span>
+                    <a href="/en/about/" class="font-bold text-slate-900 hover:text-amber-700 text-xs block leading-tight transition-colors">{featuredPost.data.author}</a>
+                    <span class="text-slate-400 text-[10px]">Founder &amp; Digital Commerce Strategist</span>
                   </div>
                 </div>
 
@@ -126,12 +128,13 @@ const allCategories = ['All', ...Array.from(new Set(sortedPosts.flatMap(p => p.d
         </div>
 
         <!-- Category Pills -->
-        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1">
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1" id="en-category-filter-group">
           {allCategories.map((cat, idx) => (
             <button
               type="button"
+              data-cat={cat}
               class:list={[
-                "px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition-all select-none shrink-0",
+                "en-filter-btn px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition-all select-none shrink-0 cursor-pointer",
                 idx === 0
                   ? "bg-slate-950 text-white font-bold shadow-2xs"
                   : "bg-white hover:bg-slate-100 text-slate-600 border border-slate-200/80"
@@ -143,10 +146,11 @@ const allCategories = ['All', ...Array.from(new Set(sortedPosts.flatMap(p => p.d
         </div>
       </div>
 
-      <!-- Articles Grid -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 px-4 sm:px-0">
-        {sortedPosts.map((post) => {
+      <!-- Articles Grid (SSR top 9; rest loaded on demand via /posts-index-en.json) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 px-4 sm:px-0" id="en-posts-grid">
+        {initialPosts.map((post) => {
           const postSlug = post.id.replace(/^en\//, '').replace(/\.mdx?$/, '');
+          const primaryCategory = post.data.categories?.[0] || 'Strategy';
           return (
             <article class="group bg-white rounded-2xl border border-slate-200/80 overflow-hidden hover:border-amber-500/40 hover:shadow-md transition-all duration-200 flex flex-col justify-between">
               <div>
@@ -161,9 +165,9 @@ const allCategories = ['All', ...Array.from(new Set(sortedPosts.flatMap(p => p.d
 
                 <div class="p-4 sm:p-5 space-y-2.5">
                   <div class="flex items-center gap-2 text-[11px] font-mono">
-                    <span class="text-amber-800 bg-amber-50 px-2 py-0.5 rounded-full border border-amber-200/70 font-semibold">
-                      {post.data.categories?.[0] || 'Strategy'}
-                    </span>
+                    <a href={`/en/kategori/${slugify(primaryCategory)}/`} class="text-amber-800 bg-amber-50 hover:bg-amber-100 px-2 py-0.5 rounded-full border border-amber-200/70 font-semibold transition-colors">
+                      {primaryCategory}
+                    </a>
                     <span class="text-slate-300">•</span>
                     <span class="text-slate-400 font-medium">
                       {new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric' }).format(new Date(post.data.date))}
@@ -197,6 +201,23 @@ const allCategories = ['All', ...Array.from(new Set(sortedPosts.flatMap(p => p.d
           );
         })}
       </div>
+
+      <!-- Load More & Status Area -->
+      <div id="en-load-more-container" class="mt-8 flex flex-col items-center justify-center text-center">
+        <button
+          id="en-load-more-btn"
+          type="button"
+          class:list={[
+            "inline-flex items-center gap-2 px-6 py-3 rounded-full bg-slate-950 hover:bg-amber-600 active:scale-95 text-white font-bold text-xs sm:text-sm shadow-sm transition-all cursor-pointer",
+            totalPostsCount <= 9 ? "hidden" : ""
+          ]}
+        >
+          <span>Load More ({Math.max(0, totalPostsCount - 9)} remaining)</span>
+        </button>
+        <p id="en-post-count-label" class="text-xs text-slate-400 mt-3 font-mono">
+          {totalPostsCount <= 9 ? `Showing all ${totalPostsCount} articles` : `Showing 9 of ${totalPostsCount} articles`}
+        </p>
+      </div>
     </section>
 
     <!-- 4. Global Platform CTA Banner -->
@@ -227,3 +248,124 @@ const allCategories = ['All', ...Array.from(new Set(sortedPosts.flatMap(p => p.d
 
   </div>
 </BaseLayout>
+
+<script>
+  interface EnPostItem {
+    url: string;
+    title: string;
+    description: string;
+    author: string;
+    image: string;
+    dateFormatted: string;
+    primaryCategory: string;
+    primaryCategorySlug: string;
+    categories: string[];
+  }
+
+  function escapeEnHtml(str: string): string {
+    return str
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function buildEnCard(p: EnPostItem): string {
+    return `
+      <article class="group bg-white rounded-2xl border border-slate-200/80 overflow-hidden hover:border-amber-500/40 hover:shadow-md transition-all duration-200 flex flex-col justify-between">
+        <div>
+          <a href="${escapeEnHtml(p.url)}" class="aspect-[16/10] overflow-hidden bg-slate-100 block">
+            <img src="${escapeEnHtml(p.image)}" alt="${escapeEnHtml(p.title)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+          </a>
+          <div class="p-4 sm:p-5 space-y-2.5">
+            <div class="flex items-center gap-2 text-[11px] font-mono">
+              <a href="/en/kategori/${escapeEnHtml(p.primaryCategorySlug)}/" class="text-amber-800 bg-amber-50 hover:bg-amber-100 px-2 py-0.5 rounded-full border border-amber-200/70 font-semibold transition-colors">${escapeEnHtml(p.primaryCategory)}</a>
+              <span class="text-slate-300">•</span>
+              <span class="text-slate-400 font-medium">${escapeEnHtml(p.dateFormatted)}</span>
+            </div>
+            <h3 class="text-base sm:text-lg font-black text-slate-950 tracking-tight leading-snug group-hover:text-amber-600 transition-colors">
+              <a href="${escapeEnHtml(p.url)}">${escapeEnHtml(p.title)}</a>
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed line-clamp-3">${escapeEnHtml(p.description)}</p>
+          </div>
+        </div>
+        <div class="p-4 sm:p-5 pt-0 border-t border-slate-50 flex items-center justify-between mt-auto">
+          <span class="text-[11px] font-medium text-slate-400">${escapeEnHtml(p.author)}</span>
+          <a href="${escapeEnHtml(p.url)}" class="text-xs font-bold text-amber-600 group-hover:text-amber-700 inline-flex items-center gap-1">
+            <span>Read</span> →
+          </a>
+        </div>
+      </article>
+    `;
+  }
+
+  function initEnPagination() {
+    const grid = document.getElementById('en-posts-grid');
+    const filterBtns = document.querySelectorAll<HTMLButtonElement>('.en-filter-btn');
+    const loadMoreBtn = document.getElementById('en-load-more-btn');
+    const countLabel = document.getElementById('en-post-count-label');
+    if (!grid) return;
+
+    const BATCH_SIZE = 9;
+    let currentCategory = 'All';
+    let visibleLimit = BATCH_SIZE;
+    let cached: EnPostItem[] | null = null;
+
+    async function loadIndex(): Promise<EnPostItem[]> {
+      if (cached) return cached;
+      const res = await fetch('/posts-index-en.json');
+      if (!res.ok) throw new Error('Failed to fetch English posts index');
+      cached = (await res.json()) as EnPostItem[];
+      return cached;
+    }
+
+    async function render() {
+      const all = await loadIndex();
+      const matching = currentCategory === 'All'
+        ? all
+        : all.filter((p) => p.categories.includes(currentCategory));
+      const shown = matching.slice(0, visibleLimit);
+      grid!.innerHTML = shown.map(buildEnCard).join('');
+
+      if (loadMoreBtn) {
+        if (shown.length < matching.length) {
+          loadMoreBtn.style.display = 'inline-flex';
+          const span = loadMoreBtn.querySelector('span');
+          if (span) span.textContent = `Load More (${matching.length - shown.length} remaining)`;
+        } else {
+          loadMoreBtn.style.display = 'none';
+        }
+      }
+      if (countLabel) {
+        countLabel.textContent = shown.length >= matching.length
+          ? `Showing all ${matching.length} articles`
+          : `Showing ${shown.length} of ${matching.length} articles`;
+      }
+    }
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        currentCategory = btn.dataset.cat || 'All';
+        visibleLimit = BATCH_SIZE;
+        filterBtns.forEach((b) => {
+          b.classList.remove('bg-slate-950', 'text-white', 'font-bold', 'shadow-2xs');
+          b.classList.add('bg-white', 'text-slate-600', 'border', 'border-slate-200/80');
+        });
+        btn.classList.remove('bg-white', 'text-slate-600', 'border', 'border-slate-200/80');
+        btn.classList.add('bg-slate-950', 'text-white', 'font-bold', 'shadow-2xs');
+        render().catch((e) => console.error(e));
+      });
+    });
+
+    if (loadMoreBtn) {
+      loadMoreBtn.addEventListener('click', () => {
+        visibleLimit += BATCH_SIZE;
+        render().catch((e) => console.error(e));
+      });
+    }
+  }
+
+  initEnPagination();
+  document.addEventListener('astro:page-load', initEnPagination);
+</script>

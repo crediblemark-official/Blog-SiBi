@@ -29,6 +29,8 @@ const sortedPosts = posts.sort((a, b) => {
 });
 
 const featuredPost = sortedPosts[0];
+const initialPosts = sortedPosts.slice(0, 9);
+const totalPostsCount = sortedPosts.length;
 const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p.data.categories || [])))];
 ---
 
@@ -120,8 +122,8 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
                     <img src="/logo.png" alt="SitusBisnis" class="w-full h-full object-contain" />
                   </div>
                   <div>
-                    <span class="font-bold text-slate-900 text-xs block leading-tight">{featuredPost.data.author}</span>
-                    <span class="text-slate-400 text-[10px]">SitusBisnis Editorial</span>
+                    <a href="/tentang/" class="font-bold text-slate-900 hover:text-amber-700 text-xs block leading-tight transition-colors">{featuredPost.data.author}</a>
+                    <span class="text-slate-400 text-[10px]">Founder &amp; Strategis Bisnis Digital</span>
                   </div>
                 </div>
 
@@ -245,9 +247,9 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
         </div>
       </div>
 
-      <!-- Grid of Articles -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0 sm:gap-8 divide-y sm:divide-y-0 divide-slate-200/80" id="posts-grid">
-        {sortedPosts.map((post) => {
+      <!-- Grid of Articles (SSR top 9 for lean HTML payload; rest loaded via /posts-index-id.json) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0 sm:gap-8 divide-y sm:divide-y-0 divide-slate-200/80" id="posts-grid" data-total={totalPostsCount}>
+        {initialPosts.map((post) => {
           const postSlug = post.id.replace(/\.mdx?$/, '');
           const postDate = new Intl.DateTimeFormat('id-ID', {
             year: 'numeric',
@@ -313,14 +315,19 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
         <button
           id="load-more-btn"
           type="button"
-          class="group inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-slate-950 hover:bg-amber-600 active:scale-95 text-white font-bold text-xs sm:text-sm shadow-sm hover:shadow transition-all duration-200 cursor-pointer"
+          class:list={[
+            "group inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-slate-950 hover:bg-amber-600 active:scale-95 text-white font-bold text-xs sm:text-sm shadow-sm hover:shadow transition-all duration-200 cursor-pointer",
+            totalPostsCount <= 9 ? "hidden" : ""
+          ]}
         >
-          <span>Muat Lebih Banyak</span>
+          <span>Muat Lebih Banyak ({Math.max(0, totalPostsCount - 9)} tersisa)</span>
           <svg class="w-4 h-4 text-slate-300 group-hover:text-white transition-transform duration-200 group-hover:translate-y-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
           </svg>
         </button>
-        <p id="post-count-label" class="text-xs text-slate-400 mt-3 font-mono"></p>
+        <p id="post-count-label" class="text-xs text-slate-400 mt-3 font-mono">
+          {totalPostsCount <= 9 ? `Menampilkan semua ${totalPostsCount} artikel` : `Menampilkan 9 dari total ${totalPostsCount} artikel`}
+        </p>
       </div>
 
       <!-- Empty State for Filter -->
@@ -418,68 +425,100 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
 </style>
 
 <script>
+  interface PostIndexItem {
+    slug: string;
+    url: string;
+    title: string;
+    description: string;
+    author: string;
+    image: string;
+    dateISO: string;
+    dateFormatted: string;
+    primaryCategory: string;
+    primaryCategorySlug: string;
+    categories: string[];
+    seriesPart: number | null;
+  }
+
+  function escapeHtml(str: string): string {
+    return str
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function buildCardHtml(p: PostIndexItem): string {
+    const seriesBadge = p.seriesPart !== null
+      ? `<span class="inline-block text-amber-950 bg-amber-200/70 border border-amber-300/80 px-2 py-0.5 rounded-full font-bold font-mono text-[9.5px]">Seri #${p.seriesPart}</span>`
+      : '';
+    return `
+      <article class="post-card card-fade-in group flex flex-col bg-white rounded-none sm:rounded-2xl border-x-0 sm:border border-y sm:border-y border-slate-200/80 overflow-hidden hover:border-amber-500/50 hover:shadow-md transition-all duration-200">
+        <a href="${escapeHtml(p.url)}" class="aspect-[16/10] overflow-hidden bg-slate-100 block relative">
+          <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+        </a>
+        <div class="p-4 sm:p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1.5 mb-2">
+              <a href="/kategori/${escapeHtml(p.primaryCategorySlug)}/" class="inline-block text-amber-800 bg-amber-50 hover:bg-amber-100 px-2.5 py-0.5 rounded-full border border-amber-200/60 font-semibold font-mono text-[10px] sm:text-[11px] transition-colors">${escapeHtml(p.primaryCategory)}</a>
+              ${seriesBadge}
+            </div>
+            <h3 class="text-sm sm:text-lg font-bold text-slate-950 group-hover:text-amber-600 transition-colors line-clamp-2 leading-snug mb-2">
+              <a href="${escapeHtml(p.url)}">${escapeHtml(p.title)}</a>
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-600 line-clamp-2 leading-relaxed mb-4 font-normal">${escapeHtml(p.description)}</p>
+          </div>
+          <div class="pt-3 sm:pt-4 border-t border-slate-100 flex items-center justify-between text-[11px] sm:text-xs text-slate-400">
+            <span class="font-medium text-slate-500">${escapeHtml(p.author)}</span>
+            <time datetime="${escapeHtml(p.dateISO)}">${escapeHtml(p.dateFormatted)}</time>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
   function initPostsPagination() {
+    const grid = document.getElementById('posts-grid');
     const filterBtns = document.querySelectorAll<HTMLButtonElement>('.filter-btn');
-    const postCards = Array.from(document.querySelectorAll<HTMLElement>('.post-card'));
     const loadMoreContainer = document.getElementById('load-more-container');
     const loadMoreBtn = document.getElementById('load-more-btn');
     const postCountLabel = document.getElementById('post-count-label');
     const emptyState = document.getElementById('empty-posts-state');
 
-    if (!postCards.length) return;
+    if (!grid) return;
 
     const BATCH_SIZE = 9;
     let currentCategory = 'Semua';
     let visibleLimit = BATCH_SIZE;
+    let cachedPosts: PostIndexItem[] | null = null;
 
-    function render() {
-      // Find cards matching current active category
-      const matchingCards = postCards.filter((card) => {
-        const cats = card.dataset.categories || '';
-        return currentCategory === 'Semua' || cats.includes(currentCategory);
-      });
+    async function ensureIndexLoaded(): Promise<PostIndexItem[]> {
+      if (cachedPosts) return cachedPosts;
+      const res = await fetch('/posts-index-id.json');
+      if (!res.ok) throw new Error('Failed to load posts index');
+      cachedPosts = (await res.json()) as PostIndexItem[];
+      return cachedPosts;
+    }
 
-      // Hide all non-matching cards immediately
-      postCards.forEach((card) => {
-        const cats = card.dataset.categories || '';
-        const isMatch = currentCategory === 'Semua' || cats.includes(currentCategory);
-        if (!isMatch) {
-          card.style.display = 'none';
-          card.classList.remove('card-fade-in');
-        }
-      });
+    async function renderFromIndex() {
+      const all = await ensureIndexLoaded();
+      const matching = currentCategory === 'Semua'
+        ? all
+        : all.filter((p) => p.categories.includes(currentCategory));
 
-      // Show matching cards up to visibleLimit
-      matchingCards.forEach((card, idx) => {
-        if (idx < visibleLimit) {
-          const wasHidden = card.style.display === 'none';
-          card.style.display = 'flex';
-          if (wasHidden) {
-            card.classList.add('card-fade-in');
-          }
-        } else {
-          card.style.display = 'none';
-          card.classList.remove('card-fade-in');
-        }
-      });
+      const toShow = matching.slice(0, visibleLimit);
+      grid!.innerHTML = toShow.map(buildCardHtml).join('');
 
-      const totalMatching = matchingCards.length;
-      const currentlyShown = Math.min(visibleLimit, totalMatching);
+      const totalMatching = matching.length;
+      const currentlyShown = toShow.length;
 
-      // Handle Empty State
       if (emptyState) {
         emptyState.style.display = totalMatching === 0 ? 'block' : 'none';
       }
-
-      // Handle Load More Container & Button
       if (loadMoreContainer) {
-        if (totalMatching === 0) {
-          loadMoreContainer.style.display = 'none';
-        } else {
-          loadMoreContainer.style.display = 'flex';
-        }
+        loadMoreContainer.style.display = totalMatching === 0 ? 'none' : 'flex';
       }
-
       if (loadMoreBtn) {
         if (currentlyShown < totalMatching) {
           loadMoreBtn.style.display = 'inline-flex';
@@ -492,8 +531,6 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
           loadMoreBtn.style.display = 'none';
         }
       }
-
-      // Handle Post Count Label
       if (postCountLabel) {
         if (totalMatching === 0) {
           postCountLabel.textContent = '';
@@ -505,14 +542,11 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
       }
     }
 
-    // Attach filter button click handlers
     filterBtns.forEach((btn) => {
       btn.addEventListener('click', () => {
-        const selected = btn.dataset.cat || 'Semua';
-        currentCategory = selected;
-        visibleLimit = BATCH_SIZE; // reset visible batch on category switch
+        currentCategory = btn.dataset.cat || 'Semua';
+        visibleLimit = BATCH_SIZE;
 
-        // Update active filter button styling
         filterBtns.forEach((b) => {
           b.classList.remove('bg-slate-950', 'text-white', 'font-bold', 'shadow-2xs');
           b.classList.add('bg-slate-100', 'text-slate-600');
@@ -520,23 +554,18 @@ const allCategories = ['Semua', ...Array.from(new Set(sortedPosts.flatMap(p => p
         btn.classList.remove('bg-slate-100', 'text-slate-600');
         btn.classList.add('bg-slate-950', 'text-white', 'font-bold', 'shadow-2xs');
 
-        render();
+        renderFromIndex().catch((err) => console.error(err));
       });
     });
 
-    // Attach load more button click handler
     if (loadMoreBtn) {
       loadMoreBtn.addEventListener('click', () => {
         visibleLimit += BATCH_SIZE;
-        render();
+        renderFromIndex().catch((err) => console.error(err));
       });
     }
-
-    // Initial render
-    render();
   }
 
-  // Run on initial page load
   initPostsPagination();
   document.addEventListener('astro:page-load', initPostsPagination);
 </script>

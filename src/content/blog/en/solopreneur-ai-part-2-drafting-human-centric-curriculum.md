@@ -1,18 +1,27 @@
 ---
-title: "Drafting Human-Centric Curriculum and Worksheets Without Robotic AI Slop"
+title: "Drafting Human-Centric Modules Without Robotic AI Slop"
 description: "Solopreneur AI Part 2: The hybrid drafting framework that blends the drafting speed of AI with authentic personal anecdotes and local case studies."
 date: 2026-11-02T14:15:00.000Z
+updatedDate: 2026-12-02
 lang: "en"
 translationOf: "solopreneur-ai-part-2-menyusun-draf-modul-anti-robot.md"
 categories: ["Business Strategy", "Monetization"]
 tags: ["solopreneur-ai", "curriculum-design", "anti-slop", "digital-products"]
-author: "SitusBisnis Editorial Team"
+author: "Zain Afton Jalaluddin"
 image: "/images/posts/solopreneur-ai-cover.svg"
 series:
   id: "solopreneur-ai-playbook"
   name: "Solopreneur AI Playbook"
   part: 2
   totalParts: 4
+keyTakeaway: "Drafting digital modules and worksheets with AI without producing generic robotic slop relies on The Human-AI Sandwich Method, a hybrid workflow combining automated speed with human judgment. In layer one, the creator defines the core thesis and lived field anecdotes; in layer two, AI generates a structured outline and rough paragraphs in roughly 10 seconds; and in layer three, the author edits the voice, strips formulaic openers such as in today's fast-paced digital landscape, and injects concrete numbers like a $500 budget or two-hour sprint. Enforcing three style guardrails—banning cliché transitions, capping active sentences under 18 words while addressing the reader as you, and requiring comparison tables or sequential checklists instead of dense prose walls—keeps content scannable. Pairing each chapter with a self-audit diagnostic checklist and plug-and-play swipe scripts lets solopreneurs finalize one high-value commercial module in about 30 minutes without sacrificing credibility."
+faqs:
+  - question: "What is The Human-AI Sandwich Method for creating digital curriculum?"
+    answer: "It is a three-step workflow where a human defines the thesis and lived examples first, AI generates structural outlines and rough drafts rapidly, and the human author refines voice and metrics at the end."
+  - question: "Which prompt guardrails remove robotic AI phrasing from draft lessons?"
+    answer: "Explicitly ban cliché openers, restrict active sentences to under 18 words addressing the reader directly as you, and instruct the model to output structured tables or checklists."
+  - question: "Why should every digital module conclude with an actionable worksheet?"
+    answer: "Adding a self-audit diagnostic checklist and plug-and-play swipe scripts turns passive reading material into an immediate implementation tool that increases perceived product value."
 ---
 
 Have you ever purchased a digital guide or e-book, only to realize on page one: *"This is a 100% unedited ChatGPT output"*?
@@ -26,7 +35,7 @@ Deliverables of this nature leave customers feeling shortchanged and permanently
 
 Following our [problem-discovery framework](/en/posts/solopreneur-ai-part-1-problem-discovery-knowledge-curation/), Part 2 of the *Solopreneur AI Playbook* covers production: **how to draft high-velocity modules and worksheets using AI while preserving authentic human voice and operational depth**.
 
-The operational solution is **The Human-AI Sandwich Method**: AI constructs structural skeletons and rapid draft blocks, while the human author injects lived experience, real metrics, and specific case studies.
+The operational solution is **The Human-AI Sandwich Method**: AI constructs structural skeletons and rapid draft blocks, while the human author injects lived experience, real metrics, and specific case studies. This hybrid human-in-the-loop pattern aligns with findings from [Harvard Business Review](https://hbr.org) and [McKinsey & Company](https://www.mckinsey.com), which emphasize that combining generative AI speed with domain-expert editing yields stronger commercial outcomes than unedited automation.
 
 ```mermaid
 graph TD

@@ -1,13 +1,22 @@
 ---
-title: "The Ultimate Comparison of Digital Product Selling Platforms and Transaction Fees"
+title: "Indonesia Digital Product Platform Fee Comparison Guide"
 description: "In-depth research comparing fee structures across Lynk.id, Mayar, KaryaKarsa, Tribelio, and SitusBisnis (Starter 5%, Pro 1%, Scale 0% Zero Fee)."
 date: 2026-11-02T08:00:00.000Z
+updatedDate: 2026-12-02
 categories: ["Business Strategy"]
 tags: ["platform-comparison", "digital-product-fees", "platform-costs", "situsbisnis", "creator-economy", "low-commissions"]
-author: "SitusBisnis Editorial Team"
+author: "Zain Afton Jalaluddin"
 image: "/images/posts/platform-comparison-cover.svg"
 lang: "en"
 translationOf: "perbandingan-biaya-platform-jual-produk-digital-indonesia.md"
+keyTakeaway: "Choosing a digital product platform in Indonesia directly determines net profit retention as monthly sales scale into hundreds of orders. Lynk.id charges 5% on free accounts and continues deducting a 3% sales commission even on its IDR 99,000/month Pro plan. Mayar.id charges a 3%–4% platform fee on top of payment gateway charges and VAT (4.5%–6% effective total), KaryaKarsa takes a 10% platform cut, and Tribelio requires IDR 149,000–398,000/month fixed subscriptions. By contrast, SitusBisnis provides transparent tiered pricing: Starter at IDR 0 (5% fee), Basic at IDR 69,000/month (2% fee), Pro Creator at IDR 79,000/month or IDR 468,000/year (just 1% fee with pure white-label, unlimited pages, and 3 storefronts), and Business Scale at IDR 199,000/month with 0% sales commission (Zero Fee) outside standard Bank Indonesia QRIS ~0.7% gateway fees—plus 100% exportable first-party CRM customer data for email and WhatsApp retention."
+faqs:
+  - question: "Which Indonesian digital product platform offers 0% sales commission?"
+    answer: "SitusBisnis Business Scale (IDR 199,000/month or IDR 1,590,000/year) charges 0% platform commission (Zero Fee) on unlimited products and up to 10 storefronts, leaving only standard payment gateway costs."
+  - question: "Does Lynk.id Pro still deduct a transaction commission per sale?"
+    answer: "Yes. Despite the IDR 99,000 monthly subscription fee, Lynk.id Pro still deducts a 3% commission per transaction plus IDR 5,000 per bank payout."
+  - question: "Why does CRM ownership matter when comparing creator storefront platforms?"
+    answer: "Platforms that mask buyer emails and WhatsApp numbers prevent repeat launches and retention marketing. Exporting clean first-party CRM contacts lets creators monetize repeat buyers without paying ad costs again."
 ---
 
 
@@ -21,7 +30,7 @@ However, once sales volume climbs into hundreds of monthly orders, the reality s
 
 Even more concerning: **many platforms obscure customer contact details**, preventing creators from building long-term direct marketing relationships with their own buyers.
 
-This guide provides an objective, data-backed comparative audit of popular platforms—including **Lynk.id, Mayar.id, KaryaKarsa, and Tribelio**—alongside the tiered pricing architecture of **[SitusBisnis](https://situsbisnis.com)**.
+This guide provides an objective, data-backed comparative audit of popular platforms—including **Lynk.id, Mayar.id, KaryaKarsa, and Tribelio**—alongside the tiered pricing architecture of **[SitusBisnis](https://situsbisnis.com)**, grounded in local payment standards such as [Bank Indonesia QRIS](https://www.bi.go.id) and Indonesia's internet market growth tracked by [APJII](https://apjii.or.id).
 
 ```mermaid
 graph TD

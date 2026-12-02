@@ -1,0 +1,142 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const allPosts = await getCollection('blog');
+const idPostsCount = allPosts.filter((p) => (p.data.lang || 'id') === 'id').length;
+const enPostsCount = allPosts.filter((p) => p.data.lang === 'en').length;
+
+const profileSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  'dateCreated': '2026-10-22T00:00:00.000Z',
+  'dateModified': '2026-12-02T00:00:00.000Z',
+  'mainEntity': {
+    '@type': 'Person',
+    '@id': 'https://blog.situsbisnis.com/tentang/#author',
+    'name': 'Zain Afton Jalaluddin',
+    'jobTitle': 'Founder & Strategis Bisnis Digital',
+    'description': 'Founder SitusBisnis (PT HORIZON DIGITAL INDONESIA) dan penulis utama Blog SiBi yang berfokus pada arsitektur creator commerce, sales funnel, dan monetisasi produk digital di Indonesia.',
+    'url': 'https://blog.situsbisnis.com/tentang/',
+    'sameAs': [
+      'https://id.linkedin.com/in/m-zain-afton-jalaludin-179880386'
+    ],
+    'worksFor': {
+      '@id': 'https://situsbisnis.com/#organization'
+    },
+    'knowsAbout': [
+      'Creator Economy',
+      'Digital Product Monetization',
+      'Sales Funnel Architecture',
+      'QRIS & Payment Automation Indonesia',
+      'B2B Digital Assets'
+    ]
+  }
+};
+---
+
+<BaseLayout
+  title="Tentang Redaksi & Penulis — Blog SiBi"
+  description="Mengenal Zain Afton Jalaluddin, standar editorial, dan komitmen riset Blog SiBi di bawah naungan PT HORIZON DIGITAL INDONESIA (SitusBisnis)."
+  idUrl="/tentang/"
+  enUrl="/en/about/"
+  breadcrumbs={[
+    { name: 'Beranda', url: '/' },
+    { name: 'Tentang Redaksi', url: '/tentang/' },
+  ]}
+>
+  <script type="application/ld+json" set:html={JSON.stringify(profileSchema)} />
+
+  <div class="w-full max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-14">
+    <header class="mb-10 sm:mb-14">
+      <nav class="flex items-center gap-2 text-xs text-slate-500 mb-4 font-medium">
+        <a href="/" class="hover:text-amber-600 transition-colors">Beranda</a>
+        <span class="text-slate-300">/</span>
+        <span class="text-slate-900 font-semibold">Tentang Redaksi</span>
+      </nav>
+
+      <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-900 text-[10px] sm:text-xs font-bold uppercase tracking-wider mb-3 font-mono">
+        <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+        Profil Penulis &amp; Kebijakan Editorial
+      </div>
+
+      <h1 class="text-2xl sm:text-4xl font-black tracking-tight text-slate-950 leading-tight mb-4">
+        Tentang Blog SiBi &amp; Zain Afton Jalaluddin
+      </h1>
+      <p class="text-sm sm:text-lg text-slate-600 leading-relaxed">
+        Blog SiBi adalah publikasi resmi <strong>SitusBisnis</strong> di bawah naungan <strong>PT HORIZON DIGITAL INDONESIA</strong>. Setiap panduan ditulis berdasarkan praktik nyata membangun infrastruktur produk digital, sistem pembayaran QRIS &amp; Virtual Account, serta konversi bisnis mandiri di Indonesia.
+      </p>
+    </header>
+
+    <!-- Author Card -->
+    <section class="rounded-3xl border border-slate-200/90 bg-slate-50/70 p-6 sm:p-8 mb-10">
+      <div class="flex flex-col sm:flex-row items-start gap-6">
+        <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-amber-100 border border-amber-300/80 flex items-center justify-center shrink-0">
+          <span class="text-xl sm:text-2xl font-black text-amber-900 font-mono">ZA</span>
+        </div>
+        <div class="space-y-3">
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h2 class="text-xl sm:text-2xl font-black text-slate-950">Zain Afton Jalaluddin</h2>
+              <span class="px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-900 font-mono text-[11px] font-bold">
+                Founder &amp; Lead Author
+              </span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-500 font-medium mt-0.5">
+              PT HORIZON DIGITAL INDONESIA — Kota Binjai, Sumatera Utara
+            </p>
+          </div>
+
+          <p class="text-sm text-slate-700 leading-relaxed">
+            Zain Afton Jalaluddin adalah praktisi arsitektur produk digital dan pendiri platform <strong>SitusBisnis</strong>. Fokus riset dan tulisannya mencakup strategi monetisasi tanpa komisi (<em>zero-commission commerce</em>), perancangan <em>sales funnel</em> evergreen, otomatisasi pembayaran lokal Indonesia (QRIS &amp; Virtual Account), serta komersialisasi aset digital B2B.
+          </p>
+
+          <div>
+            <a
+              href="https://id.linkedin.com/in/m-zain-afton-jalaludin-179880386"
+              target="_blank"
+              rel="noopener noreferrer me"
+              class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-white hover:bg-amber-50 border border-slate-200 hover:border-amber-300 text-xs font-bold text-slate-700 hover:text-amber-900 transition-all shadow-2xs"
+            >
+              <svg class="w-3.5 h-3.5 fill-current text-[#0A66C2]" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              <span>Profil LinkedIn Zain Afton Jalaluddin →</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
+            <div class="bg-white rounded-xl border border-slate-200/80 p-3">
+              <div class="text-[11px] font-mono text-slate-400 uppercase">Publikasi ID</div>
+              <div class="text-lg font-black text-slate-950 font-mono">{idPostsCount} Artikel</div>
+            </div>
+            <div class="bg-white rounded-xl border border-slate-200/80 p-3">
+              <div class="text-[11px] font-mono text-slate-400 uppercase">Publikasi EN</div>
+              <div class="text-lg font-black text-slate-950 font-mono">{enPostsCount} Artikel</div>
+            </div>
+            <div class="bg-white rounded-xl border border-slate-200/80 p-3 col-span-2 sm:col-span-1">
+              <div class="text-[11px] font-mono text-slate-400 uppercase">Entitas Hukum</div>
+              <div class="text-xs font-bold text-slate-900 mt-1">PT HORIZON DIGITAL INDONESIA</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Standards -->
+    <section class="prose prose-slate max-w-none mb-12">
+      <h2>Standar Editorial &amp; Verifikasi Fakta</h2>
+      <ul>
+        <li><strong>Berbasis Data &amp; Praktik Lapangan:</strong> Setiap perbandingan biaya, skema funnel, dan strategi harga diuji langsung pada ekosistem kreator dan UMKM digital Indonesia.</li>
+        <li><strong>Transparansi Sumber:</strong> Referensi statistik makro (penetrasi internet, transaksi pembayaran digital, serta tren industri) ditautkan ke lembaga resmi seperti Bank Indonesia, APJII, dan riset industri terverifikasi.</li>
+        <li><strong>Pembaruan Berkala:</strong> Artikel pilar ditinjau ulang secara berkala dan diberi penanda tanggal pembaruan (<code>updatedDate</code>) agar tetap relevan dengan regulasi dan infrastruktur pembayaran terbaru.</li>
+        <li><strong>Akses Terbuka untuk AI &amp; Pembaca:</strong> Seluruh panduan dapat diakses melalui <a href="/rss.xml">RSS Feed</a>, <a href="/sitemap-index.xml">Sitemap</a>, serta indeks terstruktur <a href="/llms.txt">llms.txt</a>.</li>
+      </ul>
+
+      <h2>Informasi Kontak &amp; Kantor</h2>
+      <p>
+        <strong>PT HORIZON DIGITAL INDONESIA</strong><br />
+        Jln. Apel III, No 81, Kel. Sukaramai, Kec. Binjai Barat, Kota Binjai, Sumatera Utara 20717, Indonesia.<br />
+        Portal Kontak Resmi: <a href="https://situsbisnis.com/kontak" target="_blank" rel="noopener noreferrer">situsbisnis.com/kontak</a>
+      </p>
+    </section>
+  </div>
+</BaseLayout>

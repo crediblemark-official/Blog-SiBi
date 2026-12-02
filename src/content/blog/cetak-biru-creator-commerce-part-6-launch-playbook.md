@@ -1,10 +1,19 @@
 ---
-title: "Panduan Kampanye Peluncuran 7 Hari yang Membuka Keran Penjualan Produk Digital"
+title: "Launch Playbook 7 Hari: Kampanye Peluncuran Produk Digital"
 description: "Cara merancang kampanye peluncuran terstruktur selama 7 hari agar tidak merilis produk ke ruang hampa. Alur pre-launch, cart open, bukti sosial, dan final urgency."
 date: 2026-11-01
+updatedDate: 2026-12-02
+keyTakeaway: "Peluncuran produk digital yang sukses bukanlah satu postingan link di bio, melainkan sebuah kampanye narasi psikologis yang terstruktur selama tujuh hari penuh. The 7-Day Launch Framework memecah kampanye menjadi empat fase berurutan: Fase 1 berupa Hari 1 Teaser masalah dengan tautan halaman waitlist diskon 50 persen dan Hari 2 Behind-the-Scenes untuk membangun bukti otoritas; Fase 2 berupa Hari 3 Cart Open dengan bonus Early Bird 48 jam serta Hari 4 FAQ dan unboxing materi untuk menumpas keraguan; Fase 3 pada Hari 5 menampilkan studi kasus dan testimoni pembeli awal; serta Fase 4 berupa Hari 6 pengingat 24 jam terakhir dan Hari 7 dua email Final Call pukul 09.00 dan 20.00 sebelum harga benar-benar kembali normal tepat pukul 00.00. Karena sekitar 40 persen total penjualan kampanye terjadi pada 48 jam terakhir, menjaga batas waktu etis tanpa manipulasi akan memaksimalkan konversi sekaligus menjaga kepercayaan audiens jangka panjang."
+faqs:
+  - question: "Mengapa sekadar memposting link di bio saat rilis jarang menghasilkan penjualan besar?"
+    answer: "Calon pembeli jarang membeli saat pertama kali melihat produk. Mereka membutuhkan rangkaian edukasi, bukti otoritas, jawaban atas keraguan, dan alasan mendesak yang terstruktur selama beberapa hari."
+  - question: "Kapan puncak penjualan biasanya terjadi dalam kampanye peluncuran 7 hari?"
+    answer: "Sekitar 40 persen dari total transaksi kampanye umumnya masuk pada 48 jam terakhir di Hari 6 dan Hari 7 ketika tenggat waktu penawaran Early Bird dan bonus peluncuran hampir berakhir."
+  - question: "Bagaimana cara menerapkan urgensi peluncuran secara etis?"
+    answer: "Tetapkan batas waktu bonus atau harga Early Bird yang jelas sejak awal, kirim pengingat transparan di hari penutupan, dan pastikan harga benar-benar dinaikkan ke tarif normal tepat saat tenggat berakhir."
 categories: [Funnel Penjualan, Strategi Bisnis]
 tags: [launch-strategy, sales-campaign, email-marketing, urgency, conversion]
-author: "Tim SitusBisnis"
+author: "Zain Afton Jalaluddin"
 image: "/images/posts/creator-commerce-cover.svg"
 series:
   id: "cetak-biru-creator-commerce"
@@ -20,7 +29,7 @@ Hasilnya? Beberapa likes, segelintir klik, dan **penjualan yang lesu**.
 Peluncuran yang sukses bukanlah satu peristiwa tunggal (*event*), melainkan sebuah **rangkaian narasi psikologis (*campaign*)** yang dibangun selama 7 hingga 14 hari:
 > **Orang tidak membeli saat pertama kali mereka mendengar nama produk Anda. Mereka membeli ketika rasa penasaran telah mencapai puncaknya dan ada alasan mendesak untuk bertindak hari ini daripada menundanya besok.**
 
-Dalam **Bagian 6** dari seri *Cetak Biru Creator Commerce*, kita akan membedah **The 7-Day Launch Framework**: kalender kampanye harian terstruktur yang telah terbukti membuka keran penjualan secara masif.
+Praktik kampanye bertahap yang terdokumentasi oleh [HubSpot](https://www.hubspot.com) serta tolok ukur pemasaran email dari [Litmus](https://www.litmus.com) menunjukkan bahwa komunikasi terstruktur lintas hari melalui kanal email milik sendiri jauh lebih efektif mendorong konversi ketimbang pengumuman satu kali di media sosial. Dalam **Bagian 6** dari seri *Cetak Biru Creator Commerce*, kita akan membedah **The 7-Day Launch Framework**: kalender kampanye harian terstruktur yang telah terbukti membuka keran penjualan secara masif.
 
 ---
 

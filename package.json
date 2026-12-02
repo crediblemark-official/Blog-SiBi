@@ -8,7 +8,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "indexnow": "bun scripts/submit-indexnow.ts",
-    "setup-auth": "bun scripts/setup-admin-auth.js"
+    "setup-auth": "bun scripts/setup-admin-auth.js",
+    "generate-og": "bun scripts/generate-og-images.ts"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.19",

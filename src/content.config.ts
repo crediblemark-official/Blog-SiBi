@@ -11,7 +11,13 @@ const blog = defineCollection({
     translationOf: z.string().optional(),
     categories: z.array(z.string()).default([]),
     tags: z.array(z.string()).default([]),
-    author: z.string().default('Tim SitusBisnis'),
+    author: z.string().default('Zain Afton Jalaluddin'),
+    updatedDate: z.coerce.date().optional(),
+    keyTakeaway: z.string().optional(),
+    faqs: z.array(z.object({
+      question: z.string(),
+      answer: z.string(),
+    })).optional(),
     image: z.string().optional(),
     series: z.object({
       id: z.string(),
