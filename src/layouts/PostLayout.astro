@@ -68,6 +68,27 @@ const breadcrumbs = [
   { name: primaryCategory, url: isEn ? `/en/kategori/${slugify(primaryCategory)}/` : `/kategori/${slugify(primaryCategory)}/` },
   { name: title, url: Astro.url.pathname },
 ];
+
+// Split dense keyTakeaway into thin, scannable 2-3 line paragraphs without losing GEO content
+const keyTakeawayParagraphs: string[] = [];
+if (keyTakeaway) {
+  const sentences = keyTakeaway
+    .trim()
+    .split(/(?<=[.!?])\s+(?=[A-Z0-9"'(])/)
+    .filter(Boolean);
+  let buffer = '';
+  for (const s of sentences) {
+    if (!buffer) {
+      buffer = s;
+    } else if (buffer.split(/\s+/).length < 22 && (buffer + ' ' + s).split(/\s+/).length <= 42) {
+      buffer += ' ' + s;
+    } else {
+      keyTakeawayParagraphs.push(buffer);
+      buffer = s;
+    }
+  }
+  if (buffer) keyTakeawayParagraphs.push(buffer);
+}
 ---
 
 <BaseLayout 
@@ -291,16 +312,20 @@ const breadcrumbs = [
           </details>
         )}
 
-        <!-- Key Takeaways Callout (GEO Citability Block) -->
-        {keyTakeaway && (
+        <!-- Key Takeaways Callout (GEO Citability Block with thin scannable paragraphs) -->
+        {keyTakeawayParagraphs.length > 0 && (
           <aside class="mb-8 rounded-2xl border border-amber-200/90 bg-amber-50/60 p-5 sm:p-6">
-            <div class="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-amber-900 font-mono mb-2">
+            <div class="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-amber-900 font-mono mb-3">
               <span class="w-2 h-2 rounded-full bg-amber-600"></span>
               <span>{isEn ? "Key Takeaways" : "Ringkasan Utama"}</span>
             </div>
-            <p class="text-sm sm:text-base text-slate-800 leading-relaxed m-0">
-              {keyTakeaway}
-            </p>
+            <div class="space-y-3">
+              {keyTakeawayParagraphs.map((para) => (
+                <p class="text-sm sm:text-[15.5px] text-slate-800 leading-relaxed m-0">
+                  {para}
+                </p>
+              ))}
+            </div>
           </aside>
         )}
 
@@ -582,9 +607,29 @@ const breadcrumbs = [
     });
   }
 
-  // Dynamic Mermaid Renderer (Zero Overhead when not present)
+  // Dynamic Mermaid Renderer with natural readable scale + Click-to-Zoom Lightbox
   const mermaidBlocks = document.querySelectorAll('pre[data-language="mermaid"]');
   if (mermaidBlocks.length > 0) {
+    const isEnPage = window.location.pathname.startsWith('/en');
+
+    // Create shared lightbox dialog once
+    const dialog = document.createElement('dialog');
+    dialog.className = 'mermaid-lightbox m-auto w-[96vw] max-w-6xl max-h-[90vh] rounded-2xl border border-slate-200 bg-white p-0 shadow-2xl overflow-hidden';
+    dialog.innerHTML = `
+      <div class="flex items-center justify-between px-4 sm:px-6 py-3 border-b border-slate-100 bg-slate-50/90">
+        <span class="text-xs font-bold font-mono uppercase tracking-wider text-slate-600">${isEnPage ? 'Diagram View' : 'Tampilan Diagram'}</span>
+        <button type="button" data-close-mermaid class="px-3 py-1 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-xs font-bold text-slate-700 cursor-pointer">${isEnPage ? 'Close ✕' : 'Tutup ✕'}</button>
+      </div>
+      <div class="mermaid-lightbox-body p-4 sm:p-8 overflow-auto max-h-[calc(90vh-52px)] bg-white"></div>
+    `;
+    document.body.appendChild(dialog);
+
+    const dialogBody = dialog.querySelector('.mermaid-lightbox-body')!;
+    dialog.querySelector('[data-close-mermaid]')?.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', (e) => {
+      if (e.target === dialog) dialog.close();
+    });
+
     import('mermaid').then(({ default: mermaid }) => {
       mermaid.initialize({
         startOnLoad: false,
@@ -595,13 +640,14 @@ const breadcrumbs = [
           primaryBorderColor: '#f59e0b',
           lineColor: '#d97706',
           fontFamily: "'Plus Jakarta Sans', sans-serif",
-          fontSize: '13px',
+          fontSize: '15px',
         },
         flowchart: {
+          useMaxWidth: false,
           curve: 'basis',
-          nodeSpacing: 35,
-          rankSpacing: 40,
-          padding: 12,
+          nodeSpacing: 40,
+          rankSpacing: 46,
+          padding: 16,
           htmlLabels: true,
         }
       });
@@ -612,10 +658,39 @@ const breadcrumbs = [
           try {
             const chartId = `mermaid-svg-${idx}-${Date.now()}`;
             const { svg } = await mermaid.render(chartId, rawCode);
-            const wrapper = document.createElement('div');
-            wrapper.className = 'mermaid-container my-8 p-5 sm:p-7 rounded-2xl bg-amber-500/5 border border-amber-500/20 flex flex-col items-center justify-center overflow-x-auto shadow-2xs select-none';
-            wrapper.innerHTML = svg;
-            block.replaceWith(wrapper);
+
+            const outer = document.createElement('div');
+            outer.className = 'my-8 sm:-mx-6 lg:-mx-12 rounded-2xl bg-amber-500/5 border border-amber-500/20 shadow-2xs overflow-hidden';
+
+            const toolbar = document.createElement('div');
+            toolbar.className = 'flex items-center justify-between px-4 py-2 border-b border-amber-500/15 bg-amber-500/5';
+            toolbar.innerHTML = `
+              <span class="text-[11px] font-mono font-semibold text-amber-900/70">${isEnPage ? 'Diagram • Scroll or zoom' : 'Diagram • Geser atau perbesar'}</span>
+              <button type="button" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white hover:bg-amber-50 border border-amber-200/80 text-[11px] font-bold text-amber-900 transition-colors cursor-pointer">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
+                <span>${isEnPage ? 'Zoom' : 'Perbesar'}</span>
+              </button>
+            `;
+
+            const viewport = document.createElement('div');
+            viewport.className = 'mermaid-container p-4 sm:p-6 overflow-x-auto cursor-zoom-in select-none';
+            viewport.innerHTML = svg;
+
+            const openZoom = () => {
+              dialogBody.innerHTML = svg;
+              const zoomedSvg = dialogBody.querySelector('svg');
+              if (zoomedSvg) {
+                zoomedSvg.style.minWidth = 'min(900px, 88vw)';
+              }
+              dialog.showModal();
+            };
+
+            toolbar.querySelector('button')?.addEventListener('click', openZoom);
+            viewport.addEventListener('click', openZoom);
+
+            outer.appendChild(toolbar);
+            outer.appendChild(viewport);
+            block.replaceWith(outer);
           } catch (err) {
             console.error('Mermaid render error: ', err);
           }

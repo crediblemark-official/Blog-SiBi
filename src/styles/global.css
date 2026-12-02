@@ -112,10 +112,25 @@ body {
   background-color: transparent !important;
 }
 
-/* Mermaid SVG container responsive styling */
+/* Mermaid SVG container responsive styling — keep text 100% readable without shrinking */
 .mermaid-container svg {
-  max-width: 100%;
+  max-width: none;
   height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.mermaid-lightbox::backdrop {
+  background: rgba(15, 23, 42, 0.78);
+  backdrop-filter: blur(4px);
+}
+
+.mermaid-lightbox-body svg {
+  max-width: none;
+  width: auto;
+  height: auto;
+  display: block;
+  margin: 0 auto;
 }
 
 /* Utility to hide scrollbar while keeping horizontal scroll functional */
