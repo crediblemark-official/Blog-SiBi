@@ -111,7 +111,7 @@ Mari kita tinjau kembali seluruh perjalanan yang telah Anda pelajari dalam seri 
 | **[Part 2: Arsitektur Produk](/posts/cetak-biru-creator-commerce-part-2-arsitektur-produk/)** | Format, kurikulum, & value pricing | Struktur materi ringkas berorientasi hasil dan tier harga menguntungkan. |
 | **[Part 3: Mesin Prospek](/posts/cetak-biru-creator-commerce-part-3-mesin-prospek/)** | Lead magnet & database email mandiri | Saluran komunikasi langsung milik sendiri tanpa dikendalikan algoritma medsos. |
 | **[Part 4: Landing Page Konversi](/posts/cetak-biru-creator-commerce-part-4-landing-page-konversi/)** | 7 blok copywriting persuasif | Halaman penjualan yang mengubah pengunjung kasual menjadi pembeli loyal. |
-| **[Part 5: Checkout & Otomasi](/posts/cetak-biru-creator-commerce-part-5-checkout-otomasi/)** | QRIS instan, VA, & zero-fee platform | Infrastruktur transaksi instan 24/7 tanpa admin manual dan tanpa potongan komisi. |
+| **[Part 5: Checkout & Otomasi](/posts/cetak-biru-creator-commerce-part-5-checkout-otomasi/)** | QRIS instan, VA, & biaya platform transparan | Infrastruktur transaksi instan 24/7 tanpa admin manual dengan skema biaya berjenjang kompetitif. |
 | **[Part 6: Launch Playbook](/posts/cetak-biru-creator-commerce-part-6-launch-playbook/)** | Kampanye peluncuran 7 hari | Gelombang penjualan awal yang menciptakan momentum dan bukti sosial. |
 | **Part 7: Scaling & Flywheel** | Tangga nilai & sistem evergreen | Bisnis mandiri yang menghasilkan arus kas berkelanjutan jangka panjang. |
 

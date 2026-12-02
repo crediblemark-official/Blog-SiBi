@@ -12,7 +12,7 @@ series:
   name: "Masterclass Komunitas Berbayar"
   part: 4
   totalParts: 4
-keyTakeaway: "Mayoritas anggota komunitas berbayar berhenti berlangganan bukan karena kecewa pada materi, melainkan akibat friksi sepele seperti lupa tanggal jatuh tempo atau malas mengulang transfer manual. Untuk menekan churn rate bulanan secara konsisten di bawah 8%, terapkan protokol pengingat ramah WhatsApp 3 hari sebelum masa aktif berakhir. Pada H-3, kirim pesan apresiasi yang menyoroti cuplikan topik eksklusif bulan depan disertai tautan pembayaran QRIS sekali klik, lalu susul dengan pengingat santai pada H-1 mengenai lembar kerja baru yang siap diunduh. Selain itu, gunakan strategi Annual Bridge pada hari ke-14 keanggotaan—saat antusiasme member berada di puncaknya—dengan menawarkan paket tahunan Rp 990.000 untuk iuran bulanan Rp 99.000 (gratis 2 bulan dari total Rp 1.188.000). Skema ini mengamankan arus kas di muka, memangkas churn anggota tersebut menjadi 0% selama 365 hari, dan menjaga 100% margin lewat sistem 0% komisi."
+keyTakeaway: "Mayoritas anggota komunitas berbayar berhenti berlangganan bukan karena kecewa pada materi, melainkan akibat friksi sepele seperti lupa tanggal jatuh tempo atau malas mengulang transfer manual. Untuk menekan churn rate bulanan secara konsisten di bawah 8%, terapkan protokol pengingat ramah WhatsApp 3 hari sebelum masa aktif berakhir. Pada H-3, kirim pesan apresiasi yang menyoroti cuplikan topik eksklusif bulan depan disertai tautan pembayaran QRIS sekali klik, lalu susul dengan pengingat santai pada H-1 mengenai lembar kerja baru yang siap diunduh. Selain itu, gunakan strategi Annual Bridge pada hari ke-14 keanggotaan—saat antusiasme member berada di puncaknya—dengan menawarkan paket tahunan Rp 990.000 untuk iuran bulanan Rp 99.000 (gratis 2 bulan dari total Rp 1.188.000). Skema ini mengamankan arus kas di muka, memangkas churn anggota tersebut menjadi 0% selama 365 hari, serta menjaga efisiensi margin lewat skema biaya transaksi berjenjang yang transparan dan kepemilikan penuh database CRM."
 faqs:
   - question: "Apa penyebab paling umum terjadinya churn pada komunitas berbayar?"
     answer: "Sebagian besar pembatalan terjadi karena gesekan administratif seperti anggota lupa tanggal jatuh tempo atau enggan melakukan proses transfer manual ulang, bukan karena kualitas materi."
@@ -66,12 +66,12 @@ Jalan pintas terbaik untuk melenyapkan masalah churn bulanan adalah **membuat me
 2. **Kapan Waktu Terbaik Menawarkannya?**: Tepat di hari ke-14 setelah member bergabung, saat mereka sedang sangat menikmati materi dan relasi baru di komunitas.
 3. **Keuntungan Finansial bagi Anda**: Anda langsung mengamankan uang kas operasional Rp 990.000 di depan, dan secara matematis churn rate member tersebut menjadi 0% selama 365 hari ke depan!
 
-## Kelola Komunitas Mandiri Tanpa Potongan Biaya
+## Kelola Komunitas Mandiri dengan Biaya Transparan
 
 Platform luar negeri mengenakan potongan biaya 10% hingga 20% untuk setiap transaksi langganan. Di [SitusBisnis](https://situsbisnis.com):
 - Anda dapat membuat produk langganan bulanan maupun tahunan dengan mudah.
 - Menerima pembayaran [Bank Indonesia (QRIS)](https://www.bi.go.id) instan dan Virtual Account Bank Nasional.
-- Yang paling penting: **0% komisi transaksi**. Seluruh uang iuran komunitas 100% menjadi hak Anda untuk mengembangkan komunitas dan masa depan finansial Anda.
+- Yang paling penting: **biaya platform rendah dan transparan** serta kepemilikan penuh database CRM & etalase *white-label* untuk mengembangkan komunitas dan masa depan finansial Anda.
 
 ---
 

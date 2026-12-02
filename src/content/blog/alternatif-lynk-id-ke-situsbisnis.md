@@ -7,12 +7,12 @@ categories: ["Strategi Bisnis", "Monetisasi"]
 tags: ["alternatif-lynk-id", "biaya-potongan-lynk-id", "komisi-lynk-id", "situsbisnis", "creator-commerce", "komisi-hemat"]
 author: "Zain Afton Jalaluddin"
 image: "/images/posts/lynk-id-alternative-cover.svg"
-keyTakeaway: "Menggunakan platform link-in-bio seperti Lynk.id efektif di fase awal, namun menjadi mahal saat omzet menembus Rp 10 juta hingga Rp 30 juta per bulan karena akun Pro Rp 99.000 per bulan tetap memotong komisi transaksi 3% dan biaya tarik dana Rp 5.000. Pada omzet Rp 30 juta, total potongan Lynk.id Pro mencapai sekitar Rp 1.004.000 per bulan, sedangkan format daftar tautan bio menurunkan persepsi nilai untuk produk premium. Berpindah ke SitusBisnis memangkas biaya secara signifikan lewat paket Pro Creator Rp 79.000 per bulan (atau Rp 468.000 per tahun) dengan komisi hanya 1%, atau paket Business Scale Rp 199.000 per bulan dengan komisi 0% Zero Fee. Dalam simulasi omzet Rp 30 juta, kreator menghemat Rp 411.000 hingga Rp 592.000 setiap bulan sekaligus memperoleh custom domain CNAME, white-label murni, manajemen multi-toko hingga 10 brand, storage S3 Vault 25 GB hingga 100 GB, serta kepemilikan penuh database CRM."
+keyTakeaway: "Menggunakan platform link-in-bio seperti Lynk.id efektif di fase awal, namun menjadi mahal saat omzet menembus Rp 10 juta hingga Rp 30 juta per bulan karena akun Pro Rp 99.000 per bulan tetap memotong komisi transaksi 3% dan biaya tarik dana Rp 5.000. Pada omzet Rp 30 juta, total potongan Lynk.id Pro mencapai sekitar Rp 1.004.000 per bulan, sedangkan format daftar tautan bio menurunkan persepsi nilai untuk produk premium. Berpindah ke SitusBisnis memangkas biaya secara signifikan lewat paket Pro Creator Rp 79.000 per bulan (atau Rp 468.000 per tahun) dengan biaya platform hanya 1%, serta paket Business Scale Rp 199.000 per bulan dengan skema biaya transaksi berjenjang yang kompetitif dan transparan. Dalam simulasi omzet Rp 30 juta, kreator Pro Creator menghemat Rp 411.000 setiap bulan sekaligus memperoleh custom domain CNAME, white-label murni, manajemen multi-toko hingga 10 brand, storage S3 Vault 25 GB hingga 100 GB, serta kepemilikan penuh database CRM."
 faqs:
   - question: "Berapa selisih biaya antara Lynk.id Pro dan SitusBisnis Pro Creator?"
     answer: "Lynk.id Pro berbiaya Rp 99.000/bulan dengan komisi transaksi 3% dan tarik saldo Rp 5.000. SitusBisnis Pro Creator berbiaya Rp 79.000/bulan (atau Rp 468.000/tahun) dengan komisi hanya 1% dan tarik saldo Rp 4.000."
-  - question: "Apakah SitusBisnis menyediakan paket tanpa potongan komisi penjualan sama sekali?"
-    answer: "Ya. Paket Business Scale seharga Rp 199.000/bulan atau Rp 1.590.000/tahun menawarkan komisi platform 0% (Zero Fee) untuk hingga 10 toko, produk tanpa batas, 100 GB storage, dan 25.000 kontak CRM."
+  - question: "Apa keunggulan paket Business Scale di SitusBisnis untuk bisnis beromzet besar?"
+    answer: "Paket Business Scale seharga Rp 199.000/bulan atau Rp 1.590.000/tahun menawarkan skema biaya transaksi berjenjang yang kompetitif dan transparan untuk hingga 10 toko, produk tanpa batas, 100 GB storage, dan 25.000 kontak CRM."
   - question: "Berapa lama waktu yang dibutuhkan untuk pindah dari Lynk.id ke SitusBisnis?"
     answer: "Proses migrasi bisa selesai sekitar 15 menit: daftar akun, unggah file produk ke S3 Vault, aktifkan pembayaran QRIS otomatis, hubungkan custom domain CNAME, lalu perbarui tautan di bio media sosial."
 ---
@@ -93,7 +93,7 @@ graph TD
         P2 --> P2C["50 Produk • 25 GB Cloud Storage • 5.000 CRM Kontak"]
         
         P3["Business Scale (Rp 199rb/bln atau Rp 1.590rb/thn) ⭐"]
-        P3 --> P3A["0% POTONGAN PENJUALAN (Zero Fee) ⭐"]
+        P3 --> P3A["BIAYA PLATFORM RENDAH & SKALA ENTERPRISE ⭐"]
         P3 --> P3B["Kelola 10 Toko • Unlimited Produk & Page • 100 GB Cloud"]
     end
 ```
@@ -118,11 +118,11 @@ Mari kita bandingkan secara *head-to-head*:
 | **Kirim Email Broadcast** | Tidak ada bawaan | **1.000 Email Broadcast / bulan** | **SitusBisnis** |
 | **Biaya Admin Tarik Saldo** | Rp 5.000 | **Rp 4.000** | **SitusBisnis** |
 
-### B. Opsi Skala Besar: 0% Komisi di Paket Business Scale
-Jika bisnis digital Anda sudah menghasilkan omzet di atas Rp 20 juta per bulan, Lynk.id tidak menyediakan opsi 0% komisi (Anda akan selalu dipotong 3%). 
+### B. Opsi Skala Besar: Paket Business Scale Multi-Toko
+Jika bisnis digital Anda sudah menghasilkan omzet di atas Rp 20 juta per bulan, Lynk.id tetap memotong komisi 3% dengan batas satu profil akun.
 
 Sebaliknya di **SitusBisnis Business Scale** (Rp 199.000/bln atau Rp 1.590.000/thn):
-* **Potongan Komisi Platform: 0% (ZERO FEE) ⭐**
+* **Skema Biaya Transaksi Berjenjang yang Kompetitif dan Transparan ⭐**
 * Anda bisa mengelola hingga **10 Toko/Brand berbeda**.
 * Produk dan landing page **tanpa batas (*unlimited*)**.
 * Cloud storage sebesar **100 GB**.
@@ -137,18 +137,18 @@ Mari kita uji dengan contoh kasus konkret. Anda menjual panduan praktis seharga 
 
 Berikut rincian uang bersih yang Anda terima:
 
-| Pos Keuangan | Lynk.id Akun Pro | SitusBisnis Pro Creator | SitusBisnis Business Scale |
-| :--- | :--- | :--- | :--- |
-| **Omzet Kotor Bulanan** | Rp 30.000.000 | Rp 30.000.000 | Rp 30.000.000 |
-| **Biaya Langganan Bulanan** | -Rp 99.000 | -Rp 79.000 *(atau Rp 39rb/bln)* | -Rp 199.000 |
-| **Potongan Komisi Platform** | **-Rp 900.000 (3%)** | **-Rp 300.000 (1%)** | **Rp 0 (ZERO FEE) ⭐** |
-| **Estimasi Fee Gateway QRIS (0.7%)** | Termasuk | -Rp 210.000 | -Rp 210.000 |
-| **Biaya Penarikan Saldo** | -Rp 5.000 | -Rp 4.000 | -Rp 3.000 |
-| **Uang Bersih yang Anda Terima** | **Rp 28.996.000** | **Rp 29.407.000** | **Rp 29.588.000** |
-| **Tambahan Profit yang Terselamatkan** | *Standar Lynk* | **+Rp 411.000 / bulan** | **+Rp 592.000 / bulan** |
+| Pos Keuangan | Lynk.id Akun Pro | SitusBisnis Pro Creator |
+| :--- | :--- | :--- |
+| **Omzet Kotor Bulanan** | Rp 30.000.000 | Rp 30.000.000 |
+| **Biaya Langganan Bulanan** | -Rp 99.000 | -Rp 79.000 *(atau Rp 39rb/bln)* |
+| **Potongan Komisi Platform** | **-Rp 900.000 (3%)** | **-Rp 300.000 (1%)** |
+| **Estimasi Fee Gateway QRIS (0.7%)** | Termasuk | -Rp 210.000 |
+| **Biaya Penarikan Saldo** | -Rp 5.000 | -Rp 4.000 |
+| **Uang Bersih yang Anda Terima** | **Rp 28.996.000** | **Rp 29.407.000** |
+| **Tambahan Profit yang Terselamatkan** | *Standar Lynk* | **+Rp 411.000 / bulan** |
 
 > [!TIP]
-> Selisih Rp 400.000 hingga Rp 600.000 per bulan itu setara dengan **Rp 4.800.000 hingga Rp 7.100.000 per tahun**. Uang tersebut bisa Anda alokasikan untuk menambah anggaran iklan Meta Ads, membeli mikrofon podcast berkualitas tinggi, atau langsung dinikmati sebagai dividen bersih bisnis Anda.
+> Selisih Rp 411.000 per bulan itu setara dengan **Rp 4.932.000 per tahun**. Uang tersebut bisa Anda alokasikan untuk menambah anggaran iklan Meta Ads, membeli mikrofon podcast berkualitas tinggi, atau langsung dinikmati sebagai dividen bersih bisnis Anda.
 
 ---
 
@@ -188,7 +188,7 @@ Beralih ke toko mandiri tidak serumit yang Anda bayangkan:
 Menjual produk digital adalah langkah awal yang brilian untuk meraih kebebasan finansial, terutama di tengah ekosistem ekonomi kreator global yang menurut riset [Goldman Sachs](https://www.goldmansachs.com) diproyeksikan mencapai USD 480 miliar pada 2027. Namun, mempercayakan seluruh aliran kas dan database pelanggan Anda pada platform sewa yang memotong komisi tinggi adalah keputusan yang merugikan di jangka panjang.
 
 Jika Anda ingin:
-- Memangkas potongan komisi dari 3%-5% menjadi **hanya 1%** (atau **0% Zero Fee**).
+- Memangkas potongan komisi dari 3%-5% menjadi **skema biaya transaksi berjenjang yang kompetitif dan transparan** (mulai 1% di Pro Creator).
 - Memiliki database kontak WhatsApp dan email pembeli secara utuh 100%.
 - Menampilkan toko online profesional dengan domain sendiri tanpa watermark lapak pihak ketiga.
 

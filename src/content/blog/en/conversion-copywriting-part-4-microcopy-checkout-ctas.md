@@ -102,6 +102,6 @@ Before driving traffic to your storefront, run through this operational checklis
 
 Exceptional copywriting is not about composing elaborate prose—it is about **removing friction and clarifying the path for customers who already need your solution**.
 
-From designing a compelling offer and writing clear headlines to neutralizing hesitations and optimizing checkout triggers, every element works synergistically when backed by an independent, zero-commission storefront on [SitusBisnis](https://situsbisnis.com).
+From designing a compelling offer and writing clear headlines to neutralizing hesitations and optimizing checkout triggers, every element works synergistically when backed by an independent storefront with low, transparent platform fees on [SitusBisnis](https://situsbisnis.com).
 
 Review your offer pages today, refine your microcopy, and build a conversion experience that serves your buyers cleanly.

@@ -83,7 +83,7 @@ Mari kita bedah anatomi dan contoh skrip pesan untuk masing-masing pemicu:
 | **Risiko Blokir Kontak** | Rendah (hanya spam filter) | Tinggi jika mengirim spam manual | Aman (hanya pesan transaksional berizin) |
 
 > **Catatan Strategis:**
-> Gunakan layanan payment checkout seperti [SitusBisnis](https://situsbisnis.com) yang telah mendukung *zero-commission direct payments* berbasis [Bank Indonesia (QRIS)](https://www.bi.go.id) dan webhook terintegrasi, sehingga setiap event transaksi dapat otomatis disambungkan ke platform notifikasi pesan instan tanpa koding manual yang rumit.
+> Gunakan layanan payment checkout seperti [SitusBisnis](https://situsbisnis.com) yang telah mendukung pembayaran instan berbasis [Bank Indonesia (QRIS)](https://www.bi.go.id) dengan biaya platform rendah dan transparan serta webhook terintegrasi, sehingga setiap event transaksi dapat otomatis disambungkan ke platform notifikasi pesan instan tanpa koding manual yang rumit.
 
 ---
 

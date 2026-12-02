@@ -67,7 +67,7 @@ graph TD
 
 ### 4. Jaminan Tanpa Risiko Berbasis Metrik (Performance SLA)
 Korporat takut disalahkan oleh atasannya jika menyewa konsultan yang tidak kompeten. Berikan jaminan spesifik:
-- *"Jika dalam audit ini kami tidak menemukan minimal 3 celah kebocoran operasional atau efisiensi anggaran bernilai lebih dari biaya sprint ini, uang muka Anda kami kembalikan 100% tanpa potongan."*
+- *"Jika dalam audit ini kami tidak menemukan minimal 3 celah kebocoran operasional atau efisiensi anggaran bernilai lebih dari biaya sprint ini, uang muka Anda kami kembalikan 100% secara penuh."*
 
 ## Mengapa Menghindari Proposal PDF Konvensional yang Panjang?
 
@@ -75,4 +75,4 @@ Proposal konvensional setebal 40 halaman biasanya hanya berakhir di tumpukan dok
 - Klien dapat langsung membagikan tautan URL penawaran ke grup WhatsApp direksi mereka.
 - Adanya tombol checkout instan dengan opsi transfer Virtual Account bank resmi menciptakan urgensi bahwa slot mingguan Anda terbatas.
 
-Dengan toko digital mandiri seperti [SitusBisnis](https://situsbisnis.com), Anda dapat membangun landing page penawaran B2B yang elegan, menerbitkan faktur proforma instan, dan mengumpulkan pembayaran uang muka maupun pelunasan dengan sistem keamanan tinggi dan **0% komisi transaksi**.
+Dengan toko digital mandiri seperti [SitusBisnis](https://situsbisnis.com), Anda dapat membangun landing page penawaran B2B yang elegan, menerbitkan faktur proforma instan, dan mengumpulkan pembayaran uang muka maupun pelunasan dengan sistem keamanan tinggi, **skema biaya transaksi berjenjang yang kompetitif dan transparan**, serta kepemilikan penuh database CRM.

@@ -113,7 +113,7 @@ Review the holistic journey covered throughout the seven installments of this se
 | **[Part 2: Product Architecture](/en/posts/creator-commerce-blueprint-part-2-product-architecture/)** | Format selection, MVT syllabus, & value pricing | A lean, outcome-driven digital asset and multi-tier pricing ladder. |
 | **[Part 3: Lead Engines](/en/posts/creator-commerce-blueprint-part-3-lead-magnets-audience-pipelines/)** | Lead magnets & owned audience pipelines | Direct-to-consumer distribution insulated from algorithmic swings. |
 | **[Part 4: Sales Pages](/en/posts/creator-commerce-blueprint-part-4-high-converting-landing-pages/)** | 7-block outcome-driven copywriting | High-performing mobile-first sales pages that convert traffic into buyers. |
-| **[Part 5: Automated Checkout](/en/posts/creator-commerce-blueprint-part-5-automated-checkout-instant-qris/)** | Instant digital rails & zero-fee infrastructure | Frictionless 24/7 transaction processing with instant file fulfillment. |
+| **[Part 5: Automated Checkout](/en/posts/creator-commerce-blueprint-part-5-automated-checkout-instant-qris/)** | Instant digital rails & low platform fees | Frictionless 24/7 transaction processing with instant file fulfillment. |
 | **[Part 6: Launch Playbook](/en/posts/creator-commerce-blueprint-part-6-launch-playbook/)** | 7-day launch campaign psychology | Structured opening velocity that generates immediate cash flow and proof. |
 | **Part 7: The Scaling Flywheel** | Value ladders, order bumps, & evergreen funnels | An enduring, compounding digital business producing predictable daily cash flow. |
 

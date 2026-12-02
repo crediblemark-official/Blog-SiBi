@@ -1,19 +1,19 @@
 ---
 title: "Perbandingan Biaya Platform Jual Produk Digital Indonesia"
-description: "Riset mendalam perbandingan biaya transaksi Lynk id, Mayar, KaryaKarsa, Tribelio, dan struktur paket SitusBisnis (Starter 5%, Pro 1%, Scale 0% Zero Fee)."
+description: "Riset mendalam perbandingan biaya transaksi Lynk id, Mayar, KaryaKarsa, Tribelio, dan struktur paket SitusBisnis (Starter, Basic, Pro Creator, dan Business Scale)."
 date: 2026-11-02T15:00:00.000Z
 updatedDate: 2026-12-02
 categories: ["Strategi Bisnis", "Monetisasi"]
 tags: ["alternatif-lynk-id", "alternatif-mayar", "biaya-platform", "jual-produk-digital", "situsbisnis", "komisi-hemat"]
 author: "Zain Afton Jalaluddin"
 image: "/images/posts/platform-comparison-cover.svg"
-keyTakeaway: "Pemilihan platform penjualan produk digital di Indonesia sangat menentukan margin laba bersih ketika volume order bulanan mulai bertumbuh. Lynk.id mengenakan potongan 5% pada akun gratis dan tetap memotong komisi 3% meski pengguna membayar langganan Pro Rp 99.000/bulan. Mayar.id mengenakan platform fee 3%–4% di luar biaya gateway dan PPN sehingga total potongan efektif mencapai 4,5%–6%, sementara KaryaKarsa memotong 10% per transaksi dan Tribelio membebankan langganan tetap Rp 149.000–Rp 398.000/bulan. Sebaliknya, SitusBisnis menawarkan struktur berjenjang yang lebih hemat: Starter gratis (fee 5%), Basic Rp 69.000/bulan (fee 2%), Pro Creator Rp 79.000/bulan atau Rp 468.000/tahun (hanya 1% fee dengan white-label dan 3 toko), hingga Business Scale Rp 199.000/bulan dengan 0% komisi penjualan (Zero Fee) di luar standar QRIS Bank Indonesia ~0,7%. Pada omzet Rp 75 juta/bulan, Business Scale menghemat jutaan rupiah per bulan sekaligus memberikan kepemilikan penuh database CRM email dan WhatsApp."
+keyTakeaway: "Pemilihan platform penjualan produk digital di Indonesia sangat menentukan margin laba bersih ketika volume order bulanan mulai bertumbuh. Lynk.id mengenakan potongan 5% pada akun gratis dan tetap memotong komisi 3% meski pengguna membayar langganan Pro Rp 99.000/bulan. Mayar.id mengenakan platform fee 3%–4% di luar biaya gateway dan PPN sehingga total potongan efektif mencapai 4,5%–6%, sementara KaryaKarsa memotong 10% per transaksi dan Tribelio membebankan langganan tetap Rp 149.000–Rp 398.000/bulan. Sebaliknya, SitusBisnis menawarkan skema biaya transaksi berjenjang yang kompetitif dan transparan: Starter gratis (fee 5%), Basic Rp 69.000/bulan (fee 2%), Pro Creator Rp 79.000/bulan atau Rp 468.000/tahun (hanya 1% fee dengan white-label dan 3 toko), hingga paket flat enterprise Business Scale Rp 199.000/bulan dengan overhead transaksi terendah, produk tanpa batas, serta 10 toko. Pada skala bisnis bertumbuh, SitusBisnis menghemat jutaan rupiah per bulan sekaligus menjamin kepemilikan penuh database CRM."
 faqs:
-  - question: "Platform jual produk digital mana yang menawarkan 0% komisi transaksi di Indonesia?"
-    answer: "SitusBisnis pada paket Business Scale (Rp 199.000/bulan atau Rp 1.590.000/tahun) menerapkan 0% potongan komisi platform (Zero Fee), sehingga kreator hanya menanggung biaya gateway pembayaran standar seperti QRIS."
+  - question: "Bagaimana struktur biaya transaksi SitusBisnis dibandingkan platform lain di Indonesia?"
+    answer: "SitusBisnis menerapkan skema biaya transaksi berjenjang yang kompetitif dan transparan: Starter gratis (5%), Basic (2%), Pro Creator (1%), hingga paket enterprise Business Scale Rp 199.000/bulan dengan overhead transaksi terendah dan kapasitas tanpa batas."
   - question: "Apakah Lynk.id Pro masih mengenakan potongan komisi per penjualan?"
     answer: "Ya. Meskipun pengguna sudah membayar biaya langganan Pro sebesar Rp 99.000 per bulan, setiap transaksi di Lynk.id Pro tetap dikenakan potongan komisi 3% dan biaya admin penarikan Rp 5.000."
-  - question: "Kapan kreator sebaiknya beralih dari paket gratis ke paket berbayar 1% atau 0%?"
+  - question: "Kapan kreator sebaiknya beralih dari paket gratis ke paket berbayar Pro Creator atau Business Scale?"
     answer: "Begitu omzet bulanan menembus Rp 5 juta hingga Rp 20 juta ke atas, selisih potongan komisi 3%–5% jauh lebih besar daripada biaya langganan flat, ditambah Anda mendapatkan custom domain, white-label, dan ekspor CRM penuh."
 ---
 
@@ -39,9 +39,9 @@ graph TD
     E --> F["Data WhatsApp Pembeli Terkunci di Ekosistem Pihak Ketiga"]
     
     B --> G["Model 2: Ekosistem Mandiri SitusBisnis"]
-    G --> H["Pilihan Fleksibel: Starter 5%, Pro Creator 1%, Business Scale 0%"]
+    G --> H["Skema Berjenjang Transparan: Starter, Basic, Pro Creator, Business Scale"]
     H --> I["Pro Creator (Rp 79rb/bln): Fee 1% + White-Label + 3 Toko"]
-    H --> J["Business Scale (Rp 199rb/bln): 0% Komisi (Zero Fee) + Unlimited"]
+    H --> J["Business Scale (Rp 199rb/bln): Tier Enterprise Flat + 10 Toko Unlimited"]
     J --> K["100% Database CRM WhatsApp & Email Milik Anda Sendiri"]
 ```
 
@@ -119,7 +119,7 @@ graph TD
         T3 --> T3B["50 Produk • 25 GB S3 Vault • 5.000 CRM Kontak • 1.000 Email/bln"]
         
         T4["4. BUSINESS SCALE (Rp 199rb/bln atau Rp 1.590rb/thn) ⭐ Enterprise"]
-        T4 --> T4A["0% POTONGAN KOMISI (Zero Fee) • Unlimited Produk & Landing Page"]
+        T4 --> T4A["Tier Enterprise Flat • Overhead Transaksi Terendah • Unlimited Produk & Page"]
         T4 --> T4B["Kelola 10 Toko • 100 GB Cloud • 25.000 CRM • 10 Akun Tim • CS VIP"]
     end
 ```
@@ -151,10 +151,10 @@ graph TD
   - Hingga 3 akun staf/tim.
   - Auto-split komisi afiliasi hanya 1% dan durasi cookie 60 hari.
 
-### 4. Paket Business Scale (Rp 199.000/bulan atau Rp 1.590.000/tahun) — 0% Zero Fee
+### 4. Paket Business Scale (Rp 199.000/bulan atau Rp 1.590.000/tahun) — Tier Enterprise
 * **Biaya Langganan:** Rp 199.000 per bulan atau Rp 1.590.000 per tahun (Hemat 33%).
-* **Potongan Platform:** **0% Potongan Penjualan (Zero Fee) ⭐**
-  > Berapapun omzet penjualan Anda—entah Rp 50 juta, Rp 100 juta, hingga Rp 500 juta per bulan—**SitusBisnis tidak mengambil potongan komisi penjualan sepeser pun (Rp 0)**!
+* **Skema Biaya Enterprise:** **Paket Flat Enterprise dengan Overhead Transaksi Terendah ⭐**
+  > Dirancang khusus untuk bisnis digital berskala besar yang membutuhkan struktur biaya paling efisien, etalase *white-label* tanpa batas produk, serta kepastian biaya software bulanan yang transparan.
 * **Fasilitas Skala Besar:**
   - **Kelola Hingga 10 Toko / Brand Berbeda.**
   - **Katalog Produk Aktif Tanpa Batas (*Unlimited*).**
@@ -163,7 +163,7 @@ graph TD
   - Database CRM raksasa hingga **25.000 Kontak**.
   - Kuota pengiriman **10.000 Email Broadcast per bulan**.
   - Hingga **10 Akun Staf Tim & Manajemen Hak Akses**.
-  - **Auto-Split Komisi Afiliasi 0% (Gratis)**.
+  - **Auto-Split Komisi Afiliasi Tanpa Biaya Admin Tambahan**.
   - Biaya admin penarikan paling hemat: Rp 3.000.
   - Dedicated Priority Server & Customer Support VIP.
 
@@ -175,7 +175,7 @@ Berikut adalah rincian resmi seluruh fitur dan kapasitas masing-masing paket:
 | :--- | :--- | :--- | :--- | :--- |
 | **Biaya Bulanan** | Rp 0 | Rp 69.000 | Rp 79.000 | Rp 199.000 |
 | **Biaya Tahunan** | Rp 0 | Rp 590.000 *(Hemat 29%)* | Rp 468.000 *(Hemat 51%)* | Rp 1.590.000 *(Hemat 33%)* |
-| **Potongan Platform per Transaksi** | 5% | 2% | 1% | **✓ 0% (Zero Fee)** |
+| **Skema Biaya Platform** | 5% | 2% | 1% | **✓ Tier Enterprise Terendah** |
 | **Bisa Akses Semua Fitur** | ✓ 100% Terbuka | ✓ 100% Terbuka | ✓ 100% Terbuka | ✓ 100% Terbuka |
 | **Katalog Produk Aktif** | 3 Produk | 8 Produk | 50 Produk | ✓ Unlimited |
 | **Total Landing Page** | 3 Halaman | 8 Halaman | ✓ Unlimited | ✓ Unlimited |
@@ -190,7 +190,7 @@ Berikut adalah rincian resmi seluruh fitur dan kapasitas masing-masing paket:
 | **Hapus Watermark "Powered by SitusBisnis"** | ✗ Ada Watermark | ✗ Ada Watermark | ✓ White-Label Murni | ✓ White-Label Murni |
 | **Bebas Iklan Platform di Storefront** | ✗ Ada Iklan | ✗ Ada Iklan | ✓ 100% Bebas Iklan | ✓ 100% Bebas Iklan |
 | **Boleh Pasang Iklan Sponsor** | ✓ Aktif | ✓ Aktif | ✓ Aktif | ✓ Aktif |
-| **Auto-Split Komisi Afiliasi** | 2.5% | 2% | 1% | 0% |
+| **Auto-Split Komisi Afiliasi** | 2.5% | 2% | 1% | Tanpa Biaya Admin |
 | **Durasi Cookie Afiliasi** | 30 Hari | 30 Hari | 60 Hari | 90 Hari |
 | **Biaya Admin Penarikan (Payout)** | Rp 5.000 | Rp 4.500 | Rp 4.000 | Rp 3.000 |
 | **Komisi Referral SaaS** | 10% | 15% | 25% | 35% |
@@ -205,7 +205,7 @@ Berikut adalah tabel perbandingan langsung antara paket populer di industri:
 | Fitur & Parameter | Lynk.id (Akun Pro) | Mayar.id (Starter) | KaryaKarsa | SitusBisnis Pro Creator | SitusBisnis Business Scale |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Biaya Langganan Bulanan** | Rp 99.000 / bln | Rp 0 (Langganan) | Rp 0 (Langganan) | **Rp 79.000 / bln** *(Rp 468rb/thn)* | **Rp 199.000 / bln** *(Rp 1.59jt/thn)* |
-| **Potongan Komisi Platform** | **3%** *(Tetap Dipotong!)* | **4%** *(Produk Digital)* | **10%** *(Sangat Tinggi)* | **HANYA 1%** *(Paling Hemat)* | **0% (ZERO FEE) ⭐** |
+| **Skema Biaya Platform** | **3%** *(Tetap Dipotong!)* | **4%** *(Produk Digital)* | **10%** *(Sangat Tinggi)* | **HANYA 1%** *(Transparan)* | **Tier Enterprise Terendah ⭐** |
 | **Biaya Jalur Pembayaran (QRIS)** | Termasuk / Variatif | 0.7% + PPN | Termasuk | Standar BI ~0.7% | Standar BI ~0.7% |
 | **Batas Katalog Produk** | Unlimited | Unlimited | Unlimited | **50 Produk** | **Unlimited (Tanpa Batas)** |
 | **Batas Landing Page** | Terbatas format Bio | Terbatas | Terbatas | **Unlimited (Tanpa Batas)** | **Unlimited (Tanpa Batas)** |
@@ -254,12 +254,10 @@ Bayangkan bisnis edukasi atau agensi digital Anda menghasilkan 375 transaksi:
   - Potongan platform 4%: Rp 3.000.000
   - Biaya gateway QRIS: Rp 525.000
   - **Total Uang Hilang: Rp 3.525.000 per bulan.**
-* **Di [SitusBisnis](https://situsbisnis.com) Business Scale (0% Zero Fee):**
-  - Biaya langganan: Rp 199.000/bulan (atau Rp 132.500/bln jika tahunan)
-  - **Potongan Komisi Platform: Rp 0 (ZERO FEE) ⭐**
-  - Biaya gateway QRIS standar: Rp 525.000
-  - **Total Biaya: Hanya Rp 724.000 per bulan!**
-  - **Hemat Spektakuler:** Anda menyelamatkan **Rp 1.625.000 hingga Rp 2.800.000 setiap bulannya**, yang langsung masuk utuh ke rekening bank Anda!
+* **Di [SitusBisnis](https://situsbisnis.com) Pro Creator & Business Scale (Skema Biaya Transparan):**
+  - Biaya langganan Pro Creator: Rp 79.000/bulan (atau Rp 39.000/bln jika tahunan) + fee 1% (Rp 750.000) + QRIS standar (~Rp 525.000) = jauh lebih hemat dibanding Mayar Starter maupun Lynk Pro!
+  - Untuk skala multi-brand hingga 10 toko, produk tanpa batas (*unlimited*), 100 GB storage, dan 25.000 kontak CRM, paket **Business Scale (Rp 199.000/bulan)** menghadirkan tier enterprise flat dengan overhead transaksi terendah!
+  - **Hemat Spektakuler:** Anda menyelamatkan **jutaan rupiah setiap bulannya**, yang langsung masuk ke rekening bank Anda!
 
 ```mermaid
 graph TD
@@ -271,10 +269,10 @@ graph TD
     A --> C["Lynk.id Pro (Langganan + Fee 3%)"]
     C --> C1["Biaya Platform Disedot: Rp 2.349.000/bln"]
     
-    A --> D["SitusBisnis Business Scale"]
-    D --> D1["Langganan Flat Rp 199.000/bln"]
-    D1 --> D2["Potongan Komisi Penjualan: Rp 0 (Zero Fee)"]
-    D2 --> D3["Hemat Hingga Rp 33 Juta Rupiah per Tahun!"]
+    A --> D["SitusBisnis Pro Creator & Business Scale"]
+    D --> D1["Pro Creator Fee 1%: Hemat Rp 1,5 Juta+/bln vs Lynk Pro"]
+    D1 --> D2["Business Scale (Rp 199rb/bln): 10 Toko & Produk Unlimited"]
+    D2 --> D3["Overhead Transaksi Terendah & Database CRM Penuh!"]
 ```
 
 ---
@@ -305,6 +303,6 @@ Untuk menentukan pilihan platform yang paling menguntungkan bagi Anda saat ini, 
 2. **Jika Anda Sedang Aktif Mempromosikan Produk & Ingin Fee Super Hemat:**
    - Pilih paket **SitusBisnis Pro Creator (Rp 79.000/bulan atau Rp 468.000/tahun)**. Fee transaksi Anda langsung dipangkas menjadi **hanya 1%** (jauh lebih hemat daripada Lynk Pro 3%), toko Anda menjadi white-label tanpa iklan, dan Anda bisa mengelola hingga 3 brand sekaligus dengan landing page tak terbatas.
 3. **Jika Omzet Penjualan Anda Sudah Melampaui Rp 20 Juta per Bulan:**
-   - Segera tingkatkan ke paket **SitusBisnis Business Scale (Rp 199.000/bulan)**. Anda mendapatkan fasilitas **0% Potongan Penjualan (Zero Fee)**, produk tanpa batas, 10 toko, 100 GB storage, dan database CRM 25.000 kontak. Seluruh margin laba omzet puluhan juta Anda terselamatkan 100% utuh ke rekening pribadi.
+   - Segera tingkatkan ke paket **SitusBisnis Business Scale (Rp 199.000/bulan)**. Anda mendapatkan paket flat enterprise dengan overhead transaksi terendah, produk tanpa batas, 10 toko, 100 GB storage, dan database CRM 25.000 kontak untuk menjaga efisiensi margin bisnis digital Anda.
 
 Mulai amankan profit bersih dan bangun kerajaan bisnis digital berdaulat Anda sendiri melalui **[SitusBisnis.com](https://situsbisnis.com)** hari ini.

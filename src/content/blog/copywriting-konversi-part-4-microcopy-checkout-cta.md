@@ -100,6 +100,6 @@ Gunakan checklist ini sebelum menyebarkan link produk Anda ke publik:
 
 Copywriting yang bagus bukan tentang merangkai kata-kata puitis yang rumit, melainkan tentang **menghilangkan keraguan dan mempermudah jalan bagi orang yang memang butuh solusimu**.
 
-Mulai dari menyusun penawaran yang sulit ditolak, merangkai headline pembuka, menjawab ketakutan pembeli, sampai memoles teks tombol bayar—semuanya bekerja harmonis saat didukung oleh toko mandiri tanpa potongan komisi di [SitusBisnis](https://situsbisnis.com).
+Mulai dari menyusun penawaran yang sulit ditolak, merangkai headline pembuka, menjawab ketakutan pembeli, sampai memoles teks tombol bayar—semuanya bekerja harmonis saat didukung oleh toko mandiri berbiaya platform rendah dan transparan di [SitusBisnis](https://situsbisnis.com).
 
 Saatnya kamu cek lagi halaman produk tokomu hari ini, poles kata-katanya, dan bersiap menyambut notifikasi transaksi baru!

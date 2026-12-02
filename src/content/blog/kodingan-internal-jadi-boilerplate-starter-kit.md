@@ -82,4 +82,4 @@ Bagaimana cara mendistribusikan kode tanpa risiko pembajakan liar dan tanpa repo
    - *Personal License*: Untuk 1 proyek pribadi (Rp 990.000).
    - *Agency / Unlimited License*: Boleh digunakan untuk membangun proyek tanpa batas bagi klien agensi (Rp 2.900.000).
 
-Melalui etalase toko mandiri seperti [SitusBisnis](https://situsbisnis.com), Anda dapat menjual lisensi repositori kode ini secara instan, menerima pembayaran via QRIS dan Virtual Account, dan mengarahkan pembeli langsung ke dokumentasi instalasi tanpa potongan komisi sepeser pun.
+Melalui etalase toko mandiri seperti [SitusBisnis](https://situsbisnis.com), Anda dapat menjual lisensi repositori kode ini secara instan, menerima pembayaran via QRIS dan Virtual Account, dan mengarahkan pembeli langsung ke dokumentasi instalasi dengan skema biaya transaksi berjenjang yang kompetitif dan transparan.

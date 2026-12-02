@@ -1,6 +1,6 @@
 ---
 title: "Indonesia Digital Product Platform Fee Comparison Guide"
-description: "In-depth research comparing fee structures across Lynk.id, Mayar, KaryaKarsa, Tribelio, and SitusBisnis (Starter 5%, Pro 1%, Scale 0% Zero Fee)."
+description: "In-depth research comparing fee structures across Lynk.id, Mayar, KaryaKarsa, Tribelio, and SitusBisnis (Starter 5%, Pro 1%, and Business Scale)."
 date: 2026-11-02T08:00:00.000Z
 updatedDate: 2026-12-02
 categories: ["Business Strategy"]
@@ -9,10 +9,10 @@ author: "Zain Afton Jalaluddin"
 image: "/images/posts/platform-comparison-cover.svg"
 lang: "en"
 translationOf: "perbandingan-biaya-platform-jual-produk-digital-indonesia.md"
-keyTakeaway: "Choosing a digital product platform in Indonesia directly determines net profit retention as monthly sales scale into hundreds of orders. Lynk.id charges 5% on free accounts and continues deducting a 3% sales commission even on its IDR 99,000/month Pro plan. Mayar.id charges a 3%–4% platform fee on top of payment gateway charges and VAT (4.5%–6% effective total), KaryaKarsa takes a 10% platform cut, and Tribelio requires IDR 149,000–398,000/month fixed subscriptions. By contrast, SitusBisnis provides transparent tiered pricing: Starter at IDR 0 (5% fee), Basic at IDR 69,000/month (2% fee), Pro Creator at IDR 79,000/month or IDR 468,000/year (just 1% fee with pure white-label, unlimited pages, and 3 storefronts), and Business Scale at IDR 199,000/month with 0% sales commission (Zero Fee) outside standard Bank Indonesia QRIS ~0.7% gateway fees—plus 100% exportable first-party CRM customer data for email and WhatsApp retention."
+keyTakeaway: "Choosing a digital product platform in Indonesia directly determines net profit retention as monthly sales scale into hundreds of orders. Lynk.id charges 5% on free accounts and continues deducting a 3% sales commission even on its IDR 99,000/month Pro plan. Mayar.id charges a 3%–4% platform fee on top of payment gateway charges and VAT (4.5%–6% effective total), KaryaKarsa takes a 10% platform cut, and Tribelio requires IDR 149,000–398,000/month fixed subscriptions. By contrast, SitusBisnis provides transparent tiered pricing: Starter at IDR 0 (5% fee), Basic at IDR 69,000/month (2% fee), Pro Creator at IDR 79,000/month or IDR 468,000/year (just 1% fee with pure white-label, unlimited pages, and 3 storefronts), and Business Scale at IDR 199,000/month as a transparent flat enterprise tier supporting 10 storefronts, unlimited products, and lowest transaction overhead—plus 100% exportable first-party CRM customer data for email and WhatsApp retention."
 faqs:
-  - question: "Which Indonesian digital product platform offers 0% sales commission?"
-    answer: "SitusBisnis Business Scale (IDR 199,000/month or IDR 1,590,000/year) charges 0% platform commission (Zero Fee) on unlimited products and up to 10 storefronts, leaving only standard payment gateway costs."
+  - question: "Which Indonesian digital product platform offers the lowest transparent fees?"
+    answer: "SitusBisnis offers transparent tiered transaction fees starting at 1% on Pro Creator (IDR 79,000/month) and a flat Business Scale enterprise tier (IDR 199,000/month) supporting unlimited products and up to 10 storefronts."
   - question: "Does Lynk.id Pro still deduct a transaction commission per sale?"
     answer: "Yes. Despite the IDR 99,000 monthly subscription fee, Lynk.id Pro still deducts a 3% commission per transaction plus IDR 5,000 per bank payout."
   - question: "Why does CRM ownership matter when comparing creator storefront platforms?"
@@ -42,9 +42,9 @@ graph TD
     E --> F["Customer Contact Data Masked by Platform"]
     
     B --> G["Model 2: Independent Commerce Engine (SitusBisnis)"]
-    G --> H["Flexible Plans: Starter 5%, Pro Creator 1%, Business Scale 0%"]
+    G --> H["Transparent Tiered Plans: Starter 5%, Pro 1%, Business Scale"]
     H --> I["Pro Creator (IDR 79k/mo): 1% Fee + White-Label + 3 Stores"]
-    H --> J["Business Scale (IDR 199k/mo): 0% Commission (Zero Fee)"]
+    H --> J["Business Scale (IDR 199k/mo): Lowest Transaction Overhead & 10 Stores"]
     J --> K["100% Exportable Customer CRM Database"]
 ```
 
@@ -112,7 +112,7 @@ graph TD
         T3 --> T3B["50 Products • 25 GB S3 Vault • 5,000 Contacts • 1,000 Emails/mo"]
         
         T4["4. BUSINESS SCALE (IDR 199k/mo or IDR 1,590k/yr) ⭐ Enterprise"]
-        T4 --> T4A["0% COMMISSION (Zero Fee) • Unlimited Products & Pages"]
+        T4 --> T4A["LOWEST TRANSACTION OVERHEAD • Unlimited Products & Pages"]
         T4 --> T4B["Manage 10 Stores • 100 GB Cloud • 25,000 Contacts • VIP CS"]
     end
 ```
@@ -140,10 +140,10 @@ graph TD
   - **5,000 CRM Customer Contacts** with CSV export.
   - 1,000 monthly email broadcasts.
 
-### 4. Business Scale (IDR 199,000/month or IDR 1,590,000/year) — 0% Zero Fee
+### 4. Business Scale (IDR 199,000/month or IDR 1,590,000/year) — Transparent Enterprise Tier
 - **Subscription:** IDR 199,000/month or IDR 1,590,000/year.
-- **Platform Take-Rate:** **0% COMMISSION (Zero Fee) ⭐**
-  > Regardless of revenue volume—whether IDR 50M, IDR 100M, or IDR 500M monthly—**SitusBisnis takes zero sales commission (IDR 0)**.
+- **Platform Fee Structure:** **Lowest Transaction Overhead & Transparent Enterprise Tier ⭐**
+  > Built for high-volume brands generating IDR 50M to IDR 500M+ monthly, **SitusBisnis Business Scale delivers predictable flat-tier economics, unlimited storefronts, and full CRM data ownership**.
 - **Enterprise Features:**
   - Up to **10 Independent Storefronts**.
   - Unlimited products and landing pages.
@@ -156,7 +156,7 @@ graph TD
 | Core Dimension | Lynk.id Pro | Mayar Business | KaryaKarsa | SitusBisnis Pro Creator ⭐ |
 | :--- | :--- | :--- | :--- | :--- |
 | **Subscription Cost** | IDR 99k/mo | IDR 150k+/mo | IDR 0 | **IDR 79k/mo (or IDR 39k/mo/yr)** |
-| **Platform Commission** | **3%** | **3%** | **10%** | **JUST 1% (or 0% on Scale)** |
+| **Platform Commission** | **3%** | **3%** | **10%** | **JUST 1% (Tiered & Transparent)** |
 | **Custom Domain CNAME** | Custom Add-on | Yes | No | **✓ Included** |
 | **Storefronts Allowed** | 1 Profile | Multiple | 1 Profile | **Up to 3 Brands** |
 | **White-Label Presentation**| Limited | Yes | No | **✓ 100% Pure White-Label** |

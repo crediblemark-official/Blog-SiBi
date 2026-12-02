@@ -108,7 +108,7 @@ Sekarang, gabungkan seluruh 5 bagian yang sudah kita pelajari sejak awal:
 4. **Otomasi:** Pasang checkout instan QRIS dan notifikasi WhatsApp 24/7 (Part 4).
 5. **Ekspansi Nilai:** Pasang Order Bump dan Upsell bertingkat untuk memaksimalkan omzet (Part 5).
 
-Di platform [SitusBisnis](https://situsbisnis.com), semua infrastruktur ini sudah dirancang terintegrasi dan bisa kamu jalankan secara mandiri tanpa potongan komisi sepeser pun.
+Di platform [SitusBisnis](https://situsbisnis.com), semua infrastruktur ini sudah dirancang terintegrasi dan bisa kamu jalankan secara mandiri dengan biaya platform rendah dan transparan serta kepemilikan penuh database pelanggan.
 
 ---
 

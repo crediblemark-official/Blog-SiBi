@@ -1,18 +1,18 @@
 ---
 title: "Alternatif Gumroad Indonesia: QRIS Instan & Tanpa Fee 10%"
-description: "Mencari alternatif Gumroad untuk pasar Indonesia? Panduan menjual e-book, template, dan software dengan QRIS rupiah instan tanpa potongan komisi 10 persen."
+description: "Mencari alternatif Gumroad untuk pasar Indonesia? Panduan menjual e-book, template, dan software dengan QRIS rupiah instan serta biaya platform rendah dan transparan."
 date: 2026-11-02T14:52:00.000Z
 updatedDate: 2026-12-02
 categories: ["Strategi Bisnis", "Monetisasi"]
 tags: ["alternatif-gumroad", "gumroad-indonesia", "biaya-gumroad", "jual-produk-digital", "qris-otomatis", "situsbisnis"]
 author: "Zain Afton Jalaluddin"
 image: "/images/posts/gumroad-alternative-cover.svg"
-keyTakeaway: "Bagi kreator di Indonesia, mengandalkan Gumroad sering menekan laba karena komisi flat 10%, biaya pemrosesan kartu kredit sekitar 2,9% plus $0,30, serta selisih kurs pencairan USD ke Rupiah yang menggerus omzet hingga Rp 3,2 juta per bulan pada penjualan Rp 20 juta. Selain beban biaya total sekitar 13% hingga 15%, kewajiban kartu kredit atau PayPal memicu pembatalan transaksi karena mayoritas pembeli lokal terbiasa memakai QRIS dan mobile banking. Alternatif lokal seperti SitusBisnis menyelesaikan hambatan ini lewat checkout Rupiah dan QRIS dinamis yang terverifikasi otomatis dalam hitungan detik, sekaligus memangkas komisi menjadi 1% pada paket Pro Creator atau 0% Zero Fee pada Business Scale dengan pencairan langsung ke bank lokal. Penyimpanan terenkripsi S3 Vault, tautan unduh berbatas waktu, custom domain CNAME, kepemilikan penuh database kontak pelanggan di CRM, serta notifikasi WhatsApp dan email otomatis membantu kreator membangun toko independen yang jauh lebih dipercaya pasar Indonesia dan siap bertumbuh jangka panjang."
+keyTakeaway: "Bagi kreator di Indonesia, mengandalkan Gumroad sering menekan laba karena komisi flat 10%, biaya pemrosesan kartu kredit sekitar 2,9% plus $0,30, serta selisih kurs pencairan USD ke Rupiah yang menggerus omzet hingga Rp 3,2 juta per bulan pada penjualan Rp 20 juta. Selain beban biaya total sekitar 13% hingga 15%, kewajiban kartu kredit atau PayPal memicu pembatalan transaksi karena mayoritas pembeli lokal terbiasa memakai QRIS dan mobile banking. Alternatif lokal seperti SitusBisnis menyelesaikan hambatan ini lewat checkout Rupiah dan QRIS dinamis yang terverifikasi otomatis dalam hitungan detik, sekaligus menawarkan skema biaya transaksi berjenjang yang kompetitif dan transparan mulai 1% pada paket Pro Creator maupun opsi Business Scale dengan pencairan langsung ke bank lokal. Penyimpanan terenkripsi S3 Vault, tautan unduh berbatas waktu, custom domain CNAME, kepemilikan penuh database kontak pelanggan di CRM, serta notifikasi WhatsApp dan email otomatis membantu kreator membangun toko independen yang tepercaya."
 faqs:
   - question: "Mengapa kreator Indonesia banyak meninggalkan Gumroad?"
     answer: "Gumroad mengenakan komisi flat 10% di luar biaya kartu kredit dan selisih kurs pencairan USD ke Rupiah, sehingga total potongan mencapai 13%-15%. Selain itu, metode bayar kartu kredit dan PayPal membuat banyak pembeli lokal membatalkan pesanan."
   - question: "Berapa biaya transaksi di SitusBisnis sebagai alternatif Gumroad?"
-    answer: "Pada paket Pro Creator (Rp 79.000/bulan atau Rp 468.000/tahun), komisi transaksi hanya 1%. Pada paket Business Scale (Rp 199.000/bulan atau Rp 1.590.000/tahun), potongan komisi platform 0% (Zero Fee), hanya biaya gateway QRIS standar sekitar 0,7%."
+    answer: "SitusBisnis memakai skema biaya transaksi berjenjang yang kompetitif dan transparan, seperti paket Pro Creator (Rp 79.000/bulan atau Rp 468.000/tahun) dengan biaya platform hanya 1%, serta paket Business Scale (Rp 199.000/bulan atau Rp 1.590.000/tahun) untuk volume besar dan 10 toko."
   - question: "Apakah file produk digital aman dari pembajakan link setelah pembeli bayar?"
     answer: "Ya. Berkas PDF, ZIP, atau video disimpan di Cloud Storage S3 Vault terenkripsi dan dikirim memakai tautan unduh bertoken dengan batas waktu akses (expiring link), ditambah salinan tanda terima ke WhatsApp dan email pembeli."
 ---
@@ -40,7 +40,7 @@ graph TD
     
     B --> D["SitusBisnis (Infrastruktur Lokal Indonesia)"]
     D --> D1["Harga Resmi Rupiah & Dukung QRIS Instan Bank Indonesia"]
-    D --> D2["Potongan Komisi Super Hemat: 1% (Pro Creator) s.d 0% (Business Scale)"]
+    D --> D2["Skema Biaya Berjenjang Transparan: Mulai 1% (Pro Creator) & Tier Business Scale"]
     D --> D3["Pencairan Dana Langsung ke BCA, Mandiri, BRI, BNI"]
     D --> D4["Pengiriman File Otomatis + Proteksi Tautan S3 Vault"]
 ```
@@ -86,9 +86,9 @@ Berikut adalah perbandingan langsung antara kedua platform:
 | :--- | :--- | :--- | :--- |
 | **Mata Uang Pembayaran** | Dolar Amerika (USD) | **Rupiah (IDR)** | Pembeli lokal merasa aman tanpa cemas fluktuasi kurs. |
 | **Metode Pembayaran Utama** | Kartu Kredit & PayPal | **QRIS Dinamis & Virtual Account Bank** | Konversi checkout melonjak hingga 4x lipat. |
-| **Potongan Komisi Platform** | **Flat 10%** *(Sangat Mahal)* | **1% (Pro Creator) s.d 0% (Business Scale ⭐)** | Margin laba bersih Anda terselamatkan utuh. |
+| **Potongan Komisi Platform** | **Flat 10%** *(Sangat Mahal)* | **Mulai 1% (Pro Creator) & Tier Business Scale ⭐** | Margin laba bersih Anda jauh lebih terjaga. |
 | **Biaya Langganan Pro** | Tidak ada tier (flat 10%) | **Pro Creator: Rp 79rb/bln (Rp 468rb/thn)** | Biaya tetap transparan dan fee transaksi sangat rendah. |
-| **Penarikan Saldo (Payout)** | Melalui PayPal / Wise USD | **Langsung ke Rekening Bank Lokal (BCA/Mandiri/BRI)** | Saldo cair cepat tanpa potongan ganda kurs valas. |
+| **Penarikan Saldo (Payout)** | Melalui PayPal / Wise USD | **Langsung ke Rekening Bank Lokal (BCA/Mandiri/BRI)** | Saldo cair cepat bebas selisih ganda kurs valas. |
 | **Penyimpanan Berkas Digital** | Cloud bawaan | **Dedicated Cloud Storage S3 Vault (25 GB - 100 GB)** | File aman, anti-bocor, dan pengiriman otomatis. |
 | **Kategori Produk yang Didukung** | File digital, Newsletter | **Digital, LMS Kelas Online, Jasa, & Fisik COD** | Bisa menjual kursus terproteksi atau produk fisik. |
 | **Custom Domain Mandiri** | Dikenakan syarat khusus | **✓ Custom Domain CNAME Sendiri (.com / .id)** | Tampilan toko independen dengan kredibilitas tinggi. |
@@ -109,7 +109,7 @@ graph TD
         G1 --> G1C["50 Produk Aktif • 25 GB Cloud Storage S3 Vault • 5.000 CRM Kontak"]
         
         G2["Pilihan 2: Business Scale (Rp 199.000/bln atau Rp 1.590.000/thn)"]
-        G2 --> G2A["0% POTONGAN PENJUALAN (ZERO FEE) ⭐"]
+        G2 --> G2A["SKEMA BIAYA BERJENJANG TERENDAH & TRANSPARAN ⭐"]
         G2 --> G2B["Kelola Hingga 10 Toko • Unlimited Produk & Landing Page"]
         G2 --> G2C["100 GB Cloud Storage • 25.000 CRM Kontak • CS Prioritas VIP"]
     end
@@ -120,9 +120,9 @@ graph TD
 * Potongan komisi transaksi dipangkas dari 10% di Gumroad menjadi **hanya 1%**.
 * Fasilitas lengkap: 3 toko/brand mandiri, unlimited landing page, 50 produk aktif, 25 GB penyimpanan cloud S3 vault, database 5.000 kontak CRM, dan pengiriman 1.000 email broadcast per bulan.
 
-### 2. Paket Business Scale (0% Zero Fee)
+### 2. Paket Business Scale (Skala Enterprise & Multi-Toko)
 * Biaya langganan flat: **Rp 199.000 per bulan** atau **Rp 1.590.000 per tahun**.
-* **Potongan Komisi Platform: 0% (ZERO FEE) ⭐**. Anda tidak membayar komisi penjualan sepeser pun ke platform, hanya biaya gateway QRIS Bank Indonesia standar (~0.7%).
+* **Skema Biaya Transaksi Berjenjang yang Kompetitif dan Transparan ⭐**. Dirancang untuk bisnis beromzet besar agar biaya platform tetap rendah dan terprediksi, di luar biaya gateway QRIS Bank Indonesia standar (~0.7%).
 * Fasilitas skala enterprise: 10 toko mandiri, produk tanpa batas, landing page tanpa batas, 100 GB penyimpanan file cloud, dan 25.000 database CRM kontak pelanggan.
 
 ---
@@ -146,7 +146,7 @@ Namun, Anda tidak akan bisa memaksimalkan potensi pasar raksasa ini jika Anda me
 
 Dengan berpindah ke **[SitusBisnis.com](https://situsbisnis.com)**:
 - Pembeli Anda bahagia karena bisa checkout dalam 10 detik memakai QRIS rupiah instan.
-- Anda tersenyum lebar karena potongan komisi 10% Gumroad musnah menjadi **hanya 1% atau 0% Zero Fee**.
+- Anda tersenyum lebar karena potongan komisi 10% Gumroad terpangkas drastis dengan **biaya platform rendah dan transparan** (hanya 1% di Pro Creator).
 - Seluruh database nomor WhatsApp dan email pelanggan tersimpan rapi sebagai aset berharga bisnis Anda.
 
-Daftarkan akun toko mandiri Anda sekarang di **[SitusBisnis.com](https://situsbisnis.com)** dan rasakan bedanya menjual produk digital tanpa potongan komisi yang mencekik.
+Daftarkan akun toko mandiri Anda sekarang di **[SitusBisnis.com](https://situsbisnis.com)** dan rasakan bedanya menjual produk digital dengan skema biaya transaksi berjenjang yang kompetitif dan transparan.

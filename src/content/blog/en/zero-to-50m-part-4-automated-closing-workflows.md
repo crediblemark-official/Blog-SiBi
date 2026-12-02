@@ -102,7 +102,7 @@ Many founders assume that configuring dynamic QRIS payment callbacks and WhatsAp
 Historically, that was true. However, with an integrated platform like [SitusBisnis](https://situsbisnis.com):
 - [Bank Indonesia (QRIS)](https://www.bi.go.id) settlement and automated bank Virtual Accounts are **active out of the box without requiring manual payment gateway license applications**.
 - Order state transitions trigger instant email dispatches and webhook messaging automatically.
-- You operate with zero commission penalties—retaining 100% of your product margins.
+- You operate with low, transparent platform fees and full CRM data ownership on a white-label storefront.
 
 ---
 

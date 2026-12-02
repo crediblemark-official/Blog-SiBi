@@ -6,15 +6,15 @@ updatedDate: 2026-12-02
 lang: "en"
 translationOf: "alternatif-lynk-id-ke-situsbisnis.md"
 categories: ["Business Strategy", "Monetization"]
-tags: ["lynk-id-alternative", "platform-fees", "transaction-commissions", "situsbisnis", "creator-commerce", "zero-commission"]
+tags: ["lynk-id-alternative", "platform-fees", "transaction-commissions", "situsbisnis", "creator-commerce", "white-label-storefront"]
 author: "Zain Afton Jalaluddin"
 image: "/images/posts/lynk-id-alternative-cover.svg"
-keyTakeaway: "Link-in-bio platforms like Lynk.id work for initial launches, but become costly once monthly sales surpass IDR 10 million to IDR 30 million because the IDR 99,000 monthly Pro plan still deducts a 3% transaction commission plus IDR 5,000 withdrawal fees. On IDR 30 million in gross monthly revenue, those cuts total roughly IDR 1,004,000 per month while casual bio-link cards weaken perceived value for mid-to-high-ticket products. Switching to SitusBisnis resolves both bottlenecks: Pro Creator costs IDR 79,000 monthly (or IDR 468,000 annually) with only a 1% transaction fee, while Business Scale costs IDR 199,000 monthly with 0% platform commission. In an IDR 30 million simulation, creators retain IDR 411,000 to IDR 592,000 more per month alongside free custom CNAME domains, pure white-label storefronts, multi-brand management for up to 10 stores, 25 GB to 100 GB encrypted S3 storage, and full exportable CRM ownership."
+keyTakeaway: "Link-in-bio platforms like Lynk.id work for initial launches, but become costly once monthly sales surpass IDR 10 million to IDR 30 million because the IDR 99,000 monthly Pro plan still deducts a 3% transaction commission plus IDR 5,000 withdrawal fees. On IDR 30 million in gross monthly revenue, those cuts total roughly IDR 1,004,000 per month while casual bio-link cards weaken perceived value for mid-to-high-ticket products. Switching to SitusBisnis resolves both bottlenecks with transparent tiered transaction fees: Pro Creator costs IDR 79,000 monthly (or IDR 468,000 annually) with only a 1% transaction fee, while Business Scale costs IDR 199,000 monthly as a flat enterprise tier with lowest transaction overhead. In an IDR 30 million simulation, Pro Creator retains IDR 411,000 more per month alongside free custom CNAME domains, pure white-label storefronts, multi-brand management for up to 10 stores, 25 GB to 100 GB encrypted S3 storage, and full exportable CRM ownership."
 faqs:
   - question: "How does SitusBisnis Pro Creator compare to Lynk.id Pro in pricing and fees?"
     answer: "Lynk.id Pro costs IDR 99,000/month and still charges a 3% transaction fee plus IDR 5,000 per withdrawal. SitusBisnis Pro Creator costs IDR 79,000/month (IDR 468,000/year) with a 1% fee and IDR 4,000 withdrawal fee."
-  - question: "Can growing creators eliminate platform transaction commissions completely?"
-    answer: "Yes. On the SitusBisnis Business Scale tier at IDR 199,000/month (or IDR 1,590,000/year), platform commission drops to 0% (Zero Fee), covering only standard ~0.7% QRIS payment clearing."
+  - question: "What advantages does SitusBisnis Business Scale offer for high-volume creators?"
+    answer: "At IDR 199,000/month (or IDR 1,590,000/year), Business Scale delivers a flat enterprise tier with the lowest transaction overhead, up to 10 storefronts, unlimited products, 100 GB storage, and 25,000 exportable CRM contacts."
   - question: "What commercial features does SitusBisnis offer beyond basic bio-links?"
     answer: "SitusBisnis provides custom CNAME domains, pure white-label pages with zero competitor ads, up to 10 stores under one account, encrypted S3 Vault file delivery, LMS courses, services, physical COD, and up to 25,000 exportable CRM contacts."
 ---
@@ -95,7 +95,7 @@ graph TD
         P2 --> P2C["50 Products • 25 GB S3 Vault • 5,000 CRM Contacts"]
         
         P3["Business Scale (IDR 199k/mo or IDR 1,590k/yr) ⭐"]
-        P3 --> P3A["0% COMMISSION (ZERO FEE) ⭐"]
+        P3 --> P3A["Flat Enterprise Tier • Lowest Transaction Overhead ⭐"]
         P3 --> P3B["Manage 10 Stores • Unlimited Products & Pages • 100 GB Cloud"]
     end
 ```
@@ -122,20 +122,20 @@ graph TD
 
 Consider an operator selling an operational guide at **IDR 150,000 per order**, processing **200 sales per month** (Gross Revenue: **IDR 30,000,000**):
 
-| Financial Breakdown | Lynk.id Pro | SitusBisnis Pro Creator | SitusBisnis Business Scale |
-| :--- | :--- | :--- | :--- |
-| **Gross Monthly Revenue** | IDR 30,000,000 | IDR 30,000,000 | IDR 30,000,000 |
-| **Subscription Cost** | -IDR 99,000 | -IDR 79,000 *(IDR 39k/mo annualized)* | -IDR 199,000 |
-| **Platform Take-Rate** | **-IDR 900,000 (3%)** | **-IDR 300,000 (1%)** | **IDR 0 (ZERO FEE) ⭐** |
-| **Estimated Central Bank QRIS (0.7%)**| Included | -IDR 210,000 | -IDR 210,000 |
-| **Withdrawal Fees** | -IDR 5,000 | -IDR 4,000 | -IDR 3,000 |
-| **Net Realized Cash** | **IDR 28,996,000** | **IDR 29,407,000** | **IDR 29,588,000** |
-| **Retained Profit Advantage** | *Baseline* | **+IDR 411,000 / month** | **+IDR 592,000 / month** |
+| Financial Breakdown | Lynk.id Pro | SitusBisnis Pro Creator |
+| :--- | :--- | :--- |
+| **Gross Monthly Revenue** | IDR 30,000,000 | IDR 30,000,000 |
+| **Subscription Cost** | -IDR 99,000 | -IDR 79,000 *(IDR 39k/mo annualized)* |
+| **Platform Take-Rate** | **-IDR 900,000 (3%)** | **-IDR 300,000 (1%)** |
+| **Estimated Central Bank QRIS (0.7%)**| Included | -IDR 210,000 |
+| **Withdrawal Fees** | -IDR 5,000 | -IDR 4,000 |
+| **Net Realized Cash** | **IDR 28,996,000** | **IDR 29,407,000** |
+| **Retained Profit Advantage** | *Baseline* | **+IDR 411,000 / month** |
 
-With [Bank Indonesia (QRIS)](https://www.bi.go.id) adoption spanning tens of millions of users and merchants, keeping clearing costs near 0.7% directly protects creator unit economics.
+Need even greater capacity? Upgrading to **SitusBisnis Business Scale (IDR 199,000/month)** unlocks a flat enterprise tier with the lowest transaction overhead, 10 independent stores, unlimited products, and 25,000 CRM contacts. With [Bank Indonesia (QRIS)](https://www.bi.go.id) adoption spanning tens of millions of users and merchants, keeping clearing costs near 0.7% directly protects creator unit economics.
 
 > **Financial Insight:**
-> Retaining an additional IDR 400,000 to IDR 600,000 every single month equals **IDR 4,800,000 to IDR 7,100,000 per year**. That capital can fund paid acquisition tests, upgraded production gear, or simply bolster your business reserves.
+> Retaining an additional IDR 411,000 every single month on Pro Creator equals nearly **IDR 5,000,000 per year**. That capital can fund paid acquisition tests, upgraded production gear, or simply bolster your business reserves.
 
 ---
 

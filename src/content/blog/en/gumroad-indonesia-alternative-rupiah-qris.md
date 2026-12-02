@@ -1,5 +1,5 @@
 ---
-title: "Gumroad Alternative in Indonesia: QRIS & 0% Platform Fees"
+title: "Gumroad Alternative in Indonesia: Instant QRIS Checkout"
 description: "Looking for a Gumroad alternative in Indonesia? How to sell e-books, templates, and software with instant rupiah QRIS checkouts without paying a 10% commission tax."
 date: 2026-11-02T14:52:00.000Z
 updatedDate: 2026-12-02
@@ -9,12 +9,12 @@ categories: ["Business Strategy", "Monetization"]
 tags: ["gumroad-alternative", "indonesia-creator-economy", "gumroad-fees", "digital-products", "instant-qris", "situsbisnis"]
 author: "Zain Afton Jalaluddin"
 image: "/images/posts/gumroad-alternative-cover.svg"
-keyTakeaway: "Selling digital products to Indonesian audiences via Gumroad severely erodes profitability due to a flat 10% platform commission, credit card processing charges of roughly 2.9% plus $0.30, and PayPal USD-to-IDR conversion spreads that strip over IDR 3.2 million from IDR 20 million in monthly sales. Beyond losing 13% to 15% of gross revenue, mandatory credit card or PayPal forms drive 60% to 80% cart abandonment because local buyers rely on QRIS and mobile banking. A localized infrastructure like SitusBisnis removes this friction with native Rupiah pricing and dynamic QRIS checkouts that settle in 10 seconds, while cutting platform commissions to 1% on Pro Creator or 0% Zero Fee on Business Scale with direct payouts to Indonesian banks. Encrypted S3 Vault storage, expiring download tokens, custom CNAME domains, exportable CRM records, and automated WhatsApp and email receipts give creators full commercial ownership."
+keyTakeaway: "Selling digital products to Indonesian audiences via Gumroad severely erodes profitability due to a flat 10% platform commission, credit card processing charges of roughly 2.9% plus $0.30, and PayPal USD-to-IDR conversion spreads that strip over IDR 3.2 million from IDR 20 million in monthly sales. Beyond losing 13% to 15% of gross revenue, mandatory credit card or PayPal forms drive 60% to 80% cart abandonment because local buyers rely on QRIS and mobile banking. A localized infrastructure like SitusBisnis removes this friction with native Rupiah pricing and dynamic QRIS checkouts that settle in 10 seconds, while offering low, transparent tiered transaction fees—1% on Pro Creator and lowest transaction overhead on Business Scale—with direct payouts to Indonesian banks. Encrypted S3 Vault storage, expiring download tokens, custom CNAME domains, exportable CRM records, and automated WhatsApp and email receipts give creators full ownership."
 faqs:
   - question: "Why do Indonesian digital creators switch away from Gumroad?"
     answer: "Gumroad charges a flat 10% platform fee on top of card processing and USD-to-IDR exchange spreads, costing 13%-15% of revenue. Requiring credit cards or PayPal also blocks over 80% of local buyers."
   - question: "How much does SitusBisnis charge compared to Gumroad's 10% fee?"
-    answer: "SitusBisnis Pro Creator costs IDR 79,000/month (or IDR 468,000/year) with just a 1% transaction fee, while Business Scale costs IDR 199,000/month (IDR 1,590,000/year) with 0% platform commission plus standard ~0.7% QRIS clearing."
+    answer: "SitusBisnis Pro Creator costs IDR 79,000/month (or IDR 468,000/year) with a low 1% transaction fee, while Business Scale costs IDR 199,000/month (IDR 1,590,000/year) as a flat enterprise tier with unlimited products, 10 storefronts, and lowest transaction overhead."
   - question: "How does SitusBisnis protect digital files after an instant QRIS checkout?"
     answer: "Digital files are stored in encrypted S3 Vault buckets and delivered immediately via expiring signed download tokens, alongside automated email and WhatsApp receipts so links cannot be leaked publicly."
 ---
@@ -42,7 +42,7 @@ graph TD
     
     B --> D["SitusBisnis (Modern Creator Commerce Infrastructure)"]
     D --> D1["Native Currency Support & Instant QRIS / Bank Settlement"]
-    D --> D2["Creator-Friendly Pricing: 1% (Pro) to 0% Zero Fee (Business Scale)"]
+    D --> D2["Transparent Tiered Transaction Fees & White-Label Control"]
     D --> D3["Direct Automated Payouts to Local Bank Accounts"]
     D --> D4["Automated File Delivery via Encrypted S3 Cloud Vaults"]
 ```
@@ -88,7 +88,7 @@ Here is a side-by-side comparison:
 | :--- | :--- | :--- | :--- |
 | **Settlement Currency** | US Dollars (USD) | **Rupiah (IDR)** | Buyers settle in native currency with zero FX anxiety. |
 | **Primary Payment Methods** | Credit Card & PayPal | **Dynamic QRIS & Direct Bank VAs** | Checkout conversions increase up to 4x. |
-| **Platform Commission** | **Flat 10%** *(High)* | **1% (Pro Creator) down to 0% (Business Scale ⭐)** | Operating profit remains entirely yours. |
+| **Platform Commission** | **Flat 10%** *(High)* | **Transparent Tiered Fees (from 1% Pro to Enterprise Scale ⭐)** | Predictable margins as volume scales. |
 | **Pro Tier Subscriptions** | None (Flat 10% across all tiers) | **Pro Creator: IDR 79k/mo (IDR 468k/yr)** | Predictable, fixed software costs. |
 | **Balance Settlement (Payout)** | Delayed PayPal / Wise payouts | **Direct to National Banks (BCA/Mandiri/BRI/BNI)** | Rapid settlement with zero currency conversion shaves. |
 | **File Storage Security** | Standard cloud hosting | **Dedicated S3 Cloud Storage Vault (25 GB – 100 GB)** | Expiring download links prevent unauthorized file leaks. |
@@ -111,7 +111,7 @@ graph TD
         G1 --> G1C["50 Active Products • 25 GB S3 Vault • 5,000 CRM Contacts"]
         
         G2["Option 2: Business Scale (IDR 199,000/mo or IDR 1,590,000/yr)"]
-        G2 --> G2A["0% PLATFORM COMMISSION (ZERO FEE) ⭐"]
+        G2 --> G2A["Flat Enterprise Tier • Lowest Transaction Overhead ⭐"]
         G2 --> G2B["Manage up to 10 Stores • Unlimited Products & Landing Pages"]
         G2 --> G2C["100 GB Cloud Storage • 25,000 CRM Contacts • VIP Priority Support"]
     end
@@ -122,9 +122,9 @@ graph TD
 * Platform transaction commission slashed from Gumroad's 10% to **just 1%**.
 * Full suite: 3 independent storefronts, unlimited landing pages, 50 active products, 25 GB encrypted S3 vault storage, 5,000 CRM customer contacts, and 1,000 monthly broadcast emails.
 
-### 2. Business Scale (0% Platform Fee)
+### 2. Business Scale (Enterprise Tier)
 * Subscription: **IDR 199,000 monthly** or **IDR 1,590,000 annually**.
-* **0% Platform Commission (ZERO FEE) ⭐**. You surrender zero transaction commissions to the platform, paying only standard central bank clearing fees (~0.7%).
+* **Flat Enterprise Tier with Lowest Transaction Overhead ⭐**. Built for high-volume brands seeking predictable software costs, full CRM data ownership, and pure white-label storefronts alongside standard central bank clearing fees (~0.7%).
 * Enterprise scope: 10 storefronts, unlimited products, unlimited landing pages, 100 GB encrypted storage, and 25,000 CRM customer contacts.
 
 ---
@@ -148,7 +148,7 @@ You cannot capitalize on this demand while relying on international platforms th
 
 By migrating to **[SitusBisnis](https://situsbisnis.com)**:
 - Buyers complete checkout in 10 seconds via native payment methods.
-- Gumroad's 10% commission tax is replaced with **1% or 0% Zero Fee economics**.
+- Gumroad's 10% commission tax is replaced with **low, transparent tiered transaction fees**.
 - Every single customer email address and phone number is captured directly inside your own CRM.
 
 Launch your independent storefront today on **[SitusBisnis](https://situsbisnis.com)** and build a sustainable digital enterprise on your own terms.

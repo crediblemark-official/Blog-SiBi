@@ -1,9 +1,9 @@
 ---
 title: "Menembus Pengadaan Korporat Tanpa Birokrasi Vendor"
-description: "Seri B2B Digital Assets Part 4: Trik bypass birokrasi procurement berbulan-bulan menggunakan invoice virtual account dan verifikasi instan tanpa komisi."
+description: "Seri B2B Digital Assets Part 4: Trik bypass birokrasi procurement berbulan-bulan menggunakan invoice virtual account, verifikasi instan, dan toko digital mandiri."
 date: 2026-11-02T11:00:00.000Z
 updatedDate: 2026-12-02
-keyTakeaway: "Penjualan aset B2B sering tersendat di divisi pengadaan korporat yang menuntut berkas legal fisik vendor dan termin pembayaran tunda 60 hingga 90 hari. Solusi legalnya adalah memposisikan harga paket di bawah batas otorisasi belanja bebas manajer atau discretionary budget antara Rp 2.500.000 hingga Rp 5.000.000—misalnya Rp 2.490.000 hingga Rp 4.900.000—sehingga manajer divisi dapat langsung membayar via kartu kredit korporat atau reimbursement kas kecil dalam 48 jam tanpa tender. Agar lolos verifikasi akuntansi klien, halaman checkout wajib menyediakan kolom nama entitas PT atau CV, kolom NPWP perusahaan, pilihan Virtual Account bank nasional atau QRIS instan, serta faktur PDF otomatis berstempel lunas. Selain itu, menjual lewat toko mandiri dengan komisi nol persen menyelamatkan Rp 350.000 per transaksi dibanding marketplace berpotongan 10 persen—menghemat Rp 8.750.000 per bulan dari 25 transaksi sekaligus menjaga kepemilikan database email klien untuk perpanjangan tahunan."
+keyTakeaway: "Penjualan aset B2B sering tersendat di divisi pengadaan korporat yang menuntut berkas legal fisik vendor dan termin pembayaran tunda 60 hingga 90 hari. Solusi legalnya adalah memposisikan harga paket di bawah batas otorisasi belanja bebas manajer atau discretionary budget antara Rp 2.500.000 hingga Rp 5.000.000—misalnya Rp 2.490.000 hingga Rp 4.900.000—sehingga manajer divisi dapat langsung membayar via kartu kredit korporat atau reimbursement kas kecil dalam 48 jam tanpa tender. Agar lolos verifikasi akuntansi klien, halaman checkout wajib menyediakan kolom nama entitas PT atau CV, kolom NPWP perusahaan, pilihan Virtual Account bank nasional atau QRIS instan, serta faktur PDF otomatis berstempel lunas. Selain itu, menjual lewat toko mandiri dengan biaya platform rendah dan transparan mulai 1 persen menyelamatkan hingga Rp 315.000 per transaksi dibanding marketplace berpotongan 10 persen—menghemat Rp 7.875.000 per bulan sekaligus menjaga kepemilikan penuh database CRM klien untuk perpanjangan tahunan."
 faqs:
   - question: "Bagaimana cara menghindari proses procurement korporat dan termin pembayaran 90 hari?"
     answer: "Tetapkan harga paket di bawah batas otorisasi belanja bebas manajer sekitar Rp 2,5 juta hingga Rp 5 juta agar transaksi bisa dibayar instan memakai kartu kredit korporat atau klaim kas kecil."
@@ -68,7 +68,7 @@ Untuk memastikan manajer dapat mengklaim biaya pembelian aset Anda tanpa ditolak
 3. **Faktur Invoice Digital Otomatis (Instant Tax-Compliant Invoice)**: Begitu pembayaran terverifikasi, sistem toko otomatis mengirimkan file PDF faktur rapi dengan nomor seri faktur unik, stempel lunas digital (*Paid Stamp*), dan rincian transaksi lengkap.
 4. **Pilihan Pembayaran Virtual Account Bank Nasional**: Korporasi lebih menyukai transfer via Virtual Account BCA, Mandiri, atau BNI karena proses pembukuan perbankan mereka terbiasa dengan metode ini.
 
-## Kenapa Harus Toko Mandiri Tanpa Potongan Komisi?
+## Kenapa Harus Toko Mandiri dengan Biaya Platform Transparan?
 
 Menjual aset korporat seharga Rp 3.500.000 di platform marketplace konsumen atau platform kreator luar negeri dengan potongan komisi tinggi (10% hingga 20%) adalah pemborosan besar:
 
@@ -78,7 +78,7 @@ Menjual aset korporat seharga Rp 3.500.000 di platform marketplace konsumen atau
 Dengan membangun toko digital mandiri di [SitusBisnis](https://situsbisnis.com):
 - Anda mendapatkan sistem checkout modern dengan opsi pembayaran lengkap yang terintegrasi dengan infrastruktur pembayaran nasional seperti [Bank Indonesia (QRIS)](https://www.bi.go.id) serta Virtual Account semua bank utama, mendukung kelancaran transaksi usaha yang selaras dengan agenda digitalisasi [Kementerian Koperasi dan UKM](https://kemenkopukm.go.id).
 - Menerbitkan faktur tagihan profesional yang siap di-reimburse bagian keuangan pembeli.
-- Yang paling penting: **0% komisi transaksi**. Seluruh laba bersih dari penjualan aset B2B Anda 100% masuk ke rekening bisnis Anda.
+- Yang paling penting: **skema biaya transaksi berjenjang yang kompetitif dan transparan** (mulai 1% pada Pro Creator), menjaga margin laba bersih penjualan aset B2B tetap maksimal sekaligus memberi Anda kepemilikan penuh database CRM dan toko *white-label*.
 
 ---
 

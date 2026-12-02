@@ -14,7 +14,7 @@ series:
   name: "Paid Community Masterclass"
   part: 4
   totalParts: 4
-keyTakeaway: "Most paid community members do not cancel out of dissatisfaction; they churn from avoidable friction such as forgotten renewal dates or tedious manual transfer steps. To keep monthly churn safely below 8%, implement a polite 3-day automated renewal sequence framed around upcoming value rather than debt collection. Three days before expiration, send an appreciative notice previewing next month's exclusive teardown alongside a single-click checkout link, followed by a helpful final reminder one day prior highlighting ready-to-download sprint worksheets. Pair this cadence with The Annual Bridge strategy on Day 14—right after newcomers achieve their early wins—by offering a $150 annual pass instead of $15 monthly billing ($180/year), giving members two months free. This immediately locks in upfront operating cash flow, drops that member's churn mathematically to 0% for 365 days, and preserves 100% of subscription dues on zero-commission independent storefronts."
+keyTakeaway: "Most paid community members do not cancel out of dissatisfaction; they churn from avoidable friction such as forgotten renewal dates or tedious manual transfer steps. To keep monthly churn safely below 8%, implement a polite 3-day automated renewal sequence framed around upcoming value rather than debt collection. Three days before expiration, send an appreciative notice previewing next month's exclusive teardown alongside a single-click checkout link, followed by a helpful final reminder one day prior highlighting ready-to-download sprint worksheets. Pair this cadence with The Annual Bridge strategy on Day 14—right after newcomers achieve their early wins—by offering a $150 annual pass instead of $15 monthly billing ($180/year), giving members two months free. This immediately locks in upfront operating cash flow, drops that member's churn mathematically to 0% for 365 days, and protects margins on white-label independent storefronts with transparent tiered fees."
 faqs:
   - question: "Why do most members lapse on monthly community subscriptions?"
     answer: "Involuntary or passive churn usually happens due to minor friction—such as forgetting the billing date or encountering clunky manual payment links—rather than unhappiness with the community."
@@ -74,12 +74,12 @@ The fastest way to eliminate monthly churn anxiety is **incentivizing members to
 
 ---
 
-## Scaling an Independent Community with Zero Commissions
+## Scaling an Independent Community with Transparent Fees
 
 Many third-party platform providers take a 10% to 20% cut of recurring subscription revenue. With an independent storefront on [SitusBisnis](https://situsbisnis.com):
 - You configure both monthly and annual subscription tiers easily.
 - You provide local and international settlement options (instant [Bank Indonesia (QRIS)](https://www.bi.go.id), major debit cards, and bank virtual accounts).
-- **0% platform commissions**: 100% of your community dues belong to you, enabling you to reinvest into high-value assets and sustainable financial independence.
+- **Low, transparent platform fees**: Keep predictable margins across recurring plans while retaining full CRM data ownership and white-label storefront branding for sustainable financial independence.
 
 ---
 

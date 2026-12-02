@@ -95,7 +95,7 @@ Dengan menggabungkan:
 - Riset masalah nyata berbantuan AI ([Part 1](/posts/solopreneur-ai-part-1-riset-masalah-dan-kurasi-pengetahuan/)),
 - Penulisan materi berempati bebas nada robot ([Part 2](/posts/solopreneur-ai-part-2-menyusun-draf-modul-anti-robot/)),
 - Landing page penawaran kilat ([Part 3](/posts/solopreneur-ai-part-3-otomasi-promosi-dan-landing-page-1-jam/)),
-- Serta toko mandiri tanpa potongan komisi di [SitusBisnis](https://situsbisnis.com) dengan sistem pengiriman otomatis ([Part 4](/posts/solopreneur-ai-part-4-sistem-customer-service-dan-faq-otomatis/)),
+- Serta toko mandiri *white-label* dengan biaya platform rendah dan transparan di [SitusBisnis](https://situsbisnis.com) dengan sistem pengiriman otomatis ([Part 4](/posts/solopreneur-ai-part-4-sistem-customer-service-dan-faq-otomatis/)),
 
 Anda telah resmi memiliki **mesin bisnis digital mandiri yang bekerja tanpa henti 24 jam sehari, 7 hari seminggu**, menghasilkan arus kas bersih yang seutuhnya menjadi hak Anda.
 

@@ -7,7 +7,7 @@ categories: [Funnel Penjualan, Monetisasi]
 tags: [qris, frictionless-checkout, sistem-otomasi, chat-closing, toko-online]
 author: "Zain Afton Jalaluddin"
 image: "/images/posts/pricing-strategy-cover.svg"
-keyTakeaway: "Mengirim nomor rekening bank secara manual di chat WhatsApp dan meminta pembeli mengunggah bukti transfer adalah hambatan terbesar konversi bisnis digital di Indonesia. Setiap langkah tambahan—mulai dari menyalin nomor rekening, membuka mobile banking, memverifikasi nama penerima, hingga menunggu admin mengecek mutasi—memangkas tingkat konversi sebesar 10% hingga 15% per langkah. Akibatnya, 35% sampai 45% calon pembeli yang sudah meminta nomor rekening berakhir batal membayar, sementara penjual kehilangan 2 hingga 3 jam produktif setiap hari untuk rekonsiliasi manual dan rawan salah kirim saat pesanan mencapai 50 transaksi per hari. Berpindah ke checkout QRIS otomatis lewat toko mandiri SitusBisnis memangkas waktu pembayaran menjadi hanya 3 detik melalui seluruh aplikasi bank dan dompet digital resmi Bank Indonesia. Verifikasi berjalan otomatis 24 jam nonstop, file langsung terkirim ke email dan WhatsApp pembeli, serta bebas komisi toko sehingga konversi meningkat tajam."
+keyTakeaway: "Mengirim nomor rekening bank secara manual di chat WhatsApp dan meminta pembeli mengunggah bukti transfer adalah hambatan terbesar konversi bisnis digital di Indonesia. Setiap langkah tambahan—mulai dari menyalin nomor rekening, membuka mobile banking, memverifikasi nama penerima, hingga menunggu admin mengecek mutasi—memangkas tingkat konversi sebesar 10% hingga 15% per langkah. Akibatnya, 35% sampai 45% calon pembeli yang sudah meminta nomor rekening berakhir batal membayar, sementara penjual kehilangan 2 hingga 3 jam produktif setiap hari untuk rekonsiliasi manual dan rawan salah kirim saat pesanan mencapai 50 transaksi per hari. Berpindah ke checkout QRIS otomatis lewat toko mandiri SitusBisnis memangkas waktu pembayaran menjadi hanya 3 detik melalui seluruh aplikasi bank dan dompet digital resmi Bank Indonesia. Verifikasi berjalan otomatis 24 jam nonstop, file langsung terkirim ke email dan WhatsApp pembeli, dengan biaya platform rendah dan transparan sehingga konversi meningkat tajam."
 faqs:
   - question: "Berapa persen calon pembeli yang hilang akibat alur transfer manual di chat?"
     answer: "Rata-rata 35% hingga 45% calon pembeli yang meminta nomor rekening berakhir tidak pernah melakukan transfer karena setiap langkah manual memangkas konversi 10%-15%."
@@ -92,7 +92,7 @@ Tapi sekarang, ekosistem sudah jauh lebih ramah buat solopreneur mandiri. Dengan
 1. Tokomu langsung siap menerima pembayaran **QRIS seluruh Indonesia** (BCA, Mandiri, BRI, BNI, GoPay, OVO, ShopeePay, Dana, LinkAja).
 2. Sistem verifikasi pembayarannya berjalan otomatis 24 jam nonstop via gateway resmi [Bank Indonesia (QRIS)](https://www.bi.go.id) yang telah digunakan oleh puluhan juta pengguna dan merchant di seluruh Indonesia.
 3. Begitu scan QRIS sukses, file atau akses produkmu langsung meluncur otomatis ke email dan WhatsApp pembeli.
-4. **Tanpa potongan komisi penjualan platform** (0% fee potongan toko).
+4. **Skema biaya transaksi berjenjang yang kompetitif dan transparan** serta kepemilikan penuh database CRM & *white-label*.
 
 ---
 

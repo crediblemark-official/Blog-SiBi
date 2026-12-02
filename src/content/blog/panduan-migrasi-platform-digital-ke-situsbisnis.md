@@ -7,7 +7,7 @@ categories: ["Strategi Bisnis", "Monetisasi"]
 tags: ["cara-pindah-platform", "jual-produk-digital", "migrasi-bisnis", "situsbisnis", "hemat-komisi"]
 author: "Zain Afton Jalaluddin"
 image: "/images/posts/migration-storefront-cover.svg"
-keyTakeaway: "Memindahkan penjualan produk digital dari platform pihak ketiga seperti Lynk.id atau marketplace ke toko mandiri di SitusBisnis dapat diselesaikan dalam waktu kurang dari 30 menit tanpa keahlian coding maupun kehilangan pelanggan lama. Proses migrasi terbagi menjadi empat fase terstruktur: pertama, mengekspor riwayat pesanan CSV, menyalin daftar kontak WhatsApp pembeli, serta merapikan berkas master produk; kedua, menyiapkan etalase di paket Starter gratis, Pro Creator berbiaya komisi 1%, atau Business Scale dengan komisi 0% Zero Fee lalu mengunggah aset ke Cloud S3 Vault terenkripsi dengan tautan unduh berbatas waktu; ketiga, memasang satu baris CNAME Record untuk menghubungkan custom domain ber-SSL otomatis; dan keempat, mengganti tautan bio media sosial, memasang pesan transisi di lapak lama, serta menyapa pembeli lewat WhatsApp berisi voucher khusus seperti RUMAHBARU. Dengan checkout QRIS dinamis 10 detik, branding white-label bebas iklan kompetitor, dan database CRM yang 100% dimiliki kreator, margin laba langsung meningkat sejak hari pertama."
+keyTakeaway: "Memindahkan penjualan produk digital dari platform pihak ketiga seperti Lynk.id atau marketplace ke toko mandiri di SitusBisnis dapat diselesaikan dalam waktu kurang dari 30 menit tanpa keahlian coding maupun kehilangan pelanggan lama. Proses migrasi terbagi menjadi empat fase terstruktur: pertama, mengekspor riwayat pesanan CSV, menyalin daftar kontak WhatsApp pembeli, serta merapikan berkas master produk; kedua, menyiapkan etalase di paket Starter gratis, Pro Creator berbiaya komisi 1%, atau Business Scale dengan tier enterprise transparan berbiaya platform terendah lalu mengunggah aset ke Cloud S3 Vault terenkripsi dengan tautan unduh berbatas waktu; ketiga, memasang satu baris CNAME Record untuk menghubungkan custom domain ber-SSL otomatis; dan keempat, mengganti tautan bio media sosial, memasang pesan transisi di lapak lama, serta menyapa pembeli lewat WhatsApp berisi voucher khusus seperti RUMAHBARU. Dengan checkout QRIS dinamis 10 detik, branding white-label bebas iklan kompetitor, dan database CRM yang 100% dimiliki kreator, margin laba meningkat sejak hari pertama."
 faqs:
   - question: "Apakah migrasi ke SitusBisnis memerlukan kemampuan coding atau sewa programmer?"
     answer: "Tidak. Seluruh pengaturan etalase, pengunggahan file ke Cloud S3 Vault, aktivasi QRIS otomatis, hingga pemasangan custom domain CNAME dapat diselesaikan lewat dashboard dalam waktu kurang dari 30 menit tanpa menulis kode."
@@ -64,7 +64,7 @@ graph TD
         S2 --> S2B["Custom Domain CNAME • Unlimited Landing Page • 25 GB Cloud Storage"]
         
         S3["Paket Business Scale (Rp 199.000/bln atau Rp 1.590.000/thn) ⭐"]
-        S3 --> S3A["0% POTONGAN PENJUALAN (ZERO FEE) • Unlimited Produk & Page"]
+        S3 --> S3A["Tier Enterprise Transparan • Unlimited Produk & Page"]
         S3 --> S3B["Kelola 10 Toko • 100 GB Cloud • 25.000 CRM Kontak • CS VIP"]
     end
 ```
@@ -121,7 +121,7 @@ Berikut adalah realitas metrik yang dialami kreator setelah bermigrasi ke SitusB
 
 | Parameter Evaluasi | Sebelum Pindah (Platform Pihak Ketiga) | Sesudah Pindah ([SitusBisnis Pro Creator](https://situsbisnis.com)) | Dampak Langsung |
 | :--- | :--- | :--- | :--- |
-| **Potongan Komisi per Transaksi** | 3% hingga 10% dipotong terus-menerus | **Hanya 1%** *(atau 0% di Business Scale)* | Laba bersih per pesanan naik signifikan |
+| **Potongan Komisi per Transaksi** | 3% hingga 10% dipotong terus-menerus | **Skema Berjenjang Transparan (mulai 1% di Pro Creator)** | Laba bersih per pesanan naik signifikan |
 | **Biaya Tarik Saldo (Payout)** | Rp 5.000 per penarikan | **Hanya Rp 4.000 / Rp 3.000** | Lebih hemat |
 | **Pengalaman Checkout Pembeli** | Kartu bio generik / form rumit | **Halaman profesional + QRIS dinamis 10 detik** | Angka drop-off checkout menurun drastis |
 | **Kepemilikan Data Pelanggan** | Data nomor WA disamarkan platform | **100% Tersimpan di Database CRM Anda** | Siap dijual ulang (*repeat order*) kapan saja |

@@ -76,4 +76,4 @@ Tantangan terbesar menjual otomasi adalah pembeli yang gagap teknologi sering me
 
 Menjual blueprint alur kerja digital membutuhkan platform yang memahami pengiriman berkas digital terenkripsi dan integrasi checkout instan.
 
-Dengan toko mandiri di [SitusBisnis](https://situsbisnis.com), Anda bisa menyajikan halaman penjualan visual lengkap dengan tangkapan layar alur kerja, menerima pembayaran via QRIS dan Virtual Account, serta otomatis mengirimkan link Google Drive berisi file JSON dan dokumentasi panduan tanpa potongan komisi sepeser pun.
+Dengan toko mandiri di [SitusBisnis](https://situsbisnis.com), Anda bisa menyajikan halaman penjualan visual lengkap dengan tangkapan layar alur kerja, menerima pembayaran via QRIS dan Virtual Account, serta otomatis mengirimkan link Google Drive berisi file JSON dan dokumentasi panduan dengan skema biaya transaksi berjenjang yang kompetitif dan transparan.
