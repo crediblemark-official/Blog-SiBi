@@ -37,8 +37,8 @@ const navItems = isEn ? [
 <div id="reading-progress" class="fixed top-0 left-0 w-full h-[2.5px] bg-gradient-to-r from-amber-500 to-amber-600 z-50 origin-left scale-x-0 transition-transform duration-75 pointer-events-none"></div>
 
 <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 select-none">
-  <!-- 1. Main Header Bar (Logo, Desktop Nav & Primary Action) -->
-  <div class="max-w-[1080px] mx-auto px-3 sm:px-6 lg:px-8 h-14 sm:h-16 flex items-center justify-between gap-2 lg:gap-4">
+  <!-- 1. Top Masthead Bar (Brand Logo left, Language & Platform CTA right) -->
+  <div class="max-w-[1080px] mx-auto px-3 sm:px-6 lg:px-8 h-14 flex items-center justify-between gap-2">
     
     <!-- Brand Logo (Aligned with SitusBisnis AppLogo.vue) -->
     <a href={isEn ? "/en/" : "/"} class="flex items-center gap-2 sm:gap-2.5 group shrink-0">
@@ -67,30 +67,7 @@ const navItems = isEn ? [
       </div>
     </a>
 
-    <!-- Desktop Navigation Menu (In Header on Desktop: lg and up) -->
-    <nav class="hidden lg:flex items-center gap-1 xl:gap-2 text-xs font-semibold select-none">
-      {navItems.map((item) => {
-        const active = isCurrent(item.href);
-        return (
-          <a
-            href={item.href}
-            class:list={[
-              "px-2.5 xl:px-3 py-1.5 rounded-full transition-all shrink-0 inline-flex items-center gap-1.5",
-              active
-                ? "bg-slate-950 text-white font-bold shadow-2xs"
-                : item.isSpecial
-                  ? "bg-amber-50 text-amber-900 border border-amber-300/80 hover:bg-amber-100 font-bold"
-                  : "text-slate-600 hover:text-amber-700 hover:bg-slate-100/90"
-            ]}
-          >
-            {item.hasIcon && <AppIcon name="book" class="w-3.5 h-3.5 shrink-0" />}
-            <span>{item.label}</span>
-          </a>
-        );
-      })}
-    </nav>
-
-    <!-- Right Controls / Navigation -->
+    <!-- Right Controls -->
     <div class="flex items-center gap-2 sm:gap-3 shrink-0">
       <!-- Language Switcher Pill -->
       <div class="inline-flex items-center rounded-xl bg-slate-100 p-0.5 border border-slate-200/80 text-[11px] font-bold font-mono">
@@ -134,8 +111,8 @@ const navItems = isEn ? [
     </div>
   </div>
 
-  <!-- 2. Sub-Navigation: Horizontal Scroll on Mobile/Tablet (Full Edge), Hidden on Desktop -->
-  <nav class="lg:hidden border-t border-slate-100 bg-white/95 w-full">
+  <!-- 2. Category & Series Navigation Bar (All viewports, horizontal scroll on narrow screens) -->
+  <nav class="border-t border-slate-100 bg-white/95 w-full" aria-label={isEn ? "Primary navigation" : "Navigasi utama"}>
     <div class="max-w-[1080px] mx-auto px-0 sm:px-6 lg:px-8">
       <div class="w-full flex items-center gap-1.5 sm:gap-2 overflow-x-auto snap-x snap-mandatory scroll-fade-mask py-2 px-4 sm:px-0 no-scrollbar whitespace-nowrap text-xs font-semibold after:content-[''] after:w-4 sm:after:hidden after:shrink-0">
         {navItems.map((item) => {
@@ -144,9 +121,9 @@ const navItems = isEn ? [
             <a
               href={item.href}
               class:list={[
-                "px-3 py-1.5 rounded-full transition-all shrink-0 inline-flex items-center gap-1.5 select-none",
+                "snap-start px-3 py-1.5 rounded-lg transition-colors shrink-0 inline-flex items-center gap-1.5 select-none",
                 active
-                  ? "bg-slate-950 text-white font-bold shadow-2xs"
+                  ? "bg-slate-950 text-white font-bold"
                   : item.isSpecial
                     ? "bg-amber-50 text-amber-900 border border-amber-300/80 hover:bg-amber-100 font-bold"
                     : "text-slate-600 hover:text-amber-700 hover:bg-slate-100/90"
