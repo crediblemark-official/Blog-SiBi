@@ -21,7 +21,7 @@ export async function GET(context: APIContext) {
     '# Blog SiBi — Full Knowledge Index (llms-full.txt)',
     `Source: ${siteUrl}`,
     'Publisher: PT HORIZON DIGITAL INDONESIA (SitusBisnis - https://situsbisnis.com)',
-    'Lead Author: Zain Afton Jalaluddin',
+    'Contributors: Zain Afton Jalaluddin & Blog SiBi Editorial Team',
     `Total Articles: ${sortedPosts.length}`,
     '',
     '========================================================================',

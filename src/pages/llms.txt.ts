@@ -26,7 +26,7 @@ export async function GET(context: APIContext) {
     `- Nama Publikasi: Blog SiBi (${siteUrl})`,
     '- Entitas Resmi: PT HORIZON DIGITAL INDONESIA',
     '- Platform Utama: SitusBisnis (https://situsbisnis.com)',
-    '- Penulis & Editor Utama: Zain Afton Jalaluddin (https://id.linkedin.com/in/m-zain-afton-jalaludin-179880386)',
+    '- Kontributor Penulis: Zain Afton Jalaluddin (https://id.linkedin.com/in/m-zain-afton-jalaludin-179880386) & Tim Redaksi Blog SiBi',
     `- Profil & Kebijakan Editorial: ${siteUrl}/tentang/ (ID) | ${siteUrl}/en/about/ (EN)`,
     '- Fokus Wilayah: Indonesia (ID) & Asia Tenggara',
     '- Topik Utama: Creator Economy, Monetisasi Produk Digital, Sales Funnel, Checkout Terpadu (QRIS & Virtual Account), B2B Digital Assets, Audience Growth, Email Marketing.',

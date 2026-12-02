@@ -112,7 +112,7 @@ const ogImage = ogMatch ? `${siteUrl}/images/og/${ogMatch[1]}.png` : absoluteIma
 
 const siteTitle = title.includes('Blog SiBi') ? title : `${title} | Blog SiBi`;
 const inLanguage = isEn ? 'en-US' : 'id-ID';
-const authorUrl = isEn ? `${siteUrl}/en/about/` : `${siteUrl}/tentang/`;
+const authorUrl = isEn ? `${siteUrl}/en/about/#writers` : `${siteUrl}/tentang/#penulis`;
 
 // Structured Data: Organization & WebSite
 const organizationSchema = {
@@ -181,10 +181,12 @@ const articleAuthorSchema = isOrgAuthor
       '@id': `${authorUrl}#author`,
       'name': author,
       'url': authorUrl,
-      'jobTitle': isEn ? 'Founder & Digital Commerce Strategist' : 'Founder & Strategis Bisnis Digital',
-      'sameAs': [
-        'https://id.linkedin.com/in/m-zain-afton-jalaludin-179880386'
-      ],
+      'jobTitle': isEn ? 'Author & Contributor' : 'Penulis & Kontributor',
+      ...(author === 'Zain Afton Jalaluddin' ? {
+        'sameAs': [
+          'https://id.linkedin.com/in/m-zain-afton-jalaludin-179880386'
+        ]
+      } : {}),
       'worksFor': {
         '@id': 'https://situsbisnis.com/#organization'
       }

@@ -6,38 +6,25 @@ const allPosts = await getCollection('blog');
 const idPostsCount = allPosts.filter((p) => (p.data.lang || 'id') === 'id').length;
 const enPostsCount = allPosts.filter((p) => p.data.lang === 'en').length;
 
-const profileSchema = {
+const aboutPageSchema = {
   '@context': 'https://schema.org',
-  '@type': 'ProfilePage',
+  '@type': 'AboutPage',
   'dateCreated': '2026-10-22T00:00:00.000Z',
   'dateModified': '2026-12-02T00:00:00.000Z',
   'mainEntity': {
-    '@type': 'Person',
-    '@id': 'https://blog.situsbisnis.com/en/about/#author',
-    'name': 'Zain Afton Jalaluddin',
-    'jobTitle': 'Founder & Digital Commerce Strategist',
-    'description': 'Founder of SitusBisnis (PT HORIZON DIGITAL INDONESIA) and lead author of Blog SiBi, specializing in zero-commission creator commerce, evergreen sales funnels, and Southeast Asian digital payment automation.',
-    'url': 'https://blog.situsbisnis.com/en/about/',
-    'sameAs': [
-      'https://id.linkedin.com/in/m-zain-afton-jalaludin-179880386'
-    ],
-    'worksFor': {
-      '@id': 'https://situsbisnis.com/#organization'
-    },
-    'knowsAbout': [
-      'Creator Economy',
-      'Digital Product Monetization',
-      'Sales Funnel Architecture',
-      'QRIS & Instant Payment Automation',
-      'B2B Digital Assets'
-    ]
+    '@id': 'https://situsbisnis.com/#organization'
+  },
+  'about': {
+    '@type': 'WebSite',
+    '@id': 'https://blog.situsbisnis.com/#website',
+    'name': 'Blog SiBi'
   }
 };
 ---
 
 <BaseLayout
-  title="About & Editorial Policy — Blog SiBi"
-  description="Meet Zain Afton Jalaluddin and learn about Blog SiBi's editorial standards, research methodology, and corporate entity PT HORIZON DIGITAL INDONESIA."
+  title="About Blog SiBi & Editorial Policy — Blog SiBi"
+  description="Learn about Blog SiBi, the official publication of SitusBisnis operated by PT HORIZON DIGITAL INDONESIA, our editorial standards, and our contributing writers."
   idUrl="/tentang/"
   enUrl="/en/about/"
   breadcrumbs={[
@@ -45,7 +32,7 @@ const profileSchema = {
     { name: 'About', url: '/en/about/' },
   ]}
 >
-  <script type="application/ld+json" set:html={JSON.stringify(profileSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(aboutPageSchema)} />
 
   <div class="w-full max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-14">
     <header class="mb-10 sm:mb-14">
@@ -57,84 +44,105 @@ const profileSchema = {
 
       <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-900 text-[10px] sm:text-xs font-bold uppercase tracking-wider mb-3 font-mono">
         <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
-        Author Profile &amp; Editorial Standards
+        Official Publication of SitusBisnis
       </div>
 
       <h1 class="text-2xl sm:text-4xl font-black tracking-tight text-slate-950 leading-tight mb-4">
-        About Blog SiBi &amp; Zain Afton Jalaluddin
+        About Blog SiBi &amp; the SitusBisnis Ecosystem
       </h1>
       <p class="text-sm sm:text-lg text-slate-600 leading-relaxed">
-        Blog SiBi is the official publication of <strong>SitusBisnis</strong>, operated by <strong>PT HORIZON DIGITAL INDONESIA</strong>. Our essays and playbooks document real-world systems for building sovereign digital storefronts, automated QRIS &amp; Virtual Account checkout flows, and high-margin digital product businesses.
+        <strong>Blog SiBi</strong> is the official publication of <strong>SitusBisnis</strong>, operated by <strong>PT HORIZON DIGITAL INDONESIA</strong>. We publish strategic essays, fee teardowns, and operational playbooks covering creator commerce, digital product monetization, sales funnels, and automated local payment systems (QRIS &amp; Virtual Accounts).
       </p>
     </header>
 
-    <!-- Author Card -->
-    <section class="rounded-3xl border border-slate-200/90 bg-slate-50/70 p-6 sm:p-8 mb-10">
-      <div class="flex flex-col sm:flex-row items-start gap-6">
-        <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-amber-100 border border-amber-300/80 flex items-center justify-center shrink-0">
-          <span class="text-xl sm:text-2xl font-black text-amber-900 font-mono">ZA</span>
-        </div>
-        <div class="space-y-3">
-          <div>
-            <div class="flex flex-wrap items-center gap-2">
-              <h2 class="text-xl sm:text-2xl font-black text-slate-950">Zain Afton Jalaluddin</h2>
-              <span class="px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-900 font-mono text-[11px] font-bold">
-                Founder &amp; Lead Author
-              </span>
+    <!-- Publication Snapshot -->
+    <section class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-12">
+      <div class="bg-slate-50/80 rounded-2xl border border-slate-200/80 p-4">
+        <div class="text-[11px] font-mono text-slate-400 uppercase">ID Guides</div>
+        <div class="text-xl font-black text-slate-950 font-mono mt-1">{idPostsCount} Articles</div>
+      </div>
+      <div class="bg-slate-50/80 rounded-2xl border border-slate-200/80 p-4">
+        <div class="text-[11px] font-mono text-slate-400 uppercase">EN Guides</div>
+        <div class="text-xl font-black text-slate-950 font-mono mt-1">{enPostsCount} Articles</div>
+      </div>
+      <div class="bg-slate-50/80 rounded-2xl border border-slate-200/80 p-4 col-span-2 sm:col-span-1">
+        <div class="text-[11px] font-mono text-slate-400 uppercase">Publisher Entity</div>
+        <div class="text-xs sm:text-sm font-bold text-slate-900 mt-1.5">PT HORIZON DIGITAL INDONESIA</div>
+      </div>
+    </section>
+
+    <!-- Editorial Standards -->
+    <section class="prose prose-slate max-w-none mb-14">
+      <h2>Mission &amp; Core Focus</h2>
+      <p>
+        Blog SiBi exists to help independent creators, educators, consultants, and digital businesses build sovereign storefronts without surrendering steep marketplace commissions or losing ownership of their first-party customer data.
+      </p>
+
+      <h2>Editorial Standards &amp; Fact Verification</h2>
+      <ul>
+        <li><strong>Practitioner-Grounded Frameworks:</strong> Every fee comparison, pricing tier model, and funnel teardown is grounded in real-world operations across Indonesian and Southeast Asian digital commerce.</li>
+        <li><strong>Source Transparency:</strong> Macro data on digital payments, internet adoption, and the global creator economy are cited from primary institutions including Bank Indonesia, APJII, and industry research reports.</li>
+        <li><strong>Continuous Freshness:</strong> Articles are periodically reviewed and marked with explicit <code>updatedDate</code> metadata to reflect current payment rails and conversion benchmarks.</li>
+        <li><strong>Open Discovery:</strong> Publications are syndicated via <a href="/en/rss.xml">English RSS</a>, <a href="/sitemap-index.xml">XML Sitemap</a>, and structured <a href="/llms.txt">llms.txt</a>.</li>
+      </ul>
+    </section>
+
+    <!-- Contributors / Writers Section -->
+    <section id="writers" class="mb-14">
+      <div class="mb-6">
+        <h2 class="text-xl sm:text-2xl font-black text-slate-950 tracking-tight">
+          Writers &amp; Contributors
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-500 mt-1">
+          Content on Blog SiBi is authored and reviewed by the SitusBisnis editorial team alongside contributing practitioners.
+        </p>
+      </div>
+
+      <div class="rounded-3xl border border-slate-200/90 bg-slate-50/70 p-6 sm:p-8">
+        <div class="flex flex-col sm:flex-row items-start gap-5">
+          <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-amber-100 border border-amber-300/80 flex items-center justify-center shrink-0">
+            <span class="text-lg sm:text-xl font-black text-amber-900 font-mono">ZA</span>
+          </div>
+          <div class="space-y-3">
+            <div>
+              <div class="flex flex-wrap items-center gap-2">
+                <h3 class="text-lg sm:text-xl font-black text-slate-950">Zain Afton Jalaluddin</h3>
+                <span class="px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-900 font-mono text-[11px] font-bold">
+                  Author &amp; Contributor
+                </span>
+              </div>
+              <p class="text-xs text-slate-500 font-medium mt-0.5">
+                Contributing author covering creator commerce, sales funnels, and digital product monetization at Blog SiBi.
+              </p>
             </div>
-            <p class="text-xs sm:text-sm text-slate-500 font-medium mt-0.5">
-              PT HORIZON DIGITAL INDONESIA — Binjai, North Sumatra, Indonesia
+
+            <p class="text-sm text-slate-700 leading-relaxed">
+              Zain Afton Jalaluddin is one of the contributing writers at Blog SiBi, focusing on digital product architecture, value-based pricing, automated QRIS checkout flows, and B2B digital asset commercialization.
             </p>
-          </div>
 
-          <p class="text-sm text-slate-700 leading-relaxed">
-            Zain Afton Jalaluddin is the founder of <strong>SitusBisnis</strong> and a digital commerce architect focused on independent creator economies. His writing covers zero-commission storefront architecture, evergreen conversion funnels, automated local payment infrastructure (QRIS &amp; Virtual Accounts), and B2B digital asset commercialization.
-          </p>
-
-          <div>
-            <a
-              href="https://id.linkedin.com/in/m-zain-afton-jalaludin-179880386"
-              target="_blank"
-              rel="noopener noreferrer me"
-              class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-white hover:bg-amber-50 border border-slate-200 hover:border-amber-300 text-xs font-bold text-slate-700 hover:text-amber-900 transition-all shadow-2xs"
-            >
-              <svg class="w-3.5 h-3.5 fill-current text-[#0A66C2]" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-              <span>Zain Afton Jalaluddin on LinkedIn →</span>
-            </a>
-          </div>
-
-          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
-            <div class="bg-white rounded-xl border border-slate-200/80 p-3">
-              <div class="text-[11px] font-mono text-slate-400 uppercase">ID Guides</div>
-              <div class="text-lg font-black text-slate-950 font-mono">{idPostsCount} Articles</div>
-            </div>
-            <div class="bg-white rounded-xl border border-slate-200/80 p-3">
-              <div class="text-[11px] font-mono text-slate-400 uppercase">EN Guides</div>
-              <div class="text-lg font-black text-slate-950 font-mono">{enPostsCount} Articles</div>
-            </div>
-            <div class="bg-white rounded-xl border border-slate-200/80 p-3 col-span-2 sm:col-span-1">
-              <div class="text-[11px] font-mono text-slate-400 uppercase">Legal Entity</div>
-              <div class="text-xs font-bold text-slate-900 mt-1">PT HORIZON DIGITAL INDONESIA</div>
+            <div>
+              <a
+                href="https://id.linkedin.com/in/m-zain-afton-jalaludin-179880386"
+                target="_blank"
+                rel="noopener noreferrer me"
+                class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-white hover:bg-amber-50 border border-slate-200 hover:border-amber-300 text-xs font-bold text-slate-700 hover:text-amber-900 transition-all shadow-2xs"
+              >
+                <svg class="w-3.5 h-3.5 fill-current text-[#0A66C2]" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                <span>Zain Afton Jalaluddin on LinkedIn →</span>
+              </a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Editorial Standards -->
-    <section class="prose prose-slate max-w-none mb-12">
-      <h2>Editorial Standards &amp; Fact Verification</h2>
-      <ul>
-        <li><strong>Practitioner-Grounded Frameworks:</strong> Every fee breakdown, pricing tier model, and funnel teardown is rooted in operational experience across Indonesian and Southeast Asian digital commerce.</li>
-        <li><strong>Source Transparency:</strong> Macro data on digital payments, internet adoption, and the global creator economy are cited from primary institutions including Bank Indonesia, APJII, and industry research reports.</li>
-        <li><strong>Continuous Freshness:</strong> Pillar guides are periodically reviewed and tagged with explicit <code>updatedDate</code> metadata to reflect current payment rails and conversion benchmarks.</li>
-        <li><strong>Open Discovery:</strong> Publications are syndicated via <a href="/en/rss.xml">English RSS</a>, <a href="/sitemap-index.xml">XML Sitemap</a>, and structured <a href="/llms.txt">llms.txt</a>.</li>
-      </ul>
-
-      <h2>Corporate &amp; Contact Information</h2>
+    <!-- Contact Info -->
+    <section class="prose prose-slate max-w-none">
+      <h2>Publisher &amp; Contact Information</h2>
       <p>
         <strong>PT HORIZON DIGITAL INDONESIA</strong><br />
         Jln. Apel III, No 81, Kel. Sukaramai, Kec. Binjai Barat, Kota Binjai, Sumatera Utara 20717, Indonesia.<br />
+        Main Platform: <a href="https://situsbisnis.com" target="_blank" rel="noopener noreferrer">situsbisnis.com</a><br />
         Official Contact: <a href="https://situsbisnis.com/kontak" target="_blank" rel="noopener noreferrer">situsbisnis.com/kontak</a>
       </p>
     </section>
