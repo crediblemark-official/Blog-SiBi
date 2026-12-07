@@ -4,6 +4,7 @@ export const CATEGORY_MAP_ID_TO_EN: Record<string, string> = {
   'funnel-penjualan': 'sales-funnel',
   'audience-growth': 'audience-growth',
   'email-marketing': 'email-marketing',
+  'tutorial': 'tutorial',
 };
 
 export const CATEGORY_MAP_EN_TO_ID: Record<string, string> = {
@@ -13,6 +14,7 @@ export const CATEGORY_MAP_EN_TO_ID: Record<string, string> = {
   'sales-funnels': 'funnel-penjualan',
   'audience-growth': 'audience-growth',
   'email-marketing': 'email-marketing',
+  'tutorial': 'tutorial',
 };
 
 export const CATEGORY_NAMES_ID: Record<string, string> = {
@@ -21,6 +23,7 @@ export const CATEGORY_NAMES_ID: Record<string, string> = {
   'funnel-penjualan': 'Funnel Penjualan',
   'audience-growth': 'Audience Growth',
   'email-marketing': 'Email Marketing',
+  'tutorial': 'Tutorial',
 };
 
 export const CATEGORY_NAMES_EN: Record<string, string> = {
@@ -30,6 +33,7 @@ export const CATEGORY_NAMES_EN: Record<string, string> = {
   'sales-funnels': 'Sales Funnels',
   'audience-growth': 'Audience Growth',
   'email-marketing': 'Email Marketing',
+  'tutorial': 'Tutorial',
 };
 
 /**
